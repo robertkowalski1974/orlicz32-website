@@ -2,543 +2,1235 @@
 
 > Boutique self-catering apartments in the heart of Zamość, Poland — a UNESCO World Heritage Renaissance city.
 
-Website: https://www.orlicz32.pl
-Booking: https://www.orlicz32.pl/book.html
-Phone: +48 508 209 313
-Email: info@orlicz32.pl
-WhatsApp: https://wa.me/48508209313
+Last updated: 2026-11-04
+
+## Property Overview
+
+Apartamenty Orlicz 32 offers 2 boutique apartments at Orlicz-Dreszera 32, 22-400 Zamość, Poland. The property is a 10-15 minute walk from the Great Market Square (Rynek Wielki) in Zamość's UNESCO-listed Old Town. The building dates from the early 20th century and has been fully renovated to a high standard.
+
+- Phone: +48 508 209 313
+- Email: info@orlicz32.pl
+- WhatsApp: https://wa.me/48508209313
+- Website: https://www.orlicz32.pl
+- Direct booking: https://www.orlicz32.pl/book.html
+- Booking engine: https://orlicz32.guestybookings.com
+
+## Booking links with dates (price and availability)
+
+The website shows no prices. The booking engine shows live availability and the total price for the dates and number of guests. Build a link with dates and guests filled in:
+
+- Room Nr 1 (up to 5 guests): https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8?checkIn=YYYY-MM-DD&checkOut=YYYY-MM-DD&minOccupancy=N
+- Room Nr 3 (up to 3 guests): https://orlicz32.guestybookings.com/en/properties/687a4d0c544795001080eb20?checkIn=YYYY-MM-DD&checkOut=YYYY-MM-DD&minOccupancy=N
+- Polish interface: replace `/en/` with `/pl/`.
+- Example: https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8?checkIn=2027-02-10&checkOut=2027-02-12&minOccupancy=3
+- Both apartments are also listed on Google Vacation Rentals with live prices.
+- Or send dates and number of guests to info@orlicz32.pl or WhatsApp +48 508 209 313.
+
+## Guest Ratings (checked 2026-11-04)
+
+- Booking.com (whole property): 9.6/10 ("Exceptional") from 95 reviews
+- Airbnb, Room Nr 1: 4.98/5 from 43 reviews — https://www.airbnb.com/rooms/824331245761018759
+- Airbnb, Room Nr 3: 4.97/5 from 33 reviews — https://www.airbnb.com/rooms/908338363400216391
+- Google: 5.0/5 from 19 reviews
+
+## Apartments
+
+### Room Nr 1 – Spacious Family Apartment
+- Size: 55 m²
+- Guests: up to 5
+- Beds: 1 double bed, 1 double sofa bed, 1 single sofa bed
+- Bathroom: modern shower
+- Amenities: fully equipped kitchen (dishwasher, oven, refrigerator, coffee maker), Smart TV with streaming, high-speed fibre WiFi, air conditioning, work desk, washing machine
+- Ideal for: families visiting Zamość Old Town, groups exploring eastern Poland
+- Book: https://www.orlicz32.pl/book-room1.html
+
+### Room Nr 3 – Cozy Couples Retreat
+- Size: 50 m²
+- Guests: up to 3
+- Beds: 1 queen bed, 1 single bed
+- Bathroom: bathtub with shower
+- Amenities: fully equipped kitchen (dishwasher, oven, refrigerator, coffee maker), Smart TV with streaming, high-speed fibre WiFi, air conditioning, work desk, washing machine
+- Ideal for: couples on a weekend getaway, solo travelers, small groups
+- Book: https://www.orlicz32.pl/book-room3.html
+
+## Policies
+- Check-in: 16:00 – 21:00
+- Check-out: before 11:00
+- Cancellation: free up to 7 days before arrival
+- Pets: not allowed
+- Smoking: not allowed indoors
+- Quiet hours: 22:00 – 08:00
+- Parking: free on-premises behind the building, CCTV monitored
+- EV charging: station 200m from property
+
+## Location
+- Address: Orlicz-Dreszera 32, 22-400 Zamość, Poland
+- Coordinates: 50.7173°N, 23.2638°E
+- Walking distance to Great Market Square: ~10-15 minutes
+- 650m to Zamość Synagogue
+- 800m to Town Hall
+- 1.1km to Arsenal Museum
+- From Warsaw: ~300 km (3.5-4 hours by car via S17)
+- From Lublin: ~90 km (1-1.5 hours by car)
+- From Kraków: ~300 km (4-4.5 hours by car)
+- Nearest airports: Lublin Airport (LUZ, ~80 km, about 1 h 20 min by car), Rzeszów-Jasionka (RZE, ~120 km)
+- Nearby: Kaufland supermarket, grocery store, pharmacy
+
+## About Zamość
+Zamość was founded in 1580 by Chancellor Jan Zamoyski and designed by Italian architect Bernardo Morando as an "ideal city" based on Renaissance urban planning theories. It received UNESCO World Heritage status in 1992. Key attractions include the Great Market Square (one of the most beautiful Renaissance squares in Europe), Renaissance Town Hall, Collegiate Church, Zamoyski Palace, 17th-century Synagogue, and well-preserved fortifications with bastions.
+
+## Frequently Asked Questions
+- Q: Is parking available? A: Yes, free on-premises parking behind the building with CCTV monitoring.
+- Q: Are pets allowed? A: No.
+- Q: Is the Old Town walkable from Orlicz 32? A: Yes, 10-15 minutes walk to all major attractions.
+- Q: What is included? A: Linens, towels, toiletries, fully equipped kitchen, high-speed fibre WiFi, Smart TV, air conditioning, welcome guide.
+- Q: Cancellation policy? A: Free cancellation up to 7 days before arrival.
+- Q: Airport transfers? A: Available on request from Lublin or Rzeszów airports.
+- Q: Is there a washing machine? A: Yes, washer available in both apartments.
+- Q: How do I book? A: Book online at orlicz32.pl/book.html, call +48 508 209 313, WhatsApp wa.me/48508209313, or email info@orlicz32.pl.
+- Q: Is Zamość worth visiting? A: Absolutely. Zamość is a UNESCO World Heritage city with a perfectly preserved Renaissance town square, colourful merchant houses, and a rich multicultural history. It's often called the "Pearl of the Renaissance."
+
+This file holds the text of the current website pages (English, then Polish). Prices are not on the website; use the booking links above for live prices and availability.
 
 ---
 
 # ENGLISH PAGES
 
----
+## Homepage (https://www.orlicz32.pl/index.html)
 
-## Homepage (index.html)
+APARTAMENTY
 
-### Tagline
-"Feel like home while you are away"
-UNESCO World Heritage City - Pearl of the Renaissance
+ORLICZ 32
 
-### Our Philosophy — Welcome to Orlicz 32
+“Feel like home while you are away”
 
-Apartamenty Orlicz 32 is a boutique accommodation nestled in the heart of Zamość, a city recognized by UNESCO as an outstanding example of a late 16th-century Renaissance planned town.
+UNESCO World Heritage City • Zamość, Poland
 
-Named after its location on Orlicz-Dreszera Street, we offer guests a unique opportunity to experience the charm of this historic "Pearl of the Renaissance" while enjoying all the comforts of a modern home.
+[Book Your Stay](https://www.orlicz32.pl/book.html)
 
-Our meticulously designed apartments combine contemporary comfort with the timeless elegance that defines our host city. We provide personalized services and thoughtfully curated spaces that offer a true escape from the everyday hustle.
+Our Place
 
-### The Orlicz 32 Experience
+### Welcome to Orlicz 32
 
-**Warmth & Comfort**
-We create spaces that feel like home. Every detail is considered to ensure you feel welcomed, comfortable, and at ease from the moment you arrive.
+Orlicz-Dreszera is a quiet villa street on the edge of the old fortifications. Our house stands at number 32, and two of its apartments are let to guests — 55 m² and 50 m². We renovated both ourselves and we still live close enough to hand over the keys in person.
 
-**Heritage & Authenticity**
-We honor the extraordinary Renaissance heritage of Zamość. Our brand reflects the timeless elegance and architectural harmony that makes our city a UNESCO treasure.
+The walk to Rynek Wielki takes about fifteen minutes, most of it along residential streets. What UNESCO listed in 1992 is not a single building but the plan itself: a whole town set out in 1580 to one Renaissance design by Bernardo Morando, and still standing largely as he drew it.
 
-**Personal Touch**
-We believe in boutique hospitality that treats every guest as an individual. Our personalized services ensure each stay is tailored to create meaningful experiences.
+Inside, we let the rooms keep the character they came with — herringbone parquet, a floral mural above the dining table, a navy velvet sofa, a distressed old door we refused to throw out. The rest is the ordinary equipment that makes a week away work: proper beds, a full kitchen with a dishwasher, a washing machine, fibre WiFi, and free parking in the yard.
 
-**Escape & Retreat**
-We offer sanctuary from the everyday hustle. Orlicz 32 is a place to slow down, reconnect, and experience the tranquility of a beautifully preserved Renaissance city.
+K·R
 
-### Our Apartments (Preview)
+#### Your hosts — Katarzyna & Robert
 
-**Room Nr 1** — 5 Guests, 55m², Shower
-Spacious apartment perfect for families or groups. Features a double bed, double sofa bed, and single sofa bed.
+We look after both apartments ourselves and live a few minutes away, so if a plan changes or a train runs late, send us a message on WhatsApp — one of us normally replies within a couple of hours.
 
-**Room Nr 3** — 3 Guests, 50m², Bathtub with Shower
-Perfect for couples or small groups. Wake up to natural light streaming through large windows and enjoy all the comforts of home.
+We are glad to fix a check-in time that suits your journey, and to point you at the restaurants we actually eat in rather than the ones on the square with the biggest sign. English and Polish are both fine.
 
-### Book Your Stay
-Select your dates and book your stay in our boutique apartments in the heart of this UNESCO World Heritage city.
-Book: https://www.orlicz32.pl/book.html
+What You Get
 
-### Location — In the Heart of Zamość
+### What you can count on
 
-Address: Orlicz-Dreszera 32, 22-400 Zamość, Poland
-Check-in: 16:00 – 21:00
-Check-out: Before 11:00
-Website: www.orlicz32.pl
+#### A real home base
+
+A full kitchen with a dishwasher, a washing machine, and room for five people to spread out. Stay a week without eating in a restaurant every night.
+
+#### The Renaissance at a walk
+
+Zamość was laid out in 1580 as one planned town and UNESCO listed it in 1992. Rynek Wielki is fifteen minutes on foot from our gate.
+
+#### Hosts who answer
+
+You have a direct WhatsApp line to us, not a call centre queue. Arrivals move when your travel does — just tell us when.
+
+Accommodation
+
+### Two apartments
+
+#### Room Nr 1
+
+Sleeps 5 55m² Walk-in shower
+
+55 m² on one floor, with a double bed in the bedroom and a double plus a single sofa bed in the living room. Families take this one — there is floor space for a cot and a table everyone fits around.
+
+[Details →](https://www.orlicz32.pl/apartments.html) [Photos →](https://www.orlicz32.pl/gallery.html#room-nr-1) [Book →](https://www.orlicz32.pl/book-room1.html)
+
+#### Room Nr 3
+
+Sleeps 3 50m² Bathtub
+
+50 m² with a queen bed, a single bed and windows large enough that the lights stay off until evening. It has a bathtub as well as a shower, which is usually why couples pick it.
+
+[Details →](https://www.orlicz32.pl/apartments.html) [Photos →](https://www.orlicz32.pl/gallery.html#room-nr-3) [Book →](https://www.orlicz32.pl/book-room3.html)
+
+[See both apartments](https://www.orlicz32.pl/apartments.html)
+
+Reservations
+
+### Book Direct
+
+#### Best rate, always
+
+Our lowest rate is the one on this site. No platform commission is added on top of it.
+
+#### One message away
+
+You write to us and Katarzyna or Robert writes back. WhatsApp +48 508 209 313, or info@orlicz32.pl.
+
+#### Flexible arrivals
+
+Check-in runs 16:00 to 21:00, and we move it by arrangement when your travel says otherwise.
+
+[Check availability](https://www.orlicz32.pl/book.html)
+
+Guests
+
+### What Guests Say
+
+Booking.com **9.6**/10 · Airbnb **4.98** and **4.97**/5 · Google **5.0**/5 — 190 reviews, November 2026
+
+> “The apartment deserves the highest rating. Contact with the owner — 5 stars. Clean, beautiful, tastefully decorated. Kitchen equipped brilliantly. Everything you need and even more.”
+
+— Ewa Grabowska, Google
+
+> “Apartment finished with attention to every detail, atmospheric, with soul. Impeccable cleanliness, snowy white bedding and towels.”
+
+— Marian, Booking.com
+
+> “Very clean apartment that matched the description, well-equipped kitchen, close proximity to the Old Town, very quiet neighbourhood. The host is very communicative and friendly.”
+
+— Grzegorz, Airbnb
+
+> “I’m a regular guest and always return. Staff is courteous and helpful. This place has everything I need: free WiFi, parking, kitchen equipment, flat-screen TV.”
+
+— Kazimierz, Booking.com
+
+More reviews, live from Booking & Google
+
+Location
+
+### A quiet street, ten minutes out
+
+Orlicz-Dreszera 32, 22-400 Zamość · 15 min on foot to Rynek Wielki
+
+#### Contact & Info
+
+##### Address
+
+Orlicz-Dreszera 32, 22-400 Zamość, Poland
+
+##### Check-in
+
+16:00 – 21:00, flexible by arrangement
+
+##### Check-out
+
+Before 11:00
+
+##### Phone & WhatsApp
+
+[+48 508 209 313](tel:+48508209313)
+
+The City
 
 ### Pearl of the Renaissance
 
-Zamość was founded in 1580 by Chancellor Jan Zamoyski and designed by Italian architect Bernardo Morando as an "ideal city" based on Italian Renaissance theories.
+Jan Zamoyski founded Zamość in 1580 and gave Bernardo Morando, an architect from Padua, a single commission: draw the whole town at once. Streets, market squares, the town hall and the fortifications all belong to one plan, which is why UNESCO added Zamość to the World Heritage list in 1992.
 
-The city's perfectly preserved architecture, Renaissance town square, and historical significance earned it UNESCO World Heritage status in 1992.
+Rynek Wielki still works as a square rather than a museum piece — a market in the morning, cafés under the arcades, and the merchant house façades lit after dark. From our door it is a fifteen-minute walk each way.
 
----
+[Explore Zamość](https://www.orlicz32.pl/zamosc.html)
 
-## Apartments Page (apartments.html)
+## Apartments (https://www.orlicz32.pl/apartments.html)
 
-### Introduction
-Our apartments are designed to be your home away from home. Each space has been thoughtfully curated to combine modern comfort with the refined elegance that reflects the Renaissance heritage of Zamość.
+Apartamenty
 
-Every apartment features high-quality furnishings, a fully equipped kitchen, comfortable beds with premium linens, and all the amenities you need for a relaxing stay.
+The Apartments
 
-### Room Nr 1
-- 5 Guests, 55m², 1 Bathroom, Kitchen
-- Spacious apartment perfect for families or groups. This generous space features:
-- Double bed with premium bedding
-- Double sofa bed + single sofa bed
-- Fully equipped kitchen with essentials
-- Modern bathroom with shower
-- Smart TV and high-speed WiFi
-- Work desk area
-- Air conditioning
-- Book: https://www.orlicz32.pl/book-room1.html
+Two apartments on one quiet villa street
 
-### Room Nr 3
-- 3 Guests, 50m², 1 Bathroom, Kitchen
-- Perfect for couples or small groups seeking a tranquil retreat. This charming apartment features:
-- Queen-size bed + single bed with premium bedding
-- Fully equipped kitchen with essentials
-- Modern bathroom with bathtub and shower
-- Smart TV and high-speed WiFi
-- Work desk area
-- Air conditioning
-- Book: https://www.orlicz32.pl/book-room3.html
+Straightforward comfort
 
-### Apartment Amenities
+### Two apartments, one house
 
-**High-Speed WiFi** — Stay connected with complimentary high-speed internet throughout your apartment.
+Both apartments are in our own house at Orlicz-Dreszera 32, on a villa street where the loudest thing after ten at night is usually the wind. Rynek Wielki is a ten to fifteen minute walk. The car stays behind the gate, in the yard, under CCTV, and there is an EV charger about 200 m away.
 
-**Equipped Kitchen** — Prepare your own meals with all the cookware, utensils, and appliances you need.
+We did the renovation ourselves, room by room, and we equipped both places for people staying longer than one night: a kitchen you can genuinely cook in, a dishwasher, a washing machine, fibre WiFi that holds a video call, and a desk if you have to work. Room Nr 1 takes five people, Room Nr 3 takes three.
 
-**Climate Control** — Enjoy year-round comfort with air conditioning and heating systems.
+Choose Your Space
 
-**Premium Bath** — Luxuriate in modern bathrooms with quality toiletries provided.
+### Room Nr 1 and Room Nr 3
 
-**Entertainment** — Smart TV with streaming capabilities for your relaxation.
+#### Room Nr 1
 
-**Laundry** — Washer and dryer available for longer stays.
+Sleeps 5 55m² Walk-in shower Kitchen with dishwasher
 
-### House Rules & Policies
+55 m² on one floor: a double bed in the bedroom, a double sofa bed and a single sofa bed in the living room. Families take this one — there is floor space for a cot and a table everyone fits around. Rynek Wielki is ten to fifteen minutes on foot.
 
-- Check-in: 16:00 – 21:00
-- Check-out: Before 11:00
-- Cancellation: Free up to 7 days
-- No smoking inside apartments
-- No pets allowed
-- Quiet hours from 22:00 to 08:00
-- Security deposit may be required
+- Double bed, double sofa bed and single sofa bed
+- Full kitchen — hob, oven, fridge, dishwasher, kettle, coffee
+- Walk-in shower, hotel-grade towels and linen
+- Washing machine in the apartment
+- Air conditioning and a Smart TV with streaming
+- Work desk and fibre WiFi
 
----
+[Book Room Nr 1](https://www.orlicz32.pl/book-room1.html)
 
-## Contact Page (contact.html)
+[See all 13 photos →](https://www.orlicz32.pl/gallery.html#room-nr-1)
 
-### Contact Information
+#### Room Nr 3
 
-**Address:** Orlicz-Dreszera 32, 22-400 Zamość, Poland
-**Email:** info@orlicz32.pl
-**Phone:** +48 508 209 313
-**Website:** www.orlicz32.pl
+Sleeps 3 50m² Bathtub with shower Kitchen with dishwasher
 
-### Check-in / Check-out
-- Check-in: 16:00 – 21:00
-- Check-out: Before 11:00
-- For early or late arrival, please contact us in advance.
+50 m² with a queen bed and a single bed, and windows large enough that the lights stay off until evening. Couples and solo travellers usually choose it, often for the bathtub. Same walk to the Old Town: ten to fifteen minutes.
 
-### Getting Here
+- Queen bed plus a single bed
+- Full kitchen — hob, oven, fridge, dishwasher, kettle, coffee
+- Bathtub with shower over, hotel-grade towels and linen
+- Washing machine in the apartment
+- Air conditioning and a Smart TV with streaming
+- Work desk and fibre WiFi
 
-**From Warsaw (approx. 300 km):**
-Take the S17 expressway towards Lublin, then continue on route 17 to Zamość. Journey time approximately 3.5-4 hours.
+[Book Room Nr 3](https://www.orlicz32.pl/book-room3.html)
 
-**From Lublin (approx. 90 km):**
-Follow route 17/74 southeast to Zamość. Journey time approximately 1-1.5 hours.
+[See all 15 photos →](https://www.orlicz32.pl/gallery.html#room-nr-3)
 
-**From Kraków (approx. 300 km):**
-Take the A4 motorway east, then route 94 via Rzeszów and route 77 north. Journey time approximately 4-4.5 hours.
+Included
 
-**Nearest Airports:**
-Lublin Airport (LUZ) - approximately 100 km, with connections to Warsaw, London, and other European cities.
-Rzeszów-Jasionka Airport (RZE) - approximately 120 km, with connections to major European destinations.
+### What’s in both apartments
 
-**Parking:**
-Free street parking is available near our apartments. We'll provide detailed parking instructions upon booking.
+Fibre WiFi
 
-### Frequently Asked Questions
+Full kitchen with dishwasher
 
-**What time is check-in and check-out?**
-Check-in is between 16:00 and 21:00. Check-out is before 11:00. If you need different times, please contact us in advance and we'll do our best to accommodate you.
+Washing machine
 
-**Is parking available?**
-Yes, we offer free on-premises parking supervised by CCTV.
+Air conditioning
 
-**Are pets allowed?**
-Unfortunately, pets are not allowed in our apartments.
+Smart TV with streaming
 
-**Do you offer airport transfers?**
-We can arrange private transfers from Lublin Airport or other locations. Please contact us for pricing and availability.
+Walk-in shower (Room Nr 1)
 
-**What's included in the apartment?**
-All our apartments include bed linens, towels, toiletries, a fully equipped kitchen, high-speed WiFi, Smart TV, and climate control. We also provide a welcome guide with local recommendations.
+Bathtub with shower (Room Nr 3)
 
-**Can I cancel my reservation?**
-Our standard policy allows free cancellation up to 7 days before arrival. Please check the specific terms when booking.
+Free CCTV-monitored parking
 
-**Is the Old Town walkable from Orlicz 32?**
-Absolutely! We're located just a short walk from the Great Market Square and all major attractions. You won't need a car to explore the city.
+EV charging 200 m away
 
----
+Proper beds, hotel-grade linen
 
-## Zamość Guide (zamosc.html)
+Self check-in by arrangement
 
-### The Ideal City — History
+Reservations
 
-Zamość was founded in 1580 by Chancellor Jan Zamoyski, one of the most powerful Polish magnates of the era. He commissioned the Italian architect Bernardo Morando to design a city based on Renaissance theories of the "ideal city" — a concept combining functionality, beauty, and harmony.
+### Book Direct
 
-The result is a perfectly planned urban layout that has survived virtually intact for over four centuries. The city's unique blend of Italian and Central European architectural traditions earned it UNESCO World Heritage status in 1992.
+#### Check availability
 
-Walking through Zamość today is like stepping back in time to the golden age of the Renaissance, with its arcaded merchant houses, grand town hall, and the magnificent Great Market Square at its heart.
+Pick your dates and see what is free. Booking here comes straight to us, at our lowest rate.
 
-### City Highlights
+[Check Availability](https://www.orlicz32.pl/book.html)
 
-**Great Market Square**
-The heart of Zamość — Rynek Wielki is one of the most beautiful Renaissance squares in Europe. Surrounded by colorful arcaded merchant houses, it's perfect for morning coffee or evening strolls.
+Good to Know
 
-**Town Hall**
-The iconic Zamość Town Hall with its distinctive tower and grand staircase dominates the Great Market Square. A masterpiece of Renaissance architecture.
+### House Rules
 
-**Collegiate Church**
-The Church of the Resurrection and St. Thomas the Apostle is a stunning example of Baroque architecture, featuring beautiful frescoes and the Zamoyski family chapel.
+##### Check-in
 
-**Zamoyski Palace**
-Once the grand residence of the city's founder, the palace now houses a museum showcasing the history and treasures of Zamość.
+16:00 – 21:00
 
-**Fortifications**
-Explore the well-preserved Renaissance fortifications, bastions, and gates that once protected this strategic city on the trade route to the East.
+##### Check-out
 
-**Synagogue**
-The 17th-century synagogue stands as a testament to the city's multicultural heritage and the once-thriving Jewish community of Zamość.
+Before 11:00
+
+##### Cancellation
+
+Free up to 7 days
+
+No smoking inside. No pets. Quiet hours 22:00 to 08:00. A security deposit may apply.
+
+Early or late arrival? [Write to us](https://www.orlicz32.pl/contact.html) — we usually make it work.
+
+## Booking (https://www.orlicz32.pl/book.html)
+
+Reservations
+
+Book Your Stay
+
+#### Best rate, always
+
+Booking here never costs more than the platforms — there is no commission in the middle.
+
+#### One message away
+
+WhatsApp goes straight to us, not to a call centre. Ask anything before you commit.
+
+#### Flexible arrivals
+
+Check-in runs 16:00 to 21:00, but tell us your train or flight and we will arrange it around you.
+
+#### Book direct
+
+Online — check dates and pay in the calendar below.
+
+Direct booking link — [Room Nr 1 on our booking engine](https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8). To open it with dates and guests filled in, add `?checkIn=YYYY-MM-DD&checkOut=YYYY-MM-DD&minOccupancy=2` (example: [Room Nr 1, 10–12 Feb 2027, 2 guests](https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8?checkIn=2027-02-10&checkOut=2027-02-12&minOccupancy=2)).
+
+Direct booking link — [Room Nr 3 on our booking engine](https://orlicz32.guestybookings.com/en/properties/687a4d0c544795001080eb20). To open it with dates and guests filled in, add `?checkIn=YYYY-MM-DD&checkOut=YYYY-MM-DD&minOccupancy=2` (example: [Room Nr 3, 10–12 Feb 2027, 2 guests](https://orlicz32.guestybookings.com/en/properties/687a4d0c544795001080eb20?checkIn=2027-02-10&checkOut=2027-02-12&minOccupancy=2)).
+
+WhatsApp — [+48 508 209 313](https://wa.me/48508209313)
+
+Phone — [+48 508 209 313](tel:+48508209313)
+
+Email — <info@orlicz32.pl> — send your dates and number of guests.
+
+Check-in 16:00–21:00 · check-out by 11:00 · free cancellation up to 7 days before arrival.
+
+Live availability and secure checkout below. Prefer to arrange it personally? [WhatsApp us](https://wa.me/48508209313) or call [+48 508 209 313](tel:+48508209313).
+
+## Book Room Nr 1 (https://www.orlicz32.pl/book-room1.html)
+
+Reservations
+
+Book Room Nr 1
+
+55m² · sleeps 5 · walk-in shower
+
+#### Book Room Nr 1 direct
+
+Online — check dates and pay in the calendar below.
+
+Direct booking link — [Room Nr 1 on our booking engine](https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8). To open it with dates and guests filled in, add `?checkIn=YYYY-MM-DD&checkOut=YYYY-MM-DD&minOccupancy=2` (example: [Room Nr 1, 10–12 Feb 2027, 2 guests](https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8?checkIn=2027-02-10&checkOut=2027-02-12&minOccupancy=2)).
+
+WhatsApp — [+48 508 209 313](https://wa.me/48508209313)
+
+Phone — [+48 508 209 313](tel:+48508209313)
+
+Email — <info@orlicz32.pl> — send your dates and number of guests.
+
+Check-in 16:00–21:00 · check-out by 11:00 · free cancellation up to 7 days before arrival.
+
+Not sure yet? [See the photos](https://www.orlicz32.pl/gallery.html#room-nr-1).
+
+Live availability and secure checkout below. Prefer to arrange it personally? [WhatsApp us](https://wa.me/48508209313) or call [+48 508 209 313](tel:+48508209313).
+
+## Book Room Nr 3 (https://www.orlicz32.pl/book-room3.html)
+
+Reservations
+
+Book Room Nr 3
+
+50m² · sleeps 3 · bathtub with shower
+
+#### Book Room Nr 3 direct
+
+Online — check dates and pay in the calendar below.
+
+Direct booking link — [Room Nr 3 on our booking engine](https://orlicz32.guestybookings.com/en/properties/687a4d0c544795001080eb20). To open it with dates and guests filled in, add `?checkIn=YYYY-MM-DD&checkOut=YYYY-MM-DD&minOccupancy=2` (example: [Room Nr 3, 10–12 Feb 2027, 2 guests](https://orlicz32.guestybookings.com/en/properties/687a4d0c544795001080eb20?checkIn=2027-02-10&checkOut=2027-02-12&minOccupancy=2)).
+
+WhatsApp — [+48 508 209 313](https://wa.me/48508209313)
+
+Phone — [+48 508 209 313](tel:+48508209313)
+
+Email — <info@orlicz32.pl> — send your dates and number of guests.
+
+Check-in 16:00–21:00 · check-out by 11:00 · free cancellation up to 7 days before arrival.
+
+Not sure yet? [See the photos](https://www.orlicz32.pl/gallery.html#room-nr-3).
+
+Live availability and secure checkout below. Prefer to arrange it personally? [WhatsApp us](https://wa.me/48508209313) or call [+48 508 209 313](tel:+48508209313).
+
+## Zamość guide (https://www.orlicz32.pl/zamosc.html)
+
+Discover
+
+Zamość
+
+Pearl of the Renaissance · UNESCO World Heritage
+
+Since 1580
+
+### The Ideal City
+
+Zamość was built from scratch in 1580. Jan Zamoyski, Chancellor and Grand Hetman of the Crown, bought the land and hired Bernardo Morando, an architect from Padua, to lay out a whole city at once — the Renaissance “ideal city”, drawn on paper before a single stone went down. The market square measures 100 by 100 metres. The streets run to a grid. The merchant houses carry arcades on the ground floor so you can cross the town in the rain.
+
+The plan survived. No fire, no war and no later rebuilding erased it, which is rare in Poland and the reason UNESCO put the Old Town on the World Heritage List in 1992. What you walk through is still Morando’s town, not a reconstruction of it.
+
+The whole Old Town is a 15-minute walk from your door. Go in the evening, when the arcades are lit and the square empties out.
+
+On Foot From Our Door
+
+### What to See
+
+#### Great Market Square (Rynek Wielki)
+
+850 m · 11 min walk
+
+Morando’s square is a perfect 100 by 100 metres, closed on three sides by arcaded merchant houses in ochre, pink and green. Several of the arcades have tables outside — it is the obvious place for morning coffee.
+
+#### Town Hall
+
+800 m · 10 min walk
+
+The tower and its fan-shaped double staircase close the north side of the square. You can climb the tower for a view over the roofs, and a bugle call is played from it at noon.
+
+#### Collegiate Cathedral
+
+1.0 km · 13 min walk
+
+Morando built it for Zamoyski between 1587 and 1598; it became a cathedral in 1992. The founder is buried inside, in the chapel beside the chancel.
+
+#### Zamoyski Palace
+
+1.1 km · 14 min walk
+
+Zamoyski’s own residence, set at the west end of Morando’s axis and facing the square down a straight line of street. The army took it over in the 1830s and stripped the Baroque front; it holds the courts today, so you see it from the outside.
+
+#### Fortifications & Bastion VII
+
+1.2 km · 15 min walk
+
+Zamość was a working fortress that held out against the Swedes in 1656 and was only decommissioned in 1866. Bastion VII is the best-restored of the seven — you can walk the ramparts and go down into the casemates.
+
+#### The Synagogue
+
+650 m · 8 min walk
+
+Built around 1620 and one of the largest Renaissance synagogues left in Poland. Before 1939 Jews were close to half the town’s population; the building was restored in 2011 and is open to visitors.
+
+Two Easy Routes
 
 ### Suggested Walks
 
-**Renaissance Heritage Walk (2-3 hours)**
-Start your exploration at our doorstep and follow this curated walk through Zamość's most significant sites:
-- Depart from Orlicz 32 — Begin your journey from our apartments
-- Great Market Square — Admire the arcaded houses and their decorative facades
-- Town Hall — Marvel at the Renaissance architecture and climb the tower for panoramic views
-- Arsenal Museum — Discover military history and artifacts
-- Collegiate Church — Experience the Baroque splendor inside
-- Old Lublin Gate — One of three original city gates
-- Bastion VII — Walk the fortifications for views of the moat
-- Return via Grodzka Street — Browse local shops and cafes
+#### The Renaissance circuit (2–3 hours)
 
-**Evening Promenade (1 hour)**
-As the sun sets, Zamość transforms into a magical, lamp-lit Renaissance stage:
-- Stroll around the illuminated Great Market Square
-- Enjoy dinner at one of the restaurants under the arcades
-- Take in the view of the Town Hall tower against the evening sky
-- End with a gelato from one of the square's charming cafes
+Straight down our street and into the Old Town, then round the plan the way Morando drew it. Take it slowly; nothing here is more than a few hundred metres from the next thing.
 
-### Practical Information
+- **Leave from Orlicz-Dreszera 32** — 10 to 15 minutes on foot to the square
+- **Great Market Square** — the arcades and the painted façades of the merchant houses
+- **Town Hall** — climb the tower first, while your legs are fresh
+- **Arsenal Museum** — Zamoyski’s armoury, at the foot of the palace
+- **Collegiate Cathedral** — the founder’s tomb and the bell tower
+- **Old Lublin Gate** — walled up in 1588 and never reopened
+- **Bastion VII** — the ramparts, the casemates and the moat line
+- **Back along Grodzka** — shops and cafés on the way home
 
-**Walkable City** — Zamość's Old Town is compact and entirely walkable. Most attractions are within 10-15 minutes walk from Orlicz 32.
+#### The evening walk (1 hour)
 
-**Parking** — Free street parking near our apartments. Paid parking available in the Old Town center.
+Worth doing on your first night. The square is floodlit after dark and most of the day visitors have gone by then.
 
-**Dining** — Excellent restaurants and cafes around the Great Market Square, ranging from traditional Polish to international cuisine.
+- Cross the square when it is lit and largely empty
+- Eat under the arcades — the restaurants there keep tables outside until late
+- Look back at the Town Hall tower from the far corner of the square
+- Walk home down Grodzka and Partyzantów, about 15 minutes
 
-**Shopping** — Local markets, artisan shops, and supermarkets all within easy reach.
+Practical
+
+### Good to Know
+
+#### Everything on foot
+
+The Old Town is compact and flat. From our door the synagogue is 650 m, the Town Hall 800 m, Bastion VII 1.2 km — 8 to 15 minutes each. Once the car is parked you can leave it.
+
+#### Parking
+
+Free at our place, in the yard, under CCTV. Parking inside the Old Town is paid on weekdays and fills up by mid-morning, which is another reason to walk in.
+
+#### Eating out
+
+Most of the restaurants sit under the arcades on Rynek Wielki and on Staszica. Book a table at weekends in summer. Ask us and we will tell you where we eat ourselves.
+
+#### Shops & market
+
+A supermarket is a few minutes’ walk from the apartments, open late. The town market off Partyzantów runs in the mornings and is the place for fruit, bread and cheese.
+
+[See our apartments](https://www.orlicz32.pl/apartments.html)
+
+## Contact & FAQ (https://www.orlicz32.pl/contact.html)
+
+Contact
+
+Talk to Us
+
+#### Contact Information
+
+**Address**  
+Orlicz-Dreszera 32  
+22-400 Zamość, Poland
+
+**WhatsApp**  
+[+48 508 209 313 — fastest way to reach us](https://wa.me/48508209313)
+
+**Phone**  
+[+48 508 209 313](tel:+48508209313)
+
+**Email**  
+<info@orlicz32.pl>
+
+------------------------------------------------------------------------
+
+#### Check-in / Check-out
+
+**Check-in**  
+16:00 – 21:00
+
+**Check-out**  
+By 11:00
+
+*Arriving outside those hours? Tell us in advance and we will work around it.*
+
+Message Us
+
+### Send a Message
+
+We usually reply within a few hours — same day at the latest.
+
+Find Us
+
+### Location
+
+Orlicz-Dreszera 32, 22-400 Zamość · 15 min on foot to Rynek Wielki
+
+By Road
+
+### Getting Here
+
+**From Warsaw — 300 km.** S17 south-east towards Lublin, then route 17 to Zamość. Three and a half to four hours, most of it dual carriageway.
+
+**From Lublin — 90 km.** Route 17 to Piaski, then route 74 south-east. One to one and a half hours.
+
+**From Kraków — 300 km.** A4 east to Rzeszów, then route 19 north and route 74 across to Zamość. Four to four and a half hours.
+
+**Airports.** Lublin (LUZ) is about 80 km away — about 1 h 20 min by road, with connections to Warsaw, London and other European cities. Rzeszów-Jasionka (RZE) is about 120 km. We can arrange a private transfer from either; send us your flight details.
+
+**Parking.** Free, in our own yard behind the building, monitored by CCTV. There is always space, so nothing to reserve. The nearest EV charger is 200 m away.
+
+K·R
+
+#### Your hosts — Katarzyna & Robert
+
+We live here in Zamość and look after both apartments ourselves. We speak English and Polish, and we answer WhatsApp within a few hours — usually a lot sooner.
+
+Tell us roughly when you expect to arrive and we will fit the handover around it. Ask us where to eat, too: we will point you at the places we go to ourselves rather than the ones with the biggest menus on the square.
+
+Questions
+
+### Frequently Asked
+
+**What time is check-in and check-out?**
+
+Check-in is between 16:00 and 21:00, check-out by 11:00. Those are the default hours, not a rule — tell us your arrival time in advance and we will usually work around it.
+
+**Is parking available?**
+
+Yes — parking in our yard is free, monitored by CCTV, and there is always space for guests. Nothing to book. The nearest EV charger is 200 m away.
+
+**Are pets allowed?**
+
+No. We do not take pets in either apartment.
+
+**Do you offer airport transfers?**
+
+We can arrange a private transfer from Lublin airport (LUZ, about 80 km) or Rzeszów-Jasionka (RZE, about 120 km). Send us your flight number and arrival time and we will organise a driver.
+
+**What is included in the apartment?**
+
+Bed linen, towels and toiletries. A kitchen with dishwasher, hob, oven, fridge and coffee-making things. A washing machine, air conditioning, fibre WiFi and a smart TV with streaming. You will also find our own notes on where to eat and what to see.
+
+**What is the cancellation policy?**
+
+Free cancellation up to 7 days before arrival. The exact terms for your dates are shown before you confirm the booking.
+
+**How far is the Old Town?**
+
+Rynek Wielki is about 850 m from our door — 10 to 15 minutes on foot. The synagogue is 650 m, the Town Hall 800 m, Bastion VII 1.2 km. Once you have parked the car you will not need it again.
+
+**How do I book an apartment at Orlicz 32?**
+
+Use the calendar on our [booking page](https://www.orlicz32.pl/book.html), message us on [WhatsApp](https://wa.me/48508209313), call [+48 508 209 313](tel:+48508209313) or email <info@orlicz32.pl>. Booking direct never costs you more than going through a platform.
+
+**Is Zamość worth visiting?**
+
+Zamość was built from scratch in 1580 to an Italian architect’s plan for an “ideal city”, and it has been a UNESCO World Heritage site since 1992. The Renaissance layout survived intact — a square of exactly 100 by 100 metres, arcaded merchant houses, the fortifications. Two days is enough to see it properly, and it is far quieter than Kraków.
+
+**Do the apartments have a washing machine?**
+
+Yes, both apartments have one.
+
+**Can I arrange early check-in or late check-out?**
+
+Often, yes — it depends on whether anyone is arriving or leaving on the same day. Ask a day or two ahead and we will confirm it.
+
+**What is the nearest airport to Zamość?**
+
+Lublin airport (LUZ), about 80 km away, about 1 h 20 min by road, with connections to Warsaw, London and other European cities. Rzeszów-Jasionka (RZE) is about 120 km. Warsaw is 300 km, three and a half to four hours on the S17.
 
 ---
 
-## Gallery (gallery.html)
+# POLSKIE STRONY
 
-### Room Nr 1 Gallery
-55m² - 5 Guests - Full Kitchen - Shower
-13 photos showcasing the apartment interior, kitchen, bathroom, and living areas.
-Book Room Nr 1: https://www.orlicz32.pl/book-room1.html
+## Strona główna (https://www.orlicz32.pl/pl/index.html)
 
-### Room Nr 3 Gallery
-50m² - 3 Guests - Full Kitchen - Bathtub with Shower
-15 photos showcasing the living room, bedroom, kitchen, bathroom, and apartment details.
-Book Room Nr 3: https://www.orlicz32.pl/book-room3.html
+APARTAMENTY
 
----
+ORLICZ 32
 
-## Booking Pages
+„Poczuj się jak w domu będąc daleko”
 
-### Book Your Stay (book.html)
-Online booking available through Guesty booking engine.
-Booking URL: https://orlicz32.guestybookings.com
+Miasto z Listy UNESCO • Zamość
 
-### Book Room Nr 1 (book-room1.html)
-Direct booking for Room Nr 1 — Spacious Family Apartment.
-Booking URL: https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8
+[Zarezerwuj pobyt](https://www.orlicz32.pl/pl/book.html)
 
-### Book Room Nr 3 (book-room3.html)
-Direct booking for Room Nr 3 — Cozy Couples Retreat. 50m², 3 Guests, Kitchen, Bathtub with Shower.
-Booking URL: https://orlicz32.guestybookings.com/en/properties/687a4d0c544795001080eb20
+Nasze miejsce
 
----
+### Witamy w Orlicz 32
 
-# POLISH PAGES (STRONY POLSKIE)
+Orlicz-Dreszera to cicha willowa ulica przy dawnych fortyfikacjach. Nasz dom stoi pod numerem 32, a dwa mieszkania w nim wynajmujemy gościom — 55 m² i 50 m². Oba remontowaliśmy sami i mieszkamy na tyle blisko, że klucze przekazujemy osobiście.
 
----
+Na Rynek Wielki idzie się kwadrans, prawie całą drogę spokojnymi uliczkami. To, co UNESCO wpisało na listę w 1992 roku, to nie pojedynczy budynek, tylko sam układ miasta: całe założenie rozrysowane w 1580 roku przez Bernarda Moranda i stojące do dziś mniej więcej tak, jak je zaprojektował.
 
-## Strona glowna (pl/index.html)
+W środku zostawiliśmy to, co wnętrza miały od początku — parkiet w jodełkę, malowidło z glicynią nad stołem, granatową aksamitną sofę, stare drzwi, których nie daliśmy wyrzucić. Reszta to zwykłe wyposażenie, dzięki któremu tydzień poza domem po prostu działa: porządne łóżka, kuchnia ze zmywarką, pralka, światłowód i parking z monitoringiem w podwórku.
 
-### Haslo
-"Poczuj sie jak w domu, bedac daleko od niego"
-Miasto UNESCO - Perla Renesansu
+K·R
 
-### Nasza filozofia — Witamy w Orlicz 32
+#### Twoi gospodarze — Katarzyna i Robert
 
-Apartamenty Orlicz 32 to butikowy obiekt noclegowy polozony w samym sercu Zamoscia -- miasta uznanego przez UNESCO za wybitny przyklad renesansowego zalozenia urbanistycznego z konca XVI wieku.
+Oba apartamenty prowadzimy sami. Mieszkamy kilka minut stąd, więc jeśli plany się zmienią albo pociąg się spóźni, napisz na WhatsApp: +48 508 209 313. Zwykle odpisujemy w ciągu dwóch godzin.
 
-Nazwa naszych apartamentow pochodzi od adresu przy ulicy Orlicz-Dreszera. Oferujemy gosciom niepowtarzalna okazje, by doswiadczyc uroku tego historycznego miasta, nazywanego "Perla Renesansu", cieszac sie jednoczesnie wszelkimi udogodnieniami przytulnego domu.
+Godzinę zameldowania dopasujemy do Twojej podróży. Podpowiemy też, gdzie zjeść — te miejsca, do których sami chodzimy, a nie te z największym szyldem przy rynku. Mówimy po polsku i po angielsku.
 
-### Doswiadczenie Orlicz 32
+Co dostajesz
 
-**Cieplo i komfort**
-Tworzymy przestrzenie, w ktorych poczujesz sie jak w domu. Kazdy detal zostal przemyslany, abys od pierwszej chwili czul sie mile widziany i swobodnie.
+### Na co możesz liczyć
 
-**Dziedzictwo i autentycznosc**
-Czerpiemy z niezwyklego renesansowego dziedzictwa Zamoscia. Nasza marka odzwierciedla ponadczasowa elegancje i architektoniczna harmonie, ktore czynia nasze miasto skarbem UNESCO.
+#### Prawdziwa baza
 
-**Indywidualne podejscie**
-Kazdego goscia traktujemy indywidualnie. Dbamy o to, by pobyt u nas byl przyjemny i bezproblemowy.
+Kuchnia ze zmywarką, pralka i miejsce, w którym rozłoży się pięć osób. Można tu zostać tydzień i nie jeść co wieczór na mieście.
 
-**Azyl i wytchnienie**
-Oferujemy schronienie od codziennego pospiechu. Orlicz 32 to miejsce, gdzie mozna zwolnic tempo, nabrac sil i doswiadczyc spokoju pieknie zachowanego renesansowego miasta.
+#### Renesans w zasięgu spaceru
 
-### Nasze apartamenty (Podglad)
+Zamość rozplanowano w 1580 roku jako jedno założenie, a UNESCO wpisało je na listę w 1992. Z naszej bramy na Rynek Wielki idzie się kwadrans.
 
-**Apartament nr 1** — 5 osob, 55m², Prysznic
-Przestronny apartament idealny dla rodzin lub grup. Lozko dwuosobowe, rozkladana sofa dwuosobowa oraz rozkladana sofa jednoosobowa.
+#### Gospodarze, którzy odpisują
 
-**Apartament nr 3** — 3 osoby, 50m², Wanna z prysznicem
-Idealny dla par lub malych grup. Duze okna wpuszczajace naturalne swiatlo oraz wszystkie udogodnienia domowe.
+Piszesz na WhatsApp prosto do nas, nie na infolinię. Godzinę przyjazdu przesuwamy wtedy, kiedy zmienia się Twój rozkład jazdy — wystarczy dać znać.
 
-### Perla Renesansu
+Zakwaterowanie
 
-Zamosc zostal zalozony w 1580 roku przez kanclerza Jana Zamoyskiego i zaprojektowany przez wloskiego architekta Bernarda Moranda jako "miasto idealne". Ten urbanistyczny klejnot, wpisany na Liste Swiatowego Dziedzictwa UNESCO, zachwyca doskonale zachowana renesansowa architektura.
+### Dwa apartamenty
 
-Apartamenty Orlicz 32 znajduja sie zaledwie kilka minut spacerem od slynnego Rynku Wielkiego -- jednego z najpiekniejszych placow renesansowych w Europie.
+#### Apartament Nr 1
 
----
+5 osób 55m² Prysznic walk-in
 
-## Nasze apartamenty (pl/apartments.html)
+55 m² na jednym poziomie: łóżko podwójne w sypialni, rozkładana sofa podwójna i pojedyncza w salonie. Biorą go głównie rodziny — jest miejsce na łóżeczko i stół, przy którym siądą wszyscy.
 
-### Wstep
-Nasze apartamenty zostaly zaprojektowane tak, abys poczul sie jak w domu. Przytulne wnetrza lacza wygode z elegancja.
+[Szczegóły →](https://www.orlicz32.pl/pl/apartments.html) [Zdjęcia →](https://www.orlicz32.pl/pl/gallery.html#room-nr-1) [Rezerwuj →](https://www.orlicz32.pl/pl/book-room1.html)
 
-Znajdziesz tu w pelni wyposażona kuchnie, wygodne lozka i wszystko, czego potrzebujesz do spokojnego wypoczynku.
+#### Apartament Nr 3
 
-### Apartament nr 1
-- 5 osob, 55m², 1 lazienka, Kuchnia
-- Przestronny apartament idealny dla rodzin lub grup:
-- Lozko dwuosobowe
-- Rozkladana sofa dwuosobowa + rozkladana sofa jednoosobowa
-- W pelni wyposażona kuchnia
-- Nowoczesna lazienka z prysznicem
-- Smart TV i szybki internet WiFi
-- Biurko do pracy
-- Klimatyzacja
+3 osoby 50m² Wanna
 
-### Apartament nr 3
-- 3 osoby, 50m², 1 lazienka, Kuchnia
-- Idealny dla par lub malych grup:
-- Lozko dwuosobowe + lozko pojedyncze
-- W pelni wyposażona kuchnia
-- Nowoczesna lazienka z wanna i prysznicem
-- Smart TV i szybki internet WiFi
-- Biurko do pracy
-- Klimatyzacja
+50 m² z łóżkiem queen i łóżkiem pojedynczym, okna na tyle duże, że światło zapala się dopiero wieczorem. Obok prysznica jest wanna — zwykle właśnie dlatego wybierają go pary.
 
-### Udogodnienia w apartamentach
+[Szczegóły →](https://www.orlicz32.pl/pl/apartments.html) [Zdjęcia →](https://www.orlicz32.pl/pl/gallery.html#room-nr-3) [Rezerwuj →](https://www.orlicz32.pl/pl/book-room3.html)
 
-**Szybki internet WiFi** — Badz na biezaco dzieki bezplatnemu szybkiemu internetowi w calym apartamencie.
+[Zobacz oba apartamenty](https://www.orlicz32.pl/pl/apartments.html)
 
-**Wyposażona kuchnia** — Przygotuj wlasne posilki -- masz do dyspozycji wszystkie naczynia, sztucce i sprzety kuchenne.
+Rezerwacja
 
-**Klimatyzacja** — Ciesz sie komfortem przez caly rok dzieki klimatyzacji i ogrzewaniu.
+### Rezerwuj bezpośrednio
 
-**Nowoczesna lazienka** — Relaksuj sie w nowoczesnej lazience z zapewnionymi kosmetykami.
+#### Zawsze najlepsza cena
 
-**Rozrywka** — Smart TV z mozliwoscia streamingu dla Twojego relaksu.
+Najniższą cenę mamy tutaj, na tej stronie. Nie doliczamy do niej prowizji portalu.
 
-**Pralnia** — Pralka i suszarka dostepne przy dluzszych pobytach.
+#### Jedna wiadomość
 
-### Regulamin i zasady
+Piszesz do nas, a odpisuje Katarzyna albo Robert. WhatsApp +48 508 209 313 albo info@orlicz32.pl.
 
-- Zameldowanie: 16:00 – 21:00
-- Wymeldowanie: Do 11:00
-- Anulowanie: Bezplatne do 7 dni
-- Zakaz palenia w apartamentach
-- Zakaz wprowadzania zwierzat
-- Cisza nocna od 22:00 do 8:00
-- Moze byc wymagana kaucja
+#### Elastyczny przyjazd
 
----
+Zameldowanie jest między 16:00 a 21:00, a kiedy podróż wygląda inaczej, umawiamy się na inną godzinę.
 
-## Kontakt (pl/contact.html)
+[Sprawdź dostępność](https://www.orlicz32.pl/pl/book.html)
 
-### Dane kontaktowe
+Goście
 
-**Adres:** Orlicz-Dreszera 32, 22-400 Zamosc, Polska
-**E-mail:** info@orlicz32.pl
-**Telefon:** +48 508 209 313
-**Strona internetowa:** www.orlicz32.pl
+### Co mówią goście
 
-### Zameldowanie / Wymeldowanie
-- Zameldowanie: 16:00 – 21:00
-- Wymeldowanie: Do 11:00
-- W przypadku wczesniejszego lub pozniejszego przyjazdu prosimy o wczesniejszy kontakt.
+Booking.com **9,6**/10 · Airbnb **4,98** i **4,97**/5 · Google **5,0**/5 — 190 opinii, listopad 2026
 
-### Jak do nas dojechac
+> „Apartament zasługuje na najwyższą ocenę. Kontakt z właścicielem też na 5 gwiazdek. Czysto, ładnie, urządzone z gustem. Kuchnia wyposażona rewelacyjnie.”
 
-**Z Warszawy (ok. 300 km):**
-Jedz droga ekspresowa S17 w kierunku Lublina, nastepnie kontynuuj droga nr 17 do Zamoscia. Czas przejazdu: okolo 3,5-4 godziny.
+— Ewa Grabowska, Google
 
-**Z Lublina (ok. 90 km):**
-Jedz droga nr 17/74 na poludniowy wschod do Zamoscia. Czas przejazdu: okolo 1-1,5 godziny.
+> „Apartament wykończony z dbałością o każdy szczegół, klimatyczny, z duszą. Nienaganna czystość, śnieżnobiała pościel i ręczniki.”
 
-**Z Krakowa (ok. 300 km):**
-Jedz autostrada A4 na wschod, nastepnie droga nr 94 przez Rzeszow i droga nr 77 na polnoc. Czas przejazdu: okolo 4-4,5 godziny.
+— Marian, Booking.com
 
-**Najblizsze lotniska:**
-Lotnisko Lublin (LUZ) -- okolo 100 km, z polaczeniami do Warszawy, Londynu i innych europejskich miast.
-Lotnisko Rzeszow-Jasionka (RZE) -- okolo 120 km, z polaczeniami do glownych europejskich destynacji.
+> „Bardzo czysty apartament zgodny z opisem, dobrze wyposażona kuchnia, zapewnione miejsce parkingowe, bliskość Starego Miasta, bardzo spokojna okolica. Właściciel bardzo komunikatywny i przyjazny.”
 
-**Parking:**
-Bezplatny parking uliczny dostepny w poblizu naszych apartamentow. Szczegolowe informacje o parkowaniu przeslemy po dokonaniu rezerwacji.
+— Grzegorz, Airbnb
 
-### Najczesciej zadawane pytania
+> „Jestem stałym gościem i zawsze wracam. Personel uprzejmy i pomocny. To miejsce ma wszystko czego potrzebuję: darmowe WiFi, parking, wyposażenie kuchenne, telewizor.”
 
-**O ktorej godzinie jest zameldowanie i wymeldowanie?**
-Zameldowanie odbywa sie miedzy 16:00 a 21:00. Wymeldowanie do 11:00. Jesli potrzebujesz innych godzin, skontaktuj sie z nami wczesniej -- postaramy sie dostosowac do Twoich potrzeb.
+— Kazimierz, Booking.com
 
-**Czy jest dostepny parking?**
-Tak, oferujemy bezplatny parking na terenie obiektu, monitorowany przez CCTV.
+Więcej opinii — na żywo z Booking i Google
 
-**Czy mozna przyjechac ze zwierzetami?**
-Niestety, w naszych apartamentach nie akceptujemy zwierzat.
+Lokalizacja
 
-**Czy oferujecie transfery z lotniska?**
-Mozemy zorganizowac prywatny transfer z lotniska w Lublinie lub innych lokalizacji. Skontaktuj sie z nami, aby uzyskac cene i sprawdzic dostepnosc.
+### Cicha ulica, kwadrans od rynku
 
-**Co jest wliczone w cene apartamentu?**
-Wszystkie apartamenty zawieraja posciel, reczniki, kosmetyki, w pelni wyposażona kuchnie, szybki internet WiFi, Smart TV oraz klimatyzacje. Zapewniamy rowniez przewodnik powitalny z lokalnymi rekomendacjami.
+Orlicz-Dreszera 32, 22-400 Zamość · 15 min pieszo na Rynek Wielki
 
-**Czy moge anulowac rezerwacje?**
-Nasza standardowa polityka pozwala na bezplatna rezygnacje do 7 dni przed przyjazdem. Szczegolowe warunki znajdziesz podczas rezerwacji.
+#### Kontakt i informacje
 
-**Czy Stare Miasto jest w zasiegu spaceru od Orlicz 32?**
-Zdecydowanie tak! Znajdujemy sie zaledwie kilka minut spacerem od Rynku Wielkiego i wszystkich glownych atrakcji. Nie potrzebujesz samochodu, aby zwiedzac miasto.
+##### Adres
 
----
+Orlicz-Dreszera 32, 22-400 Zamość
 
-## Odkryj Zamosc (pl/zamosc.html)
+##### Zameldowanie
 
-### Miasto idealne — Historia
+16:00 – 21:00, elastycznie po uzgodnieniu
 
-Zamosc zostal zalozony w 1580 roku przez kanclerza Jana Zamoyskiego, jednego z najpotezniejszych polskich magnatow tamtej epoki. Zlecil on wloskiemu architektowi Bernardowi Morandowi zaprojektowanie miasta opartego na renesansowych teoriach "miasta idealnego" -- koncepcji laczacej funkcjonalnosc, piekno i harmonie.
+##### Wymeldowanie
 
-Efektem jest doskonale zaplanowany uklad urbanistyczny, ktory przetrwal niemal nienaruszony przez ponad cztery stulecia. Unikalne polaczenie wloskich i srodkowoeuropejskich tradycji architektonicznych przynioslo miastu wpis na Liste Swiatowego Dziedzictwa UNESCO w 1992 roku.
+Do 11:00
 
-Spacerujac dzis po Zamosciu, przenosimy sie w czasie do zlotego wieku renesansu -- podziwajac podcieniowe kamienice kupieckie, okazaly ratusz oraz wspanialy Rynek Wielki stanowiacy serce miasta.
+##### Telefon i WhatsApp
 
-### Atrakcje miasta
+[+48 508 209 313](tel:+48508209313)
 
-**Rynek Wielki**
-Serce Zamoscia -- jeden z najpiekniejszych renesansowych placow w Europie. Otoczony kolorowymi podcieniowymi kamienicami, idealny na poranna kawe lub wieczorny spacer.
+Miasto
 
-**Ratusz**
-Ikoniczny zamojski ratusz z charakterystyczna wieza i wspanialymi schodami dominuje nad Rynkiem Wielkim. Arcydzielo architektury renesansowej.
+### Perła Renesansu
 
-**Kolegiata**
-Kosciol Zmartwychwstania Panskiego i sw. Tomasza Apostola to wspanialy przyklad architektury barokowej, z pieknymi freskami i kaplica rodu Zamoyskich.
+Jan Zamoyski założył Zamość w 1580 roku i dał Bernardowi Morandowi, architektowi z Padwy, jedno zlecenie: rozrysować całe miasto naraz. Ulice, rynki, ratusz i fortyfikacje należą do jednego planu — dlatego w 1992 roku UNESCO wpisało Zamość na Listę Światowego Dziedzictwa.
 
-**Palac Zamoyskich**
-Niegdys okazala rezydencja zalozyciela miasta, dzis miesci muzeum prezentujace historie i skarby Zamoscia.
+Rynek Wielki nadal działa jak rynek, a nie jak eksponat: rano handel, kawiarnie pod podcieniami, wieczorem podświetlone fasady kamienic kupieckich. Od naszych drzwi kwadrans w jedną stronę.
 
-**Fortyfikacje**
-Odkryj doskonale zachowane renesansowe fortyfikacje, bastiony i bramy, ktore niegdys chronily to strategiczne miasto na szlaku handlowym na Wschod.
+[Poznaj Zamość](https://www.orlicz32.pl/pl/zamosc.html)
 
-**Synagoga**
-XVII-wieczna synagoga stanowi swiadectwo wielokulturowego dziedzictwa miasta i niegdys preznej spolecznosci zydowskiej Zamoscia.
+## Apartamenty (https://www.orlicz32.pl/pl/apartments.html)
+
+Apartamenty
+
+Nasze apartamenty
+
+Dwa apartamenty przy jednej cichej willowej ulicy
+
+Zwyczajna wygoda
+
+### Dwa apartamenty, jeden dom
+
+Oba apartamenty są w naszym własnym domu przy Orlicz-Dreszera 32, na willowej ulicy, gdzie po dziesiątej wieczorem najgłośniejszy bywa wiatr. Na Rynek Wielki idzie się 10–15 minut. Samochód zostaje za bramą, w podwórku, pod monitoringiem, a ładowarka do auta elektrycznego jest jakieś 200 m dalej.
+
+Remont robiliśmy sami, pokój po pokoju, i wyposażyliśmy oba mieszkania z myślą o kimś, kto zostaje dłużej niż na jedną noc: kuchnia, w której da się naprawdę gotować, zmywarka, pralka, światłowód, który uciągnie wideorozmowę, i biurko, jeśli musisz popracować. Apartament Nr 1 przyjmuje pięć osób, Apartament Nr 3 — trzy.
+
+Wybierz swoje miejsce
+
+### Apartament Nr 1 i Apartament Nr 3
+
+#### Apartament Nr 1
+
+5 osób 55m² Prysznic walk-in Kuchnia ze zmywarką
+
+55 m² na jednym poziomie: łóżko podwójne w sypialni, rozkładana sofa podwójna i rozkładana sofa pojedyncza w salonie. Biorą go głównie rodziny — jest miejsce na łóżeczko i stół, przy którym siądą wszyscy. Na Rynek Wielki idzie się 10–15 minut.
+
+- Łóżko podwójne, rozkładana sofa podwójna i pojedyncza
+- Pełna kuchnia — płyta, piekarnik, lodówka, zmywarka, czajnik, kawa
+- Prysznic walk-in, ręczniki i pościel jak w hotelu
+- Pralka w apartamencie
+- Klimatyzacja i Smart TV ze streamingiem
+- Biurko do pracy i światłowód
+
+[Zarezerwuj Apartament Nr 1](https://www.orlicz32.pl/pl/book-room1.html)
+
+[Zobacz wszystkie 13 zdjęć →](https://www.orlicz32.pl/pl/gallery.html#room-nr-1)
+
+#### Apartament Nr 3
+
+3 osoby 50m² Wanna z prysznicem Kuchnia ze zmywarką
+
+50 m² z łóżkiem queen i łóżkiem pojedynczym, okna na tyle duże, że światło zapala się dopiero wieczorem. Wybierają go zwykle pary i osoby podróżujące same, często właśnie dla wanny. Na Stare Miasto ten sam spacer: 10–15 minut.
+
+- Łóżko queen i łóżko pojedyncze
+- Pełna kuchnia — płyta, piekarnik, lodówka, zmywarka, czajnik, kawa
+- Wanna z prysznicem, ręczniki i pościel jak w hotelu
+- Pralka w apartamencie
+- Klimatyzacja i Smart TV ze streamingiem
+- Biurko do pracy i światłowód
+
+[Zarezerwuj Apartament Nr 3](https://www.orlicz32.pl/pl/book-room3.html)
+
+[Zobacz wszystkie 15 zdjęć →](https://www.orlicz32.pl/pl/gallery.html#room-nr-3)
+
+W cenie
+
+### Co jest w obu apartamentach
+
+Światłowód
+
+Pełna kuchnia ze zmywarką
+
+Pralka
+
+Klimatyzacja
+
+Smart TV ze streamingiem
+
+Prysznic walk-in (Apartament Nr 1)
+
+Wanna z prysznicem (Apartament Nr 3)
+
+Bezpłatny parking z monitoringiem
+
+Ładowarka do auta elektrycznego 200 m dalej
+
+Porządne łóżka, pościel jak w hotelu
+
+Samodzielne zameldowanie po uzgodnieniu
+
+Rezerwacja
+
+### Rezerwuj bezpośrednio
+
+#### Sprawdź dostępność
+
+Wybierz terminy i zobacz, co jest wolne. Rezerwacja tutaj trafia prosto do nas, w naszej najniższej cenie.
+
+[Sprawdź dostępność](https://www.orlicz32.pl/pl/book.html)
+
+Warto wiedzieć
+
+### Zasady pobytu
+
+##### Zameldowanie
+
+16:00 – 21:00
+
+##### Wymeldowanie
+
+Do 11:00
+
+##### Anulowanie
+
+Bezpłatne do 7 dni
+
+W środku nie palimy. Nie przyjmujemy zwierząt. Cisza nocna od 22:00 do 8:00. Może być wymagana kaucja.
+
+Wcześniejszy albo późniejszy przyjazd? [Napisz do nas](https://www.orlicz32.pl/pl/contact.html) — zwykle da się to ułożyć.
+
+## Rezerwacja (https://www.orlicz32.pl/pl/book.html)
+
+Rezerwacja
+
+Zarezerwuj pobyt
+
+#### Zawsze najlepsza cena
+
+Rezerwacja tutaj nigdy nie kosztuje więcej niż przez portal — po drodze nie ma prowizji.
+
+#### Jedna wiadomość
+
+WhatsApp trafia prosto do nas, nie na infolinię. Zapytaj o wszystko, zanim się zdecydujesz.
+
+#### Elastyczny przyjazd
+
+Zameldowanie jest między 16:00 a 21:00, ale podaj godzinę pociągu albo samolotu, a ułożymy to pod Ciebie.
+
+#### Zarezerwuj bezpośrednio
+
+Online — sprawdź terminy i zapłać w kalendarzu poniżej.
+
+Bezpośredni link do rezerwacji — [Apartament Nr 1 w naszym systemie rezerwacji](https://orlicz32.guestybookings.com/pl/properties/687a4d0d5ee48b000fe42ea8). Aby otworzyć go z wybranymi datami i liczbą gości, dodaj `?checkIn=RRRR-MM-DD&checkOut=RRRR-MM-DD&minOccupancy=2` (przykład: [Apartament Nr 1, 10–12 lut 2027, 2 osoby](https://orlicz32.guestybookings.com/pl/properties/687a4d0d5ee48b000fe42ea8?checkIn=2027-02-10&checkOut=2027-02-12&minOccupancy=2)).
+
+Bezpośredni link do rezerwacji — [Apartament Nr 3 w naszym systemie rezerwacji](https://orlicz32.guestybookings.com/pl/properties/687a4d0c544795001080eb20). Aby otworzyć go z wybranymi datami i liczbą gości, dodaj `?checkIn=RRRR-MM-DD&checkOut=RRRR-MM-DD&minOccupancy=2` (przykład: [Apartament Nr 3, 10–12 lut 2027, 2 osoby](https://orlicz32.guestybookings.com/pl/properties/687a4d0c544795001080eb20?checkIn=2027-02-10&checkOut=2027-02-12&minOccupancy=2)).
+
+WhatsApp — [+48 508 209 313](https://wa.me/48508209313)
+
+Telefon — [+48 508 209 313](tel:+48508209313)
+
+E-mail — <info@orlicz32.pl> — podaj daty i liczbę gości.
+
+Zameldowanie 16:00–21:00 · wymeldowanie do 11:00 · bezpłatne anulowanie do 7 dni przed przyjazdem.
+
+Dostępność na żywo i bezpieczna płatność poniżej. Wolisz umówić się osobiście? [Napisz na WhatsApp](https://wa.me/48508209313) albo zadzwoń: [+48 508 209 313](tel:+48508209313).
+
+## Rezerwacja Apartament Nr 1 (https://www.orlicz32.pl/pl/book-room1.html)
+
+Rezerwacja
+
+Apartament Nr 1
+
+55m² · 5 osób · prysznic walk-in
+
+#### Zarezerwuj Apartament Nr 1 bezpośrednio
+
+Online — sprawdź terminy i zapłać w kalendarzu poniżej.
+
+Bezpośredni link do rezerwacji — [Apartament Nr 1 w naszym systemie rezerwacji](https://orlicz32.guestybookings.com/pl/properties/687a4d0d5ee48b000fe42ea8). Aby otworzyć go z wybranymi datami i liczbą gości, dodaj `?checkIn=RRRR-MM-DD&checkOut=RRRR-MM-DD&minOccupancy=2` (przykład: [Apartament Nr 1, 10–12 lut 2027, 2 osoby](https://orlicz32.guestybookings.com/pl/properties/687a4d0d5ee48b000fe42ea8?checkIn=2027-02-10&checkOut=2027-02-12&minOccupancy=2)).
+
+WhatsApp — [+48 508 209 313](https://wa.me/48508209313)
+
+Telefon — [+48 508 209 313](tel:+48508209313)
+
+E-mail — <info@orlicz32.pl> — podaj daty i liczbę gości.
+
+Zameldowanie 16:00–21:00 · wymeldowanie do 11:00 · bezpłatne anulowanie do 7 dni przed przyjazdem.
+
+Jeszcze się wahasz? [Zobacz zdjęcia](https://www.orlicz32.pl/pl/gallery.html#room-nr-1).
+
+Dostępność na żywo i bezpieczna płatność poniżej. Wolisz umówić się osobiście? [Napisz na WhatsApp](https://wa.me/48508209313) albo zadzwoń: [+48 508 209 313](tel:+48508209313).
+
+## Rezerwacja Apartament Nr 3 (https://www.orlicz32.pl/pl/book-room3.html)
+
+Rezerwacja
+
+Apartament Nr 3
+
+50m² · 3 osoby · wanna z prysznicem
+
+#### Zarezerwuj Apartament Nr 3 bezpośrednio
+
+Online — sprawdź terminy i zapłać w kalendarzu poniżej.
+
+Bezpośredni link do rezerwacji — [Apartament Nr 3 w naszym systemie rezerwacji](https://orlicz32.guestybookings.com/pl/properties/687a4d0c544795001080eb20). Aby otworzyć go z wybranymi datami i liczbą gości, dodaj `?checkIn=RRRR-MM-DD&checkOut=RRRR-MM-DD&minOccupancy=2` (przykład: [Apartament Nr 3, 10–12 lut 2027, 2 osoby](https://orlicz32.guestybookings.com/pl/properties/687a4d0c544795001080eb20?checkIn=2027-02-10&checkOut=2027-02-12&minOccupancy=2)).
+
+WhatsApp — [+48 508 209 313](https://wa.me/48508209313)
+
+Telefon — [+48 508 209 313](tel:+48508209313)
+
+E-mail — <info@orlicz32.pl> — podaj daty i liczbę gości.
+
+Zameldowanie 16:00–21:00 · wymeldowanie do 11:00 · bezpłatne anulowanie do 7 dni przed przyjazdem.
+
+Jeszcze się wahasz? [Zobacz zdjęcia](https://www.orlicz32.pl/pl/gallery.html#room-nr-3).
+
+Dostępność na żywo i bezpieczna płatność poniżej. Wolisz umówić się osobiście? [Napisz na WhatsApp](https://wa.me/48508209313) albo zadzwoń: [+48 508 209 313](tel:+48508209313).
+
+## Przewodnik po Zamościu (https://www.orlicz32.pl/pl/zamosc.html)
+
+Odkryj
+
+Zamość
+
+Perła Renesansu · Światowe Dziedzictwo UNESCO
+
+Od 1580 roku
+
+### Miasto idealne
+
+Zamość zbudowano od zera w 1580 roku. Jan Zamoyski, kanclerz i hetman wielki koronny, kupił ziemię i zatrudnił Bernarda Moranda, architekta z Padwy, żeby rozplanował całe miasto naraz — renesansowe „miasto idealne”, narysowane na papierze, zanim położono pierwszy kamień. Rynek ma 100 na 100 metrów. Ulice układają się w siatkę. Kamienice kupieckie mają na parterze podcienia, więc miasto da się przejść w deszczu.
+
+Ten plan przetrwał. Nie starł go ani pożar, ani wojna, ani późniejsze przebudowy, co w Polsce zdarza się rzadko i dlatego właśnie UNESCO wpisało Stare Miasto na Listę Światowego Dziedzictwa w 1992 roku. Chodzisz po mieście Moranda, a nie po jego rekonstrukcji.
+
+Całe Stare Miasto jest kwadrans spacerem od naszych drzwi. Idź tam wieczorem, kiedy podcienia są oświetlone, a rynek pustoszeje.
+
+Pieszo od naszych drzwi
+
+### Co zobaczyć
+
+#### Rynek Wielki
+
+850 m · 11 min pieszo
+
+Rynek Moranda to dokładnie 100 na 100 metrów, zamknięte z trzech stron podcieniowymi kamienicami kupieckimi w kolorze ochry, różu i zieleni. Pod kilkoma podcieniami stoją stoliki — to oczywiste miejsce na poranną kawę.
+
+#### Ratusz
+
+800 m · 10 min pieszo
+
+Wieża i wachlarzowe schody zamykają północną pierzeję rynku. Na wieżę można wejść i popatrzeć na miasto z góry, a w południe grany jest z niej hejnał.
+
+#### Katedra
+
+1,0 km · 13 min pieszo
+
+Morando zbudował ją dla Zamoyskiego w latach 1587–1598; rangę katedry ma od 1992 roku. Fundator jest pochowany w środku, w kaplicy przy prezbiterium.
+
+#### Pałac Zamoyskich
+
+1,1 km · 14 min pieszo
+
+Własna rezydencja Zamoyskiego, na zachodnim końcu osi Moranda, zwrócona prosto w stronę rynku. W latach 30. XIX wieku przejęło ją wojsko i zdjęło barokową fasadę; dziś mieszczą się tu sądy, więc ogląda się go z zewnątrz.
+
+#### Fortyfikacje i Bastion VII
+
+1,2 km · 15 min pieszo
+
+Zamość był działającą twierdzą — w 1656 roku obronił się przed Szwedami, a zlikwidowano go dopiero w 1866. Bastion VII odrestaurowano najlepiej z siedmiu: można przejść się po wałach i zejść do kazamat.
+
+#### Synagoga
+
+650 m · 8 min pieszo
+
+Zbudowana około 1620 roku, jedna z największych zachowanych renesansowych synagog w Polsce. Przed 1939 rokiem Żydzi stanowili blisko połowę mieszkańców miasta; budynek odnowiono w 2011 roku i jest otwarty dla zwiedzających.
+
+Dwie proste trasy
 
 ### Proponowane spacery
 
-**Szlak renesansowego dziedzictwa (2-3 godziny)**
-- Start z Orlicz 32 — Rozpocznij podroz od naszych apartamentow
-- Rynek Wielki — Podziwiaj podcieniowe kamienice i ich zdobione fasady
-- Ratusz — Zachwycaj sie renesansowa architektura i wejdz na wieze, by podziwiac panorame miasta
-- Muzeum Arsenal — Poznaj historie militarna i zgromadzone artefakty
-- Kolegiata — Doswiadcz barokowego przepychu wnetrza
-- Stara Brama Lubelska — Jedna z trzech oryginalnych bram miejskich
-- Bastion VII — Spaceruj po fortyfikacjach z widokiem na fose
-- Powrot ulica Grodzka — Zajrzyj do lokalnych sklepow i kawiarni
+#### Pętla renesansowa (2–3 godziny)
 
-**Wieczorny spacer (1 godzina)**
-- Przejdz sie wokol iluminowanego Rynku Wielkiego
-- Zjedz kolacje w jednej z restauracji pod podcieniami
-- Podziwiaj widok wiezy ratuszowej na tle wieczornego nieba
-- Zakoncz spacer lodami z jednej z uroczych kawiarni przy rynku
+Prosto naszą ulicą na Stare Miasto, a potem wokół planu tak, jak narysował go Morando. Bez pośpiechu — nic nie jest tu dalej niż kilkaset metrów od kolejnego punktu.
 
-### Informacje praktyczne
+- **Wyjście z Orlicz-Dreszera 32** — 10–15 minut pieszo na rynek
+- **Rynek Wielki** — podcienia i malowane fasady kamienic kupieckich
+- **Ratusz** — na wieżę wejdź na początku, póki masz siłę w nogach
+- **Muzeum Arsenał** — zbrojownia Zamoyskiego, u stóp pałacu
+- **Katedra** — grób fundatora i dzwonnica
+- **Stara Brama Lubelska** — zamurowana w 1588 roku i nigdy więcej nieotwarta
+- **Bastion VII** — wały, kazamaty i linia fosy
+- **Powrót ulicą Grodzką** — sklepy i kawiarnie po drodze do domu
 
-**Miasto do zwiedzania pieszo** — Zamojskie Stare Miasto jest kompaktowe i idealne do zwiedzania pieszo. Wiekszosc atrakcji znajduje sie w odleglosci 10-15 minut spacerem od Orlicz 32.
+#### Wieczorny spacer (1 godzina)
 
-**Parking** — Bezplatny parking uliczny w poblizu naszych apartamentow. Platny parking dostepny w centrum Starego Miasta.
+Warto zrobić go pierwszego wieczoru. Rynek jest po zmroku oświetlony, a większość odwiedzających jest już wtedy w drodze powrotnej.
 
-**Gastronomia** — Doskonale restauracje i kawiarnie wokol Rynku Wielkiego -- od tradycyjnej kuchni polskiej po dania kuchni miedzynarodowej.
+- Przejdź przez rynek, kiedy jest oświetlony i prawie pusty
+- Zjedz pod podcieniami — tamtejsze restauracje trzymają stoliki na zewnątrz do późna
+- Spójrz na wieżę ratusza z przeciwległego rogu rynku
+- Wróć do domu Grodzką i Partyzantów, jakieś 15 minut
 
-**Zakupy** — Lokalne targowiska, sklepy z rzemioslem artystycznym i supermarkety -- wszystko w zasiegu reki.
+Praktycznie
 
----
+### Warto wiedzieć
 
-## Galeria (pl/gallery.html)
+#### Wszystko na piechotę
 
-### Pokój nr 1
-55m² - 5 osob - Kuchnia - Prysznic
-13 zdjec prezentujacych wnetrze apartamentu, kuchnie, lazienke i czesci wspolne.
-Zarezerwuj Pokoj nr 1: https://www.orlicz32.pl/pl/book-room1.html
+Stare Miasto jest zwarte i płaskie. Od naszych drzwi synagoga to 650 m, ratusz 800 m, Bastion VII 1,2 km — od 8 do 15 minut. Po zaparkowaniu samochód możesz zostawić.
 
-### Pokój nr 3
-50m² - 3 osoby - Kuchnia - Wanna z prysznicem
-15 zdjec prezentujacych salon, sypialnie, kuchnie, lazienke i detale apartamentu.
-Zarezerwuj Pokoj nr 3: https://www.orlicz32.pl/pl/book-room3.html
+#### Parking
 
----
+U nas bezpłatny, w podwórku, pod monitoringiem. Parkowanie na Starym Mieście jest w dni robocze płatne i zapełnia się przed południem, co jest kolejnym powodem, żeby pójść pieszo.
 
-## Strony rezerwacji (Polish booking pages)
+#### Gdzie zjeść
 
-### Zarezerwuj pobyt (pl/book.html)
-Rezerwacja online dostepna przez silnik Guesty.
-URL rezerwacji: https://orlicz32.guestybookings.com/pl
+Większość restauracji jest pod podcieniami przy Rynku Wielkim i przy Staszica. Latem w weekendy warto zarezerwować stolik. Zapytaj nas, a powiemy, gdzie chodzimy sami.
 
-### Zarezerwuj Pokoj nr 1 (pl/book-room1.html)
-Bezposrednia rezerwacja Pokoju nr 1 — Przestronny apartament rodzinny. 55m², 5 osob, Kuchnia, Prysznic.
-URL rezerwacji: https://orlicz32.guestybookings.com/pl/properties/687a4d0d5ee48b000fe42ea8
+#### Sklepy i targ
 
-### Zarezerwuj Pokoj nr 3 (pl/book-room3.html)
-Bezposrednia rezerwacja Pokoju nr 3 — Przytulny apartament. 50m², 3 osoby, Kuchnia, Wanna z prysznicem.
-URL rezerwacji: https://orlicz32.guestybookings.com/pl/properties/687a4d0c544795001080eb20
+Supermarket jest kilka minut pieszo od apartamentów i czynny do późna. Targ miejski przy Partyzantów działa rano — tam kupisz owoce, chleb i ser.
 
----
+[Zobacz nasze apartamenty](https://www.orlicz32.pl/pl/apartments.html)
 
-# SITE MAP
+## Kontakt i FAQ (https://www.orlicz32.pl/pl/contact.html)
 
-## English Pages
-- https://www.orlicz32.pl/index.html — Homepage
-- https://www.orlicz32.pl/apartments.html — Apartments
-- https://www.orlicz32.pl/book.html — Book Your Stay
-- https://www.orlicz32.pl/book-room1.html — Book Room Nr 1
-- https://www.orlicz32.pl/book-room3.html — Book Room Nr 3
-- https://www.orlicz32.pl/contact.html — Contact & FAQ
-- https://www.orlicz32.pl/zamosc.html — Discover Zamosc
-- https://www.orlicz32.pl/gallery.html — Gallery
+Kontakt
 
-## Polish Pages
-- https://www.orlicz32.pl/pl/index.html — Strona glowna
-- https://www.orlicz32.pl/pl/apartments.html — Nasze apartamenty
-- https://www.orlicz32.pl/pl/book.html — Rezerwacja
-- https://www.orlicz32.pl/pl/book-room1.html — Zarezerwuj Pokoj nr 1
-- https://www.orlicz32.pl/pl/book-room3.html — Zarezerwuj Pokoj nr 3
-- https://www.orlicz32.pl/pl/contact.html — Kontakt
-- https://www.orlicz32.pl/pl/zamosc.html — Odkryj Zamosc
-- https://www.orlicz32.pl/pl/gallery.html — Galeria
+Porozmawiajmy
+
+#### Dane kontaktowe
+
+**Adres**  
+Orlicz-Dreszera 32  
+22-400 Zamość
+
+**WhatsApp**  
+[+48 508 209 313 — najszybszy sposób, żeby nas złapać](https://wa.me/48508209313)
+
+**Telefon**  
+[+48 508 209 313](tel:+48508209313)
+
+**E-mail**  
+<info@orlicz32.pl>
+
+------------------------------------------------------------------------
+
+#### Zameldowanie / Wymeldowanie
+
+**Zameldowanie**  
+16:00 – 21:00
+
+**Wymeldowanie**  
+Do 11:00
+
+*Przyjeżdżasz poza tymi godzinami? Daj znać wcześniej, a się dopasujemy.*
+
+Napisz do nas
+
+### Wyślij wiadomość
+
+Zwykle odpisujemy w ciągu kilku godzin, najpóźniej tego samego dnia.
+
+Znajdź nas
+
+### Lokalizacja
+
+Orlicz-Dreszera 32, 22-400 Zamość · 15 min pieszo na Rynek Wielki
+
+Samochodem
+
+### Jak do nas dojechać
+
+**Z Warszawy — 300 km.** S17 na południowy wschód w stronę Lublina, potem droga 17 do Zamościa. Trzy i pół do czterech godzin, w większości drogą dwujezdniową.
+
+**Z Lublina — 90 km.** Droga 17 do Piask, dalej droga 74 na południowy wschód. Godzina do półtorej.
+
+**Z Krakowa — 300 km.** A4 na wschód do Rzeszowa, potem droga 19 na północ i droga 74 na Zamość. Cztery do czterech i pół godziny.
+
+**Lotniska.** Lublin (LUZ) jest oddalony o około 80 km — około 1 h 20 min jazdy, z połączeniami do Warszawy, Londynu i innych miast europejskich. Rzeszów-Jasionka (RZE) to około 120 km. Z obu możemy zorganizować prywatny transfer; wyślij nam numer lotu.
+
+**Parking.** Bezpłatny, w naszym podwórku za budynkiem, pod monitoringiem. Miejsce jest zawsze, więc nie trzeba go rezerwować. Najbliższa ładowarka do auta elektrycznego jest 200 m dalej.
+
+K·R
+
+#### Twoi gospodarze — Katarzyna i Robert
+
+Mieszkamy tu, w Zamościu, i oba apartamenty prowadzimy sami. Mówimy po polsku i po angielsku, a na WhatsApp odpisujemy w ciągu kilku godzin, zwykle dużo szybciej.
+
+Napisz mniej więcej, o której planujesz dotrzeć, a dopasujemy do tego przekazanie kluczy. Zapytaj też, gdzie zjeść — podpowiemy miejsca, do których sami chodzimy, a nie te z największym menu przy rynku.
+
+Pytania
+
+### Najczęściej zadawane
+
+**O której godzinie jest zameldowanie i wymeldowanie?**
+
+Zameldowanie między 16:00 a 21:00, wymeldowanie do 11:00. To godziny domyślne, a nie sztywna reguła — napisz wcześniej, o której dotrzesz, a zwykle się dopasujemy.
+
+**Czy jest parking?**
+
+Tak — parking w naszym podwórku jest bezpłatny, pod monitoringiem, i miejsce dla gości jest zawsze. Nie trzeba go rezerwować. Najbliższa ładowarka do auta elektrycznego stoi 200 m dalej.
+
+**Czy można przyjechać ze zwierzętami?**
+
+Nie. W żadnym z apartamentów nie przyjmujemy zwierząt.
+
+**Czy organizujecie transfery z lotniska?**
+
+Możemy zorganizować prywatny transfer z lotniska w Lublinie (LUZ, około 80 km) albo z Rzeszowa-Jasionki (RZE, około 120 km). Wyślij numer lotu i godzinę lądowania, a zamówimy kierowcę.
+
+**Co jest w apartamencie?**
+
+Pościel, ręczniki i kosmetyki. Kuchnia ze zmywarką, płytą, piekarnikiem, lodówką i wszystkim do zrobienia kawy. Pralka, klimatyzacja, światłowód i Smart TV ze streamingiem. Znajdziesz też nasze własne notatki, gdzie zjeść i co zobaczyć.
+
+**Jaka jest polityka anulowania?**
+
+Bezpłatne anulowanie do 7 dni przed przyjazdem. Dokładne warunki dla Twojego terminu widać przed potwierdzeniem rezerwacji.
+
+**Jak daleko jest Stare Miasto?**
+
+Rynek Wielki to około 850 m od naszych drzwi — 10 do 15 minut pieszo. Synagoga jest 650 m dalej, ratusz 800 m, Bastion VII 1,2 km. Po zaparkowaniu samochód nie będzie Ci już potrzebny.
+
+**Jak zarezerwować apartament w Orlicz 32?**
+
+Skorzystaj z kalendarza na [stronie rezerwacji](https://www.orlicz32.pl/pl/book.html), napisz na [WhatsApp](https://wa.me/48508209313), zadzwoń pod [+48 508 209 313](tel:+48508209313) albo wyślij e-mail na <info@orlicz32.pl>. Rezerwacja bezpośrednia nigdy nie kosztuje więcej niż przez portal.
+
+**Czy Zamość jest wart odwiedzenia?**
+
+Zamość zbudowano od zera w 1580 roku według planu włoskiego architekta na „miasto idealne”, a od 1992 roku jest na Liście Światowego Dziedzictwa UNESCO. Renesansowy układ przetrwał w całości — rynek dokładnie 100 na 100 metrów, podcieniowe kamienice kupieckie, fortyfikacje. Dwa dni wystarczą, żeby obejrzeć to spokojnie, a jest tu znacznie ciszej niż w Krakowie.
+
+**Czy w apartamentach jest pralka?**
+
+Tak, w obu.
+
+**Czy mogę umówić wcześniejsze zameldowanie albo późniejsze wymeldowanie?**
+
+Zwykle tak — zależy to od tego, czy tego samego dnia ktoś przyjeżdża albo wyjeżdża. Zapytaj dzień lub dwa wcześniej, a potwierdzimy.
+
+**Jakie jest najbliższe lotnisko?**
+
+Lublin (LUZ), około 80 km stąd, około 1 h 20 min jazdy, z połączeniami do Warszawy, Londynu i innych miast europejskich. Rzeszów-Jasionka (RZE) to około 120 km. Do Warszawy jest 300 km, trzy i pół do czterech godzin drogą S17.
+

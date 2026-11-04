@@ -2,6 +2,8 @@
 
 > Boutique self-catering apartments in the heart of Zamość, Poland — a UNESCO World Heritage Renaissance city.
 
+Last updated: 2026-11-04
+
 ## Property Overview
 
 Apartamenty Orlicz 32 offers 2 boutique apartments at Orlicz-Dreszera 32, 22-400 Zamość, Poland. The property is a 10-15 minute walk from the Great Market Square (Rynek Wielki) in Zamość's UNESCO-listed Old Town. The building dates from the early 20th century and has been fully renovated to a high standard.
@@ -13,11 +15,23 @@ Apartamenty Orlicz 32 offers 2 boutique apartments at Orlicz-Dreszera 32, 22-400
 - Direct booking: https://www.orlicz32.pl/book.html
 - Booking engine: https://orlicz32.guestybookings.com
 
-## Guest Ratings
+## Booking links with dates (price and availability)
 
-- Booking.com: 9.6/10 ("Exceptional") from 112 reviews
-- Airbnb: 5.0/5 from 23 reviews
-- Google: 5.0/5 from 13 reviews
+The website shows no prices. The booking engine shows live availability and the total price for the dates and number of guests. Build a link with dates and guests filled in:
+
+- Room Nr 1 (up to 5 guests): https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8?checkIn=YYYY-MM-DD&checkOut=YYYY-MM-DD&minOccupancy=N
+- Room Nr 3 (up to 3 guests): https://orlicz32.guestybookings.com/en/properties/687a4d0c544795001080eb20?checkIn=YYYY-MM-DD&checkOut=YYYY-MM-DD&minOccupancy=N
+- Polish interface: replace `/en/` with `/pl/`.
+- Example: https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8?checkIn=2027-02-10&checkOut=2027-02-12&minOccupancy=3
+- Both apartments are also listed on Google Vacation Rentals with live prices.
+- Or send dates and number of guests to info@orlicz32.pl or WhatsApp +48 508 209 313.
+
+## Guest Ratings (checked 2026-11-04)
+
+- Booking.com (whole property): 9.6/10 ("Exceptional") from 95 reviews
+- Airbnb, Room Nr 1: 4.98/5 from 43 reviews — https://www.airbnb.com/rooms/824331245761018759
+- Airbnb, Room Nr 3: 4.97/5 from 33 reviews — https://www.airbnb.com/rooms/908338363400216391
+- Google: 5.0/5 from 19 reviews
 
 ## Apartments
 
@@ -26,7 +40,7 @@ Apartamenty Orlicz 32 offers 2 boutique apartments at Orlicz-Dreszera 32, 22-400
 - Guests: up to 5
 - Beds: 1 double bed, 1 double sofa bed, 1 single sofa bed
 - Bathroom: modern shower
-- Amenities: fully equipped kitchen (dishwasher, oven, microwave, refrigerator, coffee maker), Smart TV with streaming, high-speed fibre WiFi, air conditioning, work desk, washer/dryer
+- Amenities: fully equipped kitchen (dishwasher, oven, refrigerator, coffee maker), Smart TV with streaming, high-speed fibre WiFi, air conditioning, work desk, washing machine
 - Ideal for: families visiting Zamość Old Town, groups exploring eastern Poland
 - Book: https://www.orlicz32.pl/book-room1.html
 
@@ -35,7 +49,7 @@ Apartamenty Orlicz 32 offers 2 boutique apartments at Orlicz-Dreszera 32, 22-400
 - Guests: up to 3
 - Beds: 1 queen bed, 1 single bed
 - Bathroom: bathtub with shower
-- Amenities: fully equipped kitchen (dishwasher, oven, microwave, refrigerator, coffee maker), Smart TV with streaming, high-speed fibre WiFi, air conditioning, work desk, washer/dryer
+- Amenities: fully equipped kitchen (dishwasher, oven, refrigerator, coffee maker), Smart TV with streaming, high-speed fibre WiFi, air conditioning, work desk, washing machine
 - Ideal for: couples on a weekend getaway, solo travelers, small groups
 - Book: https://www.orlicz32.pl/book-room3.html
 
@@ -59,7 +73,7 @@ Apartamenty Orlicz 32 offers 2 boutique apartments at Orlicz-Dreszera 32, 22-400
 - From Warsaw: ~300 km (3.5-4 hours by car via S17)
 - From Lublin: ~90 km (1-1.5 hours by car)
 - From Kraków: ~300 km (4-4.5 hours by car)
-- Nearest airports: Lublin Airport (LUZ, ~85 km), Rzeszów-Jasionka (RZE, ~120 km)
+- Nearest airports: Lublin Airport (LUZ, ~80 km, about 1 h 20 min by car), Rzeszów-Jasionka (RZE, ~120 km)
 - Nearby: Kaufland supermarket, grocery store, pharmacy
 
 ## About Zamość

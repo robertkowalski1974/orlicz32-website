@@ -243,7 +243,7 @@ Zameldowanie jest między 16:00 a 21:00, a kiedy podróż wygląda inaczej, umaw
 ## Co mówią goście
 
 ::: {.rating-badge}
-{{< icon star >}} **4,8** — 148 opinii w Booking.com, Airbnb i Google
+{{< icon star >}} Booking.com **9,6**/10 · Airbnb **4,98** i **4,97**/5 · Google **5,0**/5 — 190 opinii, listopad 2026
 :::
 :::
 

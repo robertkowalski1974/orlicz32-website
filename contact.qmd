@@ -32,7 +32,7 @@ format:
               {"@type": "Question", "name": "What time is check-in and check-out at Apartamenty Orlicz 32?", "acceptedAnswer": {"@type": "Answer", "text": "Check-in is between 16:00 and 21:00. Check-out is before 11:00. If you need different times, contact us in advance at +48 508 209 313 or info@orlicz32.pl and we'll do our best to accommodate you."}},
               {"@type": "Question", "name": "Is parking available at Apartamenty Orlicz 32 in Zamość?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, we offer free on-premises parking behind the building, monitored by CCTV. No reservation needed."}},
               {"@type": "Question", "name": "Are pets allowed at Apartamenty Orlicz 32?", "acceptedAnswer": {"@type": "Answer", "text": "Unfortunately, pets are not allowed in our apartments."}},
-              {"@type": "Question", "name": "Do you offer airport transfers to Zamość?", "acceptedAnswer": {"@type": "Answer", "text": "We can arrange private transfers from Lublin Airport (LUZ, approximately 85 km) or Rzeszów-Jasionka Airport (RZE, approximately 120 km). Contact us for pricing and availability."}},
+              {"@type": "Question", "name": "Do you offer airport transfers to Zamość?", "acceptedAnswer": {"@type": "Answer", "text": "We can arrange private transfers from Lublin Airport (LUZ, approximately 80 km) or Rzeszów-Jasionka Airport (RZE, approximately 120 km). Contact us for pricing and availability."}},
               {"@type": "Question", "name": "What is included in the apartment?", "acceptedAnswer": {"@type": "Answer", "text": "All apartments include bed linens, towels, toiletries, a fully equipped kitchen with dishwasher, high-speed fibre WiFi, Smart TV with streaming, air conditioning, washing machine, and a welcome guide with local recommendations."}},
               {"@type": "Question", "name": "What is the cancellation policy?", "acceptedAnswer": {"@type": "Answer", "text": "Our standard policy allows free cancellation up to 7 days before arrival. Please check the specific terms when booking."}},
               {"@type": "Question", "name": "How far is the Old Town from Apartamenty Orlicz 32?", "acceptedAnswer": {"@type": "Answer", "text": "We are located a 10-15 minute walk from the Great Market Square (Rynek Wielki) and all major attractions. The Zamość Synagogue is 650m away, the Town Hall 800m. You won't need a car to explore the city."}},
@@ -40,7 +40,7 @@ format:
               {"@type": "Question", "name": "Is Zamość worth visiting?", "acceptedAnswer": {"@type": "Answer", "text": "Absolutely. Zamość is a UNESCO World Heritage city founded in 1580 as an 'ideal Renaissance city.' It features a perfectly preserved town square, colourful merchant houses, Renaissance fortifications, and a rich multicultural history. It is often called the 'Pearl of the Renaissance.'"}},
               {"@type": "Question", "name": "Do the apartments have a washing machine?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, both apartments have a washing machine available for guests."}},
               {"@type": "Question", "name": "Can I arrange early check-in or late check-out?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, please contact us in advance and we'll do our best to accommodate your schedule. Early check-in and late check-out are subject to availability."}},
-              {"@type": "Question", "name": "What is the nearest airport to Zamość?", "acceptedAnswer": {"@type": "Answer", "text": "The nearest airport is Lublin Airport (LUZ), approximately 85 km away, with connections to Warsaw, London, and other European cities. Rzeszów-Jasionka Airport (RZE) is approximately 120 km away."}}
+              {"@type": "Question", "name": "What is the nearest airport to Zamość?", "acceptedAnswer": {"@type": "Answer", "text": "The nearest airport is Lublin Airport (LUZ), approximately 80 km away, with connections to Warsaw, London, and other European cities. Rzeszów-Jasionka Airport (RZE) is approximately 120 km away."}}
             ]
           }
           </script>
@@ -179,7 +179,7 @@ By 11:00
 
 **From Kraków — 300 km.** A4 east to Rzeszów, then route 19 north and route 74 across to Zamość. Four to four and a half hours.
 
-**Airports.** Lublin (LUZ) is about 85 km away — roughly an hour by road, with connections to Warsaw, London and other European cities. Rzeszów-Jasionka (RZE) is about 120 km. We can arrange a private transfer from either; send us your flight details.
+**Airports.** Lublin (LUZ) is about 80 km away — about 1 h 20 min by road, with connections to Warsaw, London and other European cities. Rzeszów-Jasionka (RZE) is about 120 km. We can arrange a private transfer from either; send us your flight details.
 
 **Parking.** Free, in our own yard behind the building, monitored by CCTV. There is always space, so nothing to reserve. The nearest EV charger is 200 m away.
 :::
@@ -237,7 +237,7 @@ No. We do not take pets in either apartment.
 <details>
 <summary>Do you offer airport transfers?</summary>
 
-We can arrange a private transfer from Lublin airport (LUZ, about 85 km) or Rzeszów-Jasionka (RZE, about 120 km). Send us your flight number and arrival time and we will organise a driver.
+We can arrange a private transfer from Lublin airport (LUZ, about 80 km) or Rzeszów-Jasionka (RZE, about 120 km). Send us your flight number and arrival time and we will organise a driver.
 
 </details>
 
@@ -293,7 +293,7 @@ Often, yes — it depends on whether anyone is arriving or leaving on the same d
 <details>
 <summary>What is the nearest airport to Zamość?</summary>
 
-Lublin airport (LUZ), about 85 km away, roughly an hour by road, with connections to Warsaw, London and other European cities. Rzeszów-Jasionka (RZE) is about 120 km. Warsaw is 300 km, three and a half to four hours on the S17.
+Lublin airport (LUZ), about 80 km away, about 1 h 20 min by road, with connections to Warsaw, London and other European cities. Rzeszów-Jasionka (RZE) is about 120 km. Warsaw is 300 km, three and a half to four hours on the S17.
 
 </details>
 

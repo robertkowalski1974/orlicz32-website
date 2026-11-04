@@ -86,11 +86,15 @@ Zameldowanie jest między 16:00 a 21:00, ale podaj godzinę pociągu albo samolo
 
 Online — sprawdź terminy i zapłać w kalendarzu poniżej.
 
+Bezpośredni link do rezerwacji — [Apartament Nr 1 w naszym systemie rezerwacji](https://orlicz32.guestybookings.com/pl/properties/687a4d0d5ee48b000fe42ea8). Aby otworzyć go z wybranymi datami i liczbą gości, dodaj `?checkIn=RRRR-MM-DD&checkOut=RRRR-MM-DD&minOccupancy=2` (przykład: [Apartament Nr 1, 10–12 lut 2027, 2 osoby](https://orlicz32.guestybookings.com/pl/properties/687a4d0d5ee48b000fe42ea8?checkIn=2027-02-10&checkOut=2027-02-12&minOccupancy=2)).
+
+Bezpośredni link do rezerwacji — [Apartament Nr 3 w naszym systemie rezerwacji](https://orlicz32.guestybookings.com/pl/properties/687a4d0c544795001080eb20). Aby otworzyć go z wybranymi datami i liczbą gości, dodaj `?checkIn=RRRR-MM-DD&checkOut=RRRR-MM-DD&minOccupancy=2` (przykład: [Apartament Nr 3, 10–12 lut 2027, 2 osoby](https://orlicz32.guestybookings.com/pl/properties/687a4d0c544795001080eb20?checkIn=2027-02-10&checkOut=2027-02-12&minOccupancy=2)).
+
 WhatsApp — [+48 508 209 313](https://wa.me/48508209313)
 
 Telefon — [+48 508 209 313](tel:+48508209313)
 
-E-mail — [info@orlicz32.pl](mailto:info@orlicz32.pl)
+E-mail — [info@orlicz32.pl](mailto:info@orlicz32.pl) — podaj daty i liczbę gości.
 
 Zameldowanie 16:00–21:00 · wymeldowanie do 11:00 · bezpłatne anulowanie do 7 dni przed przyjazdem.
 :::
