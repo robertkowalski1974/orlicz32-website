@@ -29,12 +29,12 @@ format:
             "@context": "https://schema.org",
             "@type": "FAQPage",
             "mainEntity": [
-              {"@type": "Question", "name": "What time is check-in and check-out at Apartamenty Orlicz 32?", "acceptedAnswer": {"@type": "Answer", "text": "Check-in is between 16:00 and 21:00. Check-out is before 11:00. If you need different times, contact us in advance at +48 508 209 313 or info@orlicz32.pl and we'll do our best to accommodate you."}},
+              {"@type": "Question", "name": "What time is check-in and check-out at Apartamenty Orlicz 32?", "acceptedAnswer": {"@type": "Answer", "text": "Check-in is between 15:00 and 20:00. Check-out is before 11:00. If you need different times, contact us in advance at +48 508 209 313 or info@orlicz32.pl and we'll do our best to accommodate you."}},
               {"@type": "Question", "name": "Is parking available at Apartamenty Orlicz 32 in Zamość?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, we offer free on-premises parking behind the building, monitored by CCTV. No reservation needed."}},
               {"@type": "Question", "name": "Are pets allowed at Apartamenty Orlicz 32?", "acceptedAnswer": {"@type": "Answer", "text": "Unfortunately, pets are not allowed in our apartments."}},
               {"@type": "Question", "name": "Do you offer airport transfers to Zamość?", "acceptedAnswer": {"@type": "Answer", "text": "We can arrange private transfers from Lublin Airport (LUZ, approximately 80 km) or Rzeszów-Jasionka Airport (RZE, approximately 120 km). Contact us for pricing and availability."}},
               {"@type": "Question", "name": "What is included in the apartment?", "acceptedAnswer": {"@type": "Answer", "text": "All apartments include bed linens, towels, toiletries, a fully equipped kitchen with dishwasher, high-speed fibre WiFi, Smart TV with streaming, air conditioning, washing machine, and a welcome guide with local recommendations."}},
-              {"@type": "Question", "name": "What is the cancellation policy?", "acceptedAnswer": {"@type": "Answer", "text": "Our standard policy allows free cancellation up to 7 days before arrival. Please check the specific terms when booking."}},
+              {"@type": "Question", "name": "What is the cancellation policy?", "acceptedAnswer": {"@type": "Answer", "text": "Our standard policy allows free cancellation up to 1 day before check-in. Please check the specific terms when booking."}},
               {"@type": "Question", "name": "How far is the Old Town from Apartamenty Orlicz 32?", "acceptedAnswer": {"@type": "Answer", "text": "We are located a 10-15 minute walk from the Great Market Square (Rynek Wielki) and all major attractions. The Zamość Synagogue is 650m away, the Town Hall 800m. You won't need a car to explore the city."}},
               {"@type": "Question", "name": "How do I book an apartment at Orlicz 32?", "acceptedAnswer": {"@type": "Answer", "text": "You can book directly on our website at orlicz32.pl/book.html, call +48 508 209 313, message us on WhatsApp at wa.me/48508209313, or email info@orlicz32.pl."}},
               {"@type": "Question", "name": "Is Zamość worth visiting?", "acceptedAnswer": {"@type": "Answer", "text": "Absolutely. Zamość is a UNESCO World Heritage city founded in 1580 as an 'ideal Renaissance city.' It features a perfectly preserved town square, colourful merchant houses, Renaissance fortifications, and a rich multicultural history. It is often called the 'Pearl of the Renaissance.'"}},
@@ -116,7 +116,7 @@ Orlicz-Dreszera 32
 :::
 
 **Check-in**  
-16:00 – 21:00
+15:00 – 20:00
 :::
 
 ::: {.contact-item}
@@ -216,7 +216,7 @@ Tell us roughly when you expect to arrive and we will fit the handover around it
 <details>
 <summary>What time is check-in and check-out?</summary>
 
-Check-in is between 16:00 and 21:00, check-out by 11:00. Those are the default hours, not a rule — tell us your arrival time in advance and we will usually work around it.
+Check-in is between 15:00 and 20:00, check-out by 11:00. Those are the default hours, not a rule — tell us your arrival time in advance and we will usually work around it.
 
 </details>
 
@@ -251,7 +251,7 @@ Bed linen, towels and toiletries. A kitchen with dishwasher, hob, oven, fridge a
 <details>
 <summary>What is the cancellation policy?</summary>
 
-Free cancellation up to 7 days before arrival. The exact terms for your dates are shown before you confirm the booking.
+Free cancellation up to 1 day before check-in. The exact terms for your dates are shown before you confirm the booking.
 
 </details>
 

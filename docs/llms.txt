@@ -54,9 +54,9 @@ The website shows no prices. The booking engine shows live availability and the 
 - Book: https://www.orlicz32.pl/book-room3.html
 
 ## Policies
-- Check-in: 16:00 – 21:00
+- Check-in: 15:00 – 20:00
 - Check-out: before 11:00
-- Cancellation: free up to 7 days before arrival
+- Cancellation: free up to 1 day before check-in
 - Pets: not allowed
 - Smoking: not allowed indoors
 - Quiet hours: 22:00 – 08:00
@@ -84,7 +84,7 @@ Zamość was founded in 1580 by Chancellor Jan Zamoyski and designed by Italian 
 - Q: Are pets allowed? A: No.
 - Q: Is the Old Town walkable from Orlicz 32? A: Yes, 10-15 minutes walk to all major attractions.
 - Q: What is included? A: Linens, towels, toiletries, fully equipped kitchen, high-speed fibre WiFi, Smart TV, air conditioning, welcome guide.
-- Q: Cancellation policy? A: Free cancellation up to 7 days before arrival.
+- Q: Cancellation policy? A: Free cancellation up to 1 day before check-in.
 - Q: Airport transfers? A: Available on request from Lublin or Rzeszów airports.
 - Q: Is there a washing machine? A: Yes, washer available in both apartments.
 - Q: How do I book? A: Book online at orlicz32.pl/book.html, call +48 508 209 313, WhatsApp wa.me/48508209313, or email info@orlicz32.pl.

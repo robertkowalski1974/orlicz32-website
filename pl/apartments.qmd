@@ -230,7 +230,7 @@ Wybierz terminy i zobacz, co jest wolne. Rezerwacja tutaj trafia prosto do nas, 
 
 ::: {.check-time-card}
 #### Zameldowanie
-[16:00 – 21:00]{.time}
+[15:00 – 20:00]{.time}
 :::
 
 ::: {.check-time-card}
@@ -240,7 +240,7 @@ Wybierz terminy i zobacz, co jest wolne. Rezerwacja tutaj trafia prosto do nas, 
 
 ::: {.check-time-card}
 #### Anulowanie
-[Bezpłatne do 7 dni]{.time}
+[Bezpłatne do 1 dnia przed zameldowaniem]{.time}
 :::
 
 :::

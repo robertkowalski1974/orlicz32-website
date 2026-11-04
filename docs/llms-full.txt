@@ -54,9 +54,9 @@ The website shows no prices. The booking engine shows live availability and the 
 - Book: https://www.orlicz32.pl/book-room3.html
 
 ## Policies
-- Check-in: 16:00 – 21:00
+- Check-in: 15:00 – 20:00
 - Check-out: before 11:00
-- Cancellation: free up to 7 days before arrival
+- Cancellation: free up to 1 day before check-in
 - Pets: not allowed
 - Smoking: not allowed indoors
 - Quiet hours: 22:00 – 08:00
@@ -84,7 +84,7 @@ Zamość was founded in 1580 by Chancellor Jan Zamoyski and designed by Italian 
 - Q: Are pets allowed? A: No.
 - Q: Is the Old Town walkable from Orlicz 32? A: Yes, 10-15 minutes walk to all major attractions.
 - Q: What is included? A: Linens, towels, toiletries, fully equipped kitchen, high-speed fibre WiFi, Smart TV, air conditioning, welcome guide.
-- Q: Cancellation policy? A: Free cancellation up to 7 days before arrival.
+- Q: Cancellation policy? A: Free cancellation up to 1 day before check-in.
 - Q: Airport transfers? A: Available on request from Lublin or Rzeszów airports.
 - Q: Is there a washing machine? A: Yes, washer available in both apartments.
 - Q: How do I book? A: Book online at orlicz32.pl/book.html, call +48 508 209 313, WhatsApp wa.me/48508209313, or email info@orlicz32.pl.
@@ -178,7 +178,7 @@ You write to us and Katarzyna or Robert writes back. WhatsApp +48 508 209 313, o
 
 #### Flexible arrivals
 
-Check-in runs 16:00 to 21:00, and we move it by arrangement when your travel says otherwise.
+Check-in runs 15:00 to 20:00, and we move it by arrangement when your travel says otherwise.
 
 [Check availability](https://www.orlicz32.pl/book.html)
 
@@ -220,7 +220,7 @@ Orlicz-Dreszera 32, 22-400 Zamość, Poland
 
 ##### Check-in
 
-16:00 – 21:00, flexible by arrangement
+15:00 – 20:00, flexible by arrangement
 
 ##### Check-out
 
@@ -336,7 +336,7 @@ Good to Know
 
 ##### Check-in
 
-16:00 – 21:00
+15:00 – 20:00
 
 ##### Check-out
 
@@ -344,7 +344,7 @@ Before 11:00
 
 ##### Cancellation
 
-Free up to 7 days
+Free up to 1 day before check-in
 
 No smoking inside. No pets. Quiet hours 22:00 to 08:00. A security deposit may apply.
 
@@ -366,7 +366,7 @@ WhatsApp goes straight to us, not to a call centre. Ask anything before you comm
 
 #### Flexible arrivals
 
-Check-in runs 16:00 to 21:00, but tell us your train or flight and we will arrange it around you.
+Check-in runs 15:00 to 20:00, but tell us your train or flight and we will arrange it around you.
 
 #### Book direct
 
@@ -382,7 +382,7 @@ Phone — [+48 508 209 313](tel:+48508209313)
 
 Email — <info@orlicz32.pl> — send your dates and number of guests.
 
-Check-in 16:00–21:00 · check-out by 11:00 · free cancellation up to 7 days before arrival.
+Check-in 15:00–20:00 · check-out by 11:00 · free cancellation up to 1 day before check-in.
 
 Live availability and secure checkout below. Prefer to arrange it personally? [WhatsApp us](https://wa.me/48508209313) or call [+48 508 209 313](tel:+48508209313).
 
@@ -406,7 +406,7 @@ Phone — [+48 508 209 313](tel:+48508209313)
 
 Email — <info@orlicz32.pl> — send your dates and number of guests.
 
-Check-in 16:00–21:00 · check-out by 11:00 · free cancellation up to 7 days before arrival.
+Check-in 15:00–20:00 · check-out by 11:00 · free cancellation up to 1 day before check-in.
 
 Not sure yet? [See the photos](https://www.orlicz32.pl/gallery.html#room-nr-1).
 
@@ -432,7 +432,7 @@ Phone — [+48 508 209 313](tel:+48508209313)
 
 Email — <info@orlicz32.pl> — send your dates and number of guests.
 
-Check-in 16:00–21:00 · check-out by 11:00 · free cancellation up to 7 days before arrival.
+Check-in 15:00–20:00 · check-out by 11:00 · free cancellation up to 1 day before check-in.
 
 Not sure yet? [See the photos](https://www.orlicz32.pl/gallery.html#room-nr-3).
 
@@ -570,7 +570,7 @@ Orlicz-Dreszera 32
 #### Check-in / Check-out
 
 **Check-in**  
-16:00 – 21:00
+15:00 – 20:00
 
 **Check-out**  
 By 11:00
@@ -617,7 +617,7 @@ Questions
 
 **What time is check-in and check-out?**
 
-Check-in is between 16:00 and 21:00, check-out by 11:00. Those are the default hours, not a rule — tell us your arrival time in advance and we will usually work around it.
+Check-in is between 15:00 and 20:00, check-out by 11:00. Those are the default hours, not a rule — tell us your arrival time in advance and we will usually work around it.
 
 **Is parking available?**
 
@@ -637,7 +637,7 @@ Bed linen, towels and toiletries. A kitchen with dishwasher, hob, oven, fridge a
 
 **What is the cancellation policy?**
 
-Free cancellation up to 7 days before arrival. The exact terms for your dates are shown before you confirm the booking.
+Free cancellation up to 1 day before check-in. The exact terms for your dates are shown before you confirm the booking.
 
 **How far is the Old Town?**
 
@@ -749,7 +749,7 @@ Piszesz do nas, a odpisuje Katarzyna albo Robert. WhatsApp +48 508 209 313 albo 
 
 #### Elastyczny przyjazd
 
-Zameldowanie jest między 16:00 a 21:00, a kiedy podróż wygląda inaczej, umawiamy się na inną godzinę.
+Zameldowanie jest między 15:00 a 20:00, a kiedy podróż wygląda inaczej, umawiamy się na inną godzinę.
 
 [Sprawdź dostępność](https://www.orlicz32.pl/pl/book.html)
 
@@ -791,7 +791,7 @@ Orlicz-Dreszera 32, 22-400 Zamość
 
 ##### Zameldowanie
 
-16:00 – 21:00, elastycznie po uzgodnieniu
+15:00 – 20:00, elastycznie po uzgodnieniu
 
 ##### Wymeldowanie
 
@@ -907,7 +907,7 @@ Warto wiedzieć
 
 ##### Zameldowanie
 
-16:00 – 21:00
+15:00 – 20:00
 
 ##### Wymeldowanie
 
@@ -915,7 +915,7 @@ Do 11:00
 
 ##### Anulowanie
 
-Bezpłatne do 7 dni
+Bezpłatne do 1 dnia przed zameldowaniem
 
 W środku nie palimy. Nie przyjmujemy zwierząt. Cisza nocna od 22:00 do 8:00. Może być wymagana kaucja.
 
@@ -937,7 +937,7 @@ WhatsApp trafia prosto do nas, nie na infolinię. Zapytaj o wszystko, zanim się
 
 #### Elastyczny przyjazd
 
-Zameldowanie jest między 16:00 a 21:00, ale podaj godzinę pociągu albo samolotu, a ułożymy to pod Ciebie.
+Zameldowanie jest między 15:00 a 20:00, ale podaj godzinę pociągu albo samolotu, a ułożymy to pod Ciebie.
 
 #### Zarezerwuj bezpośrednio
 
@@ -953,7 +953,7 @@ Telefon — [+48 508 209 313](tel:+48508209313)
 
 E-mail — <info@orlicz32.pl> — podaj daty i liczbę gości.
 
-Zameldowanie 16:00–21:00 · wymeldowanie do 11:00 · bezpłatne anulowanie do 7 dni przed przyjazdem.
+Zameldowanie 15:00–20:00 · wymeldowanie do 11:00 · bezpłatne anulowanie do 1 dnia przed zameldowaniem.
 
 Dostępność na żywo i bezpieczna płatność poniżej. Wolisz umówić się osobiście? [Napisz na WhatsApp](https://wa.me/48508209313) albo zadzwoń: [+48 508 209 313](tel:+48508209313).
 
@@ -977,7 +977,7 @@ Telefon — [+48 508 209 313](tel:+48508209313)
 
 E-mail — <info@orlicz32.pl> — podaj daty i liczbę gości.
 
-Zameldowanie 16:00–21:00 · wymeldowanie do 11:00 · bezpłatne anulowanie do 7 dni przed przyjazdem.
+Zameldowanie 15:00–20:00 · wymeldowanie do 11:00 · bezpłatne anulowanie do 1 dnia przed zameldowaniem.
 
 Jeszcze się wahasz? [Zobacz zdjęcia](https://www.orlicz32.pl/pl/gallery.html#room-nr-1).
 
@@ -1003,7 +1003,7 @@ Telefon — [+48 508 209 313](tel:+48508209313)
 
 E-mail — <info@orlicz32.pl> — podaj daty i liczbę gości.
 
-Zameldowanie 16:00–21:00 · wymeldowanie do 11:00 · bezpłatne anulowanie do 7 dni przed przyjazdem.
+Zameldowanie 15:00–20:00 · wymeldowanie do 11:00 · bezpłatne anulowanie do 1 dnia przed zameldowaniem.
 
 Jeszcze się wahasz? [Zobacz zdjęcia](https://www.orlicz32.pl/pl/gallery.html#room-nr-3).
 
@@ -1141,7 +1141,7 @@ Orlicz-Dreszera 32
 #### Zameldowanie / Wymeldowanie
 
 **Zameldowanie**  
-16:00 – 21:00
+15:00 – 20:00
 
 **Wymeldowanie**  
 Do 11:00
@@ -1188,7 +1188,7 @@ Pytania
 
 **O której godzinie jest zameldowanie i wymeldowanie?**
 
-Zameldowanie między 16:00 a 21:00, wymeldowanie do 11:00. To godziny domyślne, a nie sztywna reguła — napisz wcześniej, o której dotrzesz, a zwykle się dopasujemy.
+Zameldowanie między 15:00 a 20:00, wymeldowanie do 11:00. To godziny domyślne, a nie sztywna reguła — napisz wcześniej, o której dotrzesz, a zwykle się dopasujemy.
 
 **Czy jest parking?**
 
@@ -1208,7 +1208,7 @@ Pościel, ręczniki i kosmetyki. Kuchnia ze zmywarką, płytą, piekarnikiem, lo
 
 **Jaka jest polityka anulowania?**
 
-Bezpłatne anulowanie do 7 dni przed przyjazdem. Dokładne warunki dla Twojego terminu widać przed potwierdzeniem rezerwacji.
+Bezpłatne anulowanie do 1 dnia przed zameldowaniem. Dokładne warunki dla Twojego terminu widać przed potwierdzeniem rezerwacji.
 
 **Jak daleko jest Stare Miasto?**
 

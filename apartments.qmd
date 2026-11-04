@@ -227,7 +227,7 @@ Pick your dates and see what is free. Booking here comes straight to us, at our 
 
 ::: {.check-time-card}
 #### Check-in
-[16:00 – 21:00]{.time}
+[15:00 – 20:00]{.time}
 :::
 
 ::: {.check-time-card}
@@ -237,7 +237,7 @@ Pick your dates and see what is free. Booking here comes straight to us, at our 
 
 ::: {.check-time-card}
 #### Cancellation
-[Free up to 7 days]{.time}
+[Free up to 1 day before check-in]{.time}
 :::
 
 :::
