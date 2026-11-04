@@ -152,7 +152,7 @@ You have a direct WhatsApp line to us, not a call centre queue. Arrivals move wh
 ::: {.apartment-features}
 [{{< icon bed >}} Sleeps 5]{} [{{< icon area >}} 55m²]{} [{{< icon shower >}} Walk-in shower]{}
 :::
-55 m² on one floor, with a double bed in the bedroom and a double plus a single sofa bed in the living room. Families take this one — there is floor space for a cot and a table everyone fits around.
+55 m² on one floor, with a queen bed in the bedroom and a double plus a single sofa bed in the living room. Families take this one — there is floor space for a cot and a table everyone fits around.
 
 [Details →](apartments.qmd){.btn-details}
 [Photos →](gallery.qmd#room-nr-1){.btn-details}
@@ -171,7 +171,7 @@ You have a direct WhatsApp line to us, not a call centre queue. Arrivals move wh
 ::: {.apartment-features}
 [{{< icon bed >}} Sleeps 3]{} [{{< icon area >}} 50m²]{} [{{< icon bath >}} Bathtub]{}
 :::
-50 m² with a queen bed, a single bed and windows large enough that the lights stay off until evening. It has a bathtub as well as a shower, which is usually why couples pick it.
+50 m² with a king bed, a single bed and windows large enough that the lights stay off until evening. It has a bathtub as well as a shower, which is usually why couples pick it.
 
 [Details →](apartments.qmd){.btn-details}
 [Photos →](gallery.qmd#room-nr-3){.btn-details}

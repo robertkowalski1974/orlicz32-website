@@ -38,7 +38,7 @@ The website shows no prices. The booking engine shows live availability and the 
 ### Room Nr 1 – Spacious Family Apartment
 - Size: 55 m²
 - Guests: up to 5
-- Beds: 1 double bed, 1 double sofa bed, 1 single sofa bed
+- Beds: 1 queen bed, 1 double sofa bed, 1 single sofa bed
 - Bathroom: modern shower
 - Amenities: fully equipped kitchen (dishwasher, oven, refrigerator, coffee maker), Smart TV with streaming, high-speed fibre WiFi, air conditioning, work desk, washing machine
 - Ideal for: families visiting Zamość Old Town, groups exploring eastern Poland
@@ -47,7 +47,7 @@ The website shows no prices. The booking engine shows live availability and the 
 ### Room Nr 3 – Cozy Couples Retreat
 - Size: 50 m²
 - Guests: up to 3
-- Beds: 1 queen bed, 1 single bed
+- Beds: 1 king bed, 1 single bed
 - Bathroom: bathtub with shower
 - Amenities: fully equipped kitchen (dishwasher, oven, refrigerator, coffee maker), Smart TV with streaming, high-speed fibre WiFi, air conditioning, work desk, washing machine
 - Ideal for: couples on a weekend getaway, solo travelers, small groups

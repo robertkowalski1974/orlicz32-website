@@ -94,9 +94,9 @@ Remont robiliśmy sami, pokój po pokoju, i wyposażyliśmy oba mieszkania z my�
 [{{< icon bed >}} 5 osób]{} [{{< icon area >}} 55m²]{} [{{< icon shower >}} Prysznic walk-in]{} [{{< icon kitchen >}} Kuchnia ze zmywarką]{}
 :::
 
-55 m² na jednym poziomie: łóżko podwójne w sypialni, rozkładana sofa podwójna i rozkładana sofa pojedyncza w salonie. Biorą go głównie rodziny — jest miejsce na łóżeczko i stół, przy którym siądą wszyscy. Na Rynek Wielki idzie się 10–15 minut.
+55 m² na jednym poziomie: łóżko queen w sypialni, rozkładana sofa podwójna i rozkładana sofa pojedyncza w salonie. Biorą go głównie rodziny — jest miejsce na łóżeczko i stół, przy którym siądą wszyscy. Na Rynek Wielki idzie się 10–15 minut.
 
-- Łóżko podwójne, rozkładana sofa podwójna i pojedyncza
+- Łóżko queen, rozkładana sofa podwójna i pojedyncza
 - Pełna kuchnia — płyta, piekarnik, lodówka, zmywarka, czajnik, kawa
 - Prysznic walk-in, ręczniki i pościel jak w hotelu
 - Pralka w apartamencie
@@ -126,9 +126,9 @@ Remont robiliśmy sami, pokój po pokoju, i wyposażyliśmy oba mieszkania z my�
 [{{< icon bed >}} 3 osoby]{} [{{< icon area >}} 50m²]{} [{{< icon bath >}} Wanna z prysznicem]{} [{{< icon kitchen >}} Kuchnia ze zmywarką]{}
 :::
 
-50 m² z łóżkiem queen i łóżkiem pojedynczym, okna na tyle duże, że światło zapala się dopiero wieczorem. Wybierają go zwykle pary i osoby podróżujące same, często właśnie dla wanny. Na Stare Miasto ten sam spacer: 10–15 minut.
+50 m² z łóżkiem king i łóżkiem pojedynczym, okna na tyle duże, że światło zapala się dopiero wieczorem. Wybierają go zwykle pary i osoby podróżujące same, często właśnie dla wanny. Na Stare Miasto ten sam spacer: 10–15 minut.
 
-- Łóżko queen i łóżko pojedyncze
+- Łóżko king i łóżko pojedyncze
 - Pełna kuchnia — płyta, piekarnik, lodówka, zmywarka, czajnik, kawa
 - Wanna z prysznicem, ręczniki i pościel jak w hotelu
 - Pralka w apartamencie

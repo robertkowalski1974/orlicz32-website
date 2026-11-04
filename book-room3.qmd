@@ -10,7 +10,7 @@ format:
           <link rel="alternate" hreflang="pl" href="https://www.orlicz32.pl/pl/book-room3.html">
           <link rel="alternate" hreflang="x-default" href="https://www.orlicz32.pl/book-room3.html">
           <meta property="og:title" content="Book Room Nr 3 — Couples Retreat | Orlicz 32">
-          <meta property="og:description" content="50m², up to 3 guests. Queen bed, single bed. Bathtub with shower. Free parking, fibre WiFi.">
+          <meta property="og:description" content="50m², up to 3 guests. King bed, single bed. Bathtub with shower. Free parking, fibre WiFi.">
           <meta property="og:image" content="https://www.orlicz32.pl/images/room3-main.jpg">
           <meta property="og:url" content="https://www.orlicz32.pl/book-room3.html">
           <meta property="og:type" content="website">

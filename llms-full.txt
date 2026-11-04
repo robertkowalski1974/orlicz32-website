@@ -38,7 +38,7 @@ The website shows no prices. The booking engine shows live availability and the 
 ### Room Nr 1 – Spacious Family Apartment
 - Size: 55 m²
 - Guests: up to 5
-- Beds: 1 double bed, 1 double sofa bed, 1 single sofa bed
+- Beds: 1 queen bed, 1 double sofa bed, 1 single sofa bed
 - Bathroom: modern shower
 - Amenities: fully equipped kitchen (dishwasher, oven, refrigerator, coffee maker), Smart TV with streaming, high-speed fibre WiFi, air conditioning, work desk, washing machine
 - Ideal for: families visiting Zamość Old Town, groups exploring eastern Poland
@@ -47,7 +47,7 @@ The website shows no prices. The booking engine shows live availability and the 
 ### Room Nr 3 – Cozy Couples Retreat
 - Size: 50 m²
 - Guests: up to 3
-- Beds: 1 queen bed, 1 single bed
+- Beds: 1 king bed, 1 single bed
 - Bathroom: bathtub with shower
 - Amenities: fully equipped kitchen (dishwasher, oven, refrigerator, coffee maker), Smart TV with streaming, high-speed fibre WiFi, air conditioning, work desk, washing machine
 - Ideal for: couples on a weekend getaway, solo travelers, small groups
@@ -150,7 +150,7 @@ Accommodation
 
 Sleeps 5 55m² Walk-in shower
 
-55 m² on one floor, with a double bed in the bedroom and a double plus a single sofa bed in the living room. Families take this one — there is floor space for a cot and a table everyone fits around.
+55 m² on one floor, with a queen bed in the bedroom and a double plus a single sofa bed in the living room. Families take this one — there is floor space for a cot and a table everyone fits around.
 
 [Details →](https://www.orlicz32.pl/apartments.html) [Photos →](https://www.orlicz32.pl/gallery.html#room-nr-1) [Book →](https://www.orlicz32.pl/book-room1.html)
 
@@ -158,7 +158,7 @@ Sleeps 5 55m² Walk-in shower
 
 Sleeps 3 50m² Bathtub
 
-50 m² with a queen bed, a single bed and windows large enough that the lights stay off until evening. It has a bathtub as well as a shower, which is usually why couples pick it.
+50 m² with a king bed, a single bed and windows large enough that the lights stay off until evening. It has a bathtub as well as a shower, which is usually why couples pick it.
 
 [Details →](https://www.orlicz32.pl/apartments.html) [Photos →](https://www.orlicz32.pl/gallery.html#room-nr-3) [Book →](https://www.orlicz32.pl/book-room3.html)
 
@@ -264,9 +264,9 @@ Choose Your Space
 
 Sleeps 5 55m² Walk-in shower Kitchen with dishwasher
 
-55 m² on one floor: a double bed in the bedroom, a double sofa bed and a single sofa bed in the living room. Families take this one — there is floor space for a cot and a table everyone fits around. Rynek Wielki is ten to fifteen minutes on foot.
+55 m² on one floor: a queen bed in the bedroom, a double sofa bed and a single sofa bed in the living room. Families take this one — there is floor space for a cot and a table everyone fits around. Rynek Wielki is ten to fifteen minutes on foot.
 
-- Double bed, double sofa bed and single sofa bed
+- Queen bed, double sofa bed and single sofa bed
 - Full kitchen — hob, oven, fridge, dishwasher, kettle, coffee
 - Walk-in shower, hotel-grade towels and linen
 - Washing machine in the apartment
@@ -281,9 +281,9 @@ Sleeps 5 55m² Walk-in shower Kitchen with dishwasher
 
 Sleeps 3 50m² Bathtub with shower Kitchen with dishwasher
 
-50 m² with a queen bed and a single bed, and windows large enough that the lights stay off until evening. Couples and solo travellers usually choose it, often for the bathtub. Same walk to the Old Town: ten to fifteen minutes.
+50 m² with a king bed and a single bed, and windows large enough that the lights stay off until evening. Couples and solo travellers usually choose it, often for the bathtub. Same walk to the Old Town: ten to fifteen minutes.
 
-- Queen bed plus a single bed
+- King bed plus a single bed
 - Full kitchen — hob, oven, fridge, dishwasher, kettle, coffee
 - Bathtub with shower over, hotel-grade towels and linen
 - Washing machine in the apartment
@@ -721,7 +721,7 @@ Zakwaterowanie
 
 5 osób 55m² Prysznic walk-in
 
-55 m² na jednym poziomie: łóżko podwójne w sypialni, rozkładana sofa podwójna i pojedyncza w salonie. Biorą go głównie rodziny — jest miejsce na łóżeczko i stół, przy którym siądą wszyscy.
+55 m² na jednym poziomie: łóżko queen w sypialni, rozkładana sofa podwójna i pojedyncza w salonie. Biorą go głównie rodziny — jest miejsce na łóżeczko i stół, przy którym siądą wszyscy.
 
 [Szczegóły →](https://www.orlicz32.pl/pl/apartments.html) [Zdjęcia →](https://www.orlicz32.pl/pl/gallery.html#room-nr-1) [Rezerwuj →](https://www.orlicz32.pl/pl/book-room1.html)
 
@@ -729,7 +729,7 @@ Zakwaterowanie
 
 3 osoby 50m² Wanna
 
-50 m² z łóżkiem queen i łóżkiem pojedynczym, okna na tyle duże, że światło zapala się dopiero wieczorem. Obok prysznica jest wanna — zwykle właśnie dlatego wybierają go pary.
+50 m² z łóżkiem king i łóżkiem pojedynczym, okna na tyle duże, że światło zapala się dopiero wieczorem. Obok prysznica jest wanna — zwykle właśnie dlatego wybierają go pary.
 
 [Szczegóły →](https://www.orlicz32.pl/pl/apartments.html) [Zdjęcia →](https://www.orlicz32.pl/pl/gallery.html#room-nr-3) [Rezerwuj →](https://www.orlicz32.pl/pl/book-room3.html)
 
@@ -835,9 +835,9 @@ Wybierz swoje miejsce
 
 5 osób 55m² Prysznic walk-in Kuchnia ze zmywarką
 
-55 m² na jednym poziomie: łóżko podwójne w sypialni, rozkładana sofa podwójna i rozkładana sofa pojedyncza w salonie. Biorą go głównie rodziny — jest miejsce na łóżeczko i stół, przy którym siądą wszyscy. Na Rynek Wielki idzie się 10–15 minut.
+55 m² na jednym poziomie: łóżko queen w sypialni, rozkładana sofa podwójna i rozkładana sofa pojedyncza w salonie. Biorą go głównie rodziny — jest miejsce na łóżeczko i stół, przy którym siądą wszyscy. Na Rynek Wielki idzie się 10–15 minut.
 
-- Łóżko podwójne, rozkładana sofa podwójna i pojedyncza
+- Łóżko queen, rozkładana sofa podwójna i pojedyncza
 - Pełna kuchnia — płyta, piekarnik, lodówka, zmywarka, czajnik, kawa
 - Prysznic walk-in, ręczniki i pościel jak w hotelu
 - Pralka w apartamencie
@@ -852,9 +852,9 @@ Wybierz swoje miejsce
 
 3 osoby 50m² Wanna z prysznicem Kuchnia ze zmywarką
 
-50 m² z łóżkiem queen i łóżkiem pojedynczym, okna na tyle duże, że światło zapala się dopiero wieczorem. Wybierają go zwykle pary i osoby podróżujące same, często właśnie dla wanny. Na Stare Miasto ten sam spacer: 10–15 minut.
+50 m² z łóżkiem king i łóżkiem pojedynczym, okna na tyle duże, że światło zapala się dopiero wieczorem. Wybierają go zwykle pary i osoby podróżujące same, często właśnie dla wanny. Na Stare Miasto ten sam spacer: 10–15 minut.
 
-- Łóżko queen i łóżko pojedyncze
+- Łóżko king i łóżko pojedyncze
 - Pełna kuchnia — płyta, piekarnik, lodówka, zmywarka, czajnik, kawa
 - Wanna z prysznicem, ręczniki i pościel jak w hotelu
 - Pralka w apartamencie

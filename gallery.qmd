@@ -58,7 +58,7 @@ format:
 
 ![](images/opt/room1/01-960.jpg){group="room1" fig-alt="Living room with sofa bed — Room 1" srcset="images/opt/room1/01-480.webp 480w, images/opt/room1/01-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="eager" decoding="async"}
 
-![](images/opt/room1/02-960.jpg){group="room1" fig-alt="Double bed — Room 1" srcset="images/opt/room1/02-480.webp 480w, images/opt/room1/02-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
+![](images/opt/room1/02-960.jpg){group="room1" fig-alt="Queen bed — Room 1" srcset="images/opt/room1/02-480.webp 480w, images/opt/room1/02-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
 
 ![](images/opt/room1/03-960.jpg){group="room1" fig-alt="Kitchen — Room 1" srcset="images/opt/room1/03-480.webp 480w, images/opt/room1/03-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
 
@@ -107,7 +107,7 @@ format:
 
 ![](images/opt/room3/01-living-960.jpg){group="room3" fig-alt="Living area — Room 3" srcset="images/opt/room3/01-living-480.webp 480w, images/opt/room3/01-living-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="eager" decoding="async"}
 
-![](images/opt/room3/02-bedroom-960.jpg){group="room3" fig-alt="Bedroom with queen bed — Room 3" srcset="images/opt/room3/02-bedroom-480.webp 480w, images/opt/room3/02-bedroom-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
+![](images/opt/room3/02-bedroom-960.jpg){group="room3" fig-alt="Bedroom with king bed — Room 3" srcset="images/opt/room3/02-bedroom-480.webp 480w, images/opt/room3/02-bedroom-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
 
 ![](images/opt/room3/03-kitchen-960.jpg){group="room3" fig-alt="Kitchen — Room 3" srcset="images/opt/room3/03-kitchen-480.webp 480w, images/opt/room3/03-kitchen-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
 
