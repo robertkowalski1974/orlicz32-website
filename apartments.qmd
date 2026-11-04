@@ -227,7 +227,7 @@ Pick your dates and see what is free. Booking here comes straight to us, at our 
 
 ::: {.check-time-card}
 #### Check-in
-[15:00 – 20:00]{.time}
+[From 15:00]{.time}
 :::
 
 ::: {.check-time-card}

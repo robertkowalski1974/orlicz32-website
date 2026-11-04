@@ -221,7 +221,7 @@ Piszesz do nas, a odpisuje Katarzyna albo Robert. WhatsApp +48 508 209 313 albo 
 {{< icon key >}}
 
 ### Elastyczny przyjazd
-Zameldowanie jest między 15:00 a 20:00, a kiedy podróż wygląda inaczej, umawiamy się na inną godzinę.
+Zameldowanie jest od 15:00, bez ustalonej godziny końcowej, a kiedy podróż wygląda inaczej, umawiamy się na inną godzinę.
 :::
 
 :::
@@ -330,7 +330,7 @@ Orlicz-Dreszera 32, 22-400 Zamość
 :::
 ::: {.info-text}
 #### Zameldowanie
-15:00 – 20:00, elastycznie po uzgodnieniu
+Od 15:00, bez ustalonej godziny końcowej
 :::
 :::
 

@@ -54,7 +54,7 @@ The website shows no prices. The booking engine shows live availability and the 
 - Book: https://www.orlicz32.pl/book-room3.html
 
 ## Policies
-- Check-in: 15:00 – 20:00
+- Check-in: from 15:00, no fixed end time (tell us your arrival time)
 - Check-out: before 11:00
 - Cancellation: free up to 1 day before check-in
 - Pets: not allowed

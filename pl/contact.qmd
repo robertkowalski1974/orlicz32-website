@@ -29,7 +29,7 @@ format:
             "@context": "https://schema.org",
             "@type": "FAQPage",
             "mainEntity": [
-              {"@type": "Question", "name": "O której godzinie jest zameldowanie i wymeldowanie w Apartamentach Orlicz 32?", "acceptedAnswer": {"@type": "Answer", "text": "Zameldowanie odbywa się między 15:00 a 20:00. Wymeldowanie do 11:00. Jeśli potrzebujesz innych godzin, skontaktuj się z nami wcześniej pod numerem +48 508 209 313 lub info@orlicz32.pl, a postaramy się dostosować do Twoich potrzeb."}},
+              {"@type": "Question", "name": "O której godzinie jest zameldowanie i wymeldowanie w Apartamentach Orlicz 32?", "acceptedAnswer": {"@type": "Answer", "text": "Zameldowanie od 15:00, bez ustalonej godziny końcowej; prosimy o wcześniejszą informację o godzinie przyjazdu. Wymeldowanie do 11:00. Jeśli potrzebujesz innych godzin, skontaktuj się z nami wcześniej pod numerem +48 508 209 313 lub info@orlicz32.pl, a postaramy się dostosować do Twoich potrzeb."}},
               {"@type": "Question", "name": "Czy w Apartamentach Orlicz 32 w Zamościu jest dostępny parking?", "acceptedAnswer": {"@type": "Answer", "text": "Tak, oferujemy bezpłatny parking na terenie obiektu za budynkiem, monitorowany przez CCTV. Rezerwacja miejsca nie jest wymagana."}},
               {"@type": "Question", "name": "Czy można przyjechać ze zwierzętami do Apartamentów Orlicz 32?", "acceptedAnswer": {"@type": "Answer", "text": "Niestety, w naszych apartamentach nie akceptujemy zwierząt."}},
               {"@type": "Question", "name": "Czy oferujecie transfery z lotniska do Zamościa?", "acceptedAnswer": {"@type": "Answer", "text": "Możemy zorganizować prywatny transfer z lotniska w Lublinie (LUZ, ok. 80 km) lub z lotniska Rzeszów-Jasionka (RZE, ok. 120 km). Skontaktuj się z nami, aby uzyskać cenę i sprawdzić dostępność."}},
@@ -119,7 +119,7 @@ Orlicz-Dreszera 32
 :::
 
 **Zameldowanie**  
-15:00 – 20:00
+Od 15:00, bez ustalonej godziny końcowej
 :::
 
 ::: {.contact-item}
@@ -219,7 +219,7 @@ Napisz mniej więcej, o której planujesz dotrzeć, a dopasujemy do tego przekaz
 <details>
 <summary>O której godzinie jest zameldowanie i wymeldowanie?</summary>
 
-Zameldowanie między 15:00 a 20:00, wymeldowanie do 11:00. To godziny domyślne, a nie sztywna reguła — napisz wcześniej, o której dotrzesz, a zwykle się dopasujemy.
+Zameldowanie od 15:00, bez ustalonej godziny końcowej, wymeldowanie do 11:00. Napisz wcześniej, o której dotrzesz. Jeśli potrzebujesz wcześniejszego zameldowania lub późniejszego wymeldowania, zwykle się dopasujemy.
 
 </details>
 
