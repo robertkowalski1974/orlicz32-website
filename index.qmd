@@ -108,7 +108,7 @@ We are glad to fix a check-in time that suits your journey, and to point you at 
 {{< icon key >}}
 :::
 ### A real home base
-A full kitchen with a dishwasher, a washing machine, and room for five people to spread out. Stay a week without eating in a restaurant every night.
+A full kitchen with a dishwasher, a washing machine, a dryer and room for five people to spread out. Stay a week without eating in a restaurant every night.
 :::
 
 ::: {.feature-card}
@@ -171,7 +171,7 @@ You have a direct WhatsApp line to us, not a call centre queue. Arrivals move wh
 ::: {.apartment-features}
 [{{< icon bed >}} Sleeps 3]{} [{{< icon area >}} 50m²]{} [{{< icon bath >}} Bathtub]{}
 :::
-50 m² with a king bed, a single bed and windows large enough that the lights stay off until evening. It has a bathtub as well as a shower, which is usually why couples pick it.
+50 m² with a king bed, a sofa bed and windows large enough that the lights stay off until evening. It has a bathtub as well as a shower, which is usually why couples pick it.
 
 [Details →](apartments.qmd){.btn-details}
 [Photos →](gallery.qmd#room-nr-3){.btn-details}

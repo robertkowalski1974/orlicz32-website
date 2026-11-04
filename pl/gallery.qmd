@@ -118,7 +118,7 @@ format:
 
 ![](../images/opt/room3/05-view-960.jpg){group="room3" fig-alt="Widok z okna — Apartament Nr 3" srcset="../images/opt/room3/05-view-480.webp 480w, ../images/opt/room3/05-view-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
 
-![](../images/opt/room3/06-room-960.jpg){group="room3" fig-alt="Łóżko pojedyncze i część wypoczynkowa — Apartament Nr 3" srcset="../images/opt/room3/06-room-480.webp 480w, ../images/opt/room3/06-room-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
+![](../images/opt/room3/06-room-960.jpg){group="room3" fig-alt="Rozkładana sofa i część wypoczynkowa — Apartament Nr 3" srcset="../images/opt/room3/06-room-480.webp 480w, ../images/opt/room3/06-room-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
 
 ![](../images/opt/room3/07-bathroom-960.jpg){group="room3" fig-alt="Łazienka z wanną i prysznicem — Apartament Nr 3" srcset="../images/opt/room3/07-bathroom-480.webp 480w, ../images/opt/room3/07-bathroom-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
 

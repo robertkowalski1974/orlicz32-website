@@ -40,16 +40,16 @@ The website shows no prices. The booking engine shows live availability and the 
 - Guests: up to 5
 - Beds: 1 queen bed, 1 double sofa bed, 1 single sofa bed
 - Bathroom: modern shower
-- Amenities: fully equipped kitchen (dishwasher, oven, refrigerator, coffee maker), Smart TV with streaming, high-speed fibre WiFi, air conditioning, work desk, washing machine
+- Amenities: fully equipped kitchen (dishwasher, oven, refrigerator, coffee maker), Smart TV with streaming, high-speed fibre WiFi, air conditioning, work desk, washing machine, dryer
 - Ideal for: families visiting Zamość Old Town, groups exploring eastern Poland
 - Book: https://www.orlicz32.pl/book-room1.html
 
 ### Room Nr 3 – Cozy Couples Retreat
 - Size: 50 m²
 - Guests: up to 3
-- Beds: 1 king bed, 1 single bed
+- Beds: 1 king bed, 1 sofa bed
 - Bathroom: bathtub with shower
-- Amenities: fully equipped kitchen (dishwasher, oven, refrigerator, coffee maker), Smart TV with streaming, high-speed fibre WiFi, air conditioning, work desk, washing machine
+- Amenities: fully equipped kitchen (dishwasher, oven, refrigerator, coffee maker), Smart TV with streaming, high-speed fibre WiFi, air conditioning, work desk, washing machine, dryer
 - Ideal for: couples on a weekend getaway, solo travelers, small groups
 - Book: https://www.orlicz32.pl/book-room3.html
 
@@ -86,7 +86,7 @@ Zamość was founded in 1580 by Chancellor Jan Zamoyski and designed by Italian 
 - Q: What is included? A: Linens, towels, toiletries, fully equipped kitchen, high-speed fibre WiFi, Smart TV, air conditioning, welcome guide.
 - Q: Cancellation policy? A: Free cancellation up to 1 day before check-in.
 - Q: Airport transfers? A: Available on request from Lublin or Rzeszów airports.
-- Q: Is there a washing machine? A: Yes, washer available in both apartments.
+- Q: Is there a washing machine? A: Yes, a washing machine and a dryer in both apartments.
 - Q: How do I book? A: Book online at orlicz32.pl/book.html, call +48 508 209 313, WhatsApp wa.me/48508209313, or email info@orlicz32.pl.
 - Q: Is Zamość worth visiting? A: Absolutely. Zamość is a UNESCO World Heritage city with a perfectly preserved Renaissance town square, colourful merchant houses, and a rich multicultural history. It's often called the "Pearl of the Renaissance."
 

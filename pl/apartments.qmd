@@ -99,7 +99,7 @@ Remont robiliśmy sami, pokój po pokoju, i wyposażyliśmy oba mieszkania z my�
 - Łóżko queen, rozkładana sofa podwójna i pojedyncza
 - Pełna kuchnia — płyta, piekarnik, lodówka, zmywarka, czajnik, kawa
 - Prysznic walk-in, ręczniki i pościel jak w hotelu
-- Pralka w apartamencie
+- Pralka i suszarka do ubrań w apartamencie
 - Klimatyzacja i Smart TV ze streamingiem
 - Biurko do pracy i światłowód
 
@@ -126,12 +126,12 @@ Remont robiliśmy sami, pokój po pokoju, i wyposażyliśmy oba mieszkania z my�
 [{{< icon bed >}} 3 osoby]{} [{{< icon area >}} 50m²]{} [{{< icon bath >}} Wanna z prysznicem]{} [{{< icon kitchen >}} Kuchnia ze zmywarką]{}
 :::
 
-50 m² z łóżkiem king i łóżkiem pojedynczym, okna na tyle duże, że światło zapala się dopiero wieczorem. Wybierają go zwykle pary i osoby podróżujące same, często właśnie dla wanny. Na Stare Miasto ten sam spacer: 10–15 minut.
+50 m² z łóżkiem king i rozkładaną sofą, okna na tyle duże, że światło zapala się dopiero wieczorem. Wybierają go zwykle pary i osoby podróżujące same, często właśnie dla wanny. Na Stare Miasto ten sam spacer: 10–15 minut.
 
-- Łóżko king i łóżko pojedyncze
+- Łóżko king i rozkładana sofa
 - Pełna kuchnia — płyta, piekarnik, lodówka, zmywarka, czajnik, kawa
 - Wanna z prysznicem, ręczniki i pościel jak w hotelu
-- Pralka w apartamencie
+- Pralka i suszarka do ubrań w apartamencie
 - Klimatyzacja i Smart TV ze streamingiem
 - Biurko do pracy i światłowód
 
@@ -162,7 +162,7 @@ Remont robiliśmy sami, pokój po pokoju, i wyposażyliśmy oba mieszkania z my�
 
 {{< icon kitchen >}} Pełna kuchnia ze zmywarką
 
-{{< icon laundry >}} Pralka
+{{< icon laundry >}} Pralka i suszarka do ubrań
 
 {{< icon climate >}} Klimatyzacja
 

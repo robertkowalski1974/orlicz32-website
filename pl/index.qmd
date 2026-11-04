@@ -111,7 +111,7 @@ Godzinę zameldowania dopasujemy do Twojej podróży. Podpowiemy też, gdzie zje
 {{< icon key >}}
 :::
 ### Prawdziwa baza
-Kuchnia ze zmywarką, pralka i miejsce, w którym rozłoży się pięć osób. Można tu zostać tydzień i nie jeść co wieczór na mieście.
+Kuchnia ze zmywarką, pralka, suszarka do ubrań i miejsce, w którym rozłoży się pięć osób. Można tu zostać tydzień i nie jeść co wieczór na mieście.
 :::
 
 ::: {.feature-card}
@@ -174,7 +174,7 @@ Piszesz na WhatsApp prosto do nas, nie na infolinię. Godzinę przyjazdu przesuw
 ::: {.apartment-features}
 [{{< icon bed >}} 3 osoby]{} [{{< icon area >}} 50m²]{} [{{< icon bath >}} Wanna]{}
 :::
-50 m² z łóżkiem king i łóżkiem pojedynczym, okna na tyle duże, że światło zapala się dopiero wieczorem. Obok prysznica jest wanna — zwykle właśnie dlatego wybierają go pary.
+50 m² z łóżkiem king i rozkładaną sofą, okna na tyle duże, że światło zapala się dopiero wieczorem. Obok prysznica jest wanna — zwykle właśnie dlatego wybierają go pary.
 
 [Szczegóły →](apartments.qmd){.btn-details}
 [Zdjęcia →](gallery.qmd#room-nr-3){.btn-details}

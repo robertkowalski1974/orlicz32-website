@@ -38,7 +38,7 @@ format:
               {"@type": "Question", "name": "Jak daleko jest Stare Miasto od Apartamentów Orlicz 32?", "acceptedAnswer": {"@type": "Answer", "text": "Znajdujemy się zaledwie 10-15 minut spacerem od Rynku Wielkiego i wszystkich głównych atrakcji. Synagoga jest w odległości 650 m, Ratusz 800 m. Nie potrzebujesz samochodu, aby zwiedzać miasto."}},
               {"@type": "Question", "name": "Jak zarezerwować apartament w Orlicz 32?", "acceptedAnswer": {"@type": "Answer", "text": "Możesz zarezerwować bezpośrednio na naszej stronie orlicz32.pl/pl/book.html, zadzwonić pod +48 508 209 313, napisać na WhatsApp wa.me/48508209313 lub wysłać email na info@orlicz32.pl."}},
               {"@type": "Question", "name": "Czy Zamość jest wart odwiedzenia?", "acceptedAnswer": {"@type": "Answer", "text": "Zdecydowanie tak. Zamość to miasto wpisane na Listę Światowego Dziedzictwa UNESCO, założone w 1580 roku jako 'idealne miasto renesansowe.' Posiada doskonale zachowany rynek, kolorowe podcieniowe kamienice, renesansowe fortyfikacje i bogatą wielokulturową historię. Często nazywane jest 'Perłą Renesansu.'"}},
-              {"@type": "Question", "name": "Czy w apartamentach jest pralka?", "acceptedAnswer": {"@type": "Answer", "text": "Tak, oba apartamenty posiadają pralkę dostępną dla gości."}},
+              {"@type": "Question", "name": "Czy w apartamentach jest pralka?", "acceptedAnswer": {"@type": "Answer", "text": "Tak, oba apartamenty mają pralkę i suszarkę do ubrań dostępne dla gości."}},
               {"@type": "Question", "name": "Czy mogę umówić się na wcześniejszy check-in lub późniejszy check-out?", "acceptedAnswer": {"@type": "Answer", "text": "Tak, prosimy o wcześniejszy kontakt, a postaramy się dostosować do Twojego harmonogramu. Wcześniejszy check-in i późniejszy check-out zależą od dostępności."}},
               {"@type": "Question", "name": "Jakie jest najbliższe lotnisko do Zamościa?", "acceptedAnswer": {"@type": "Answer", "text": "Najbliższe lotnisko to Lublin Airport (LUZ), oddalone o ok. 80 km, z połączeniami do Warszawy, Londynu i innych miast europejskich. Lotnisko Rzeszów-Jasionka (RZE) jest oddalone o ok. 120 km."}}
             ]
@@ -247,7 +247,7 @@ Możemy zorganizować prywatny transfer z lotniska w Lublinie (LUZ, około 80 km
 <details>
 <summary>Co jest w apartamencie?</summary>
 
-Pościel, ręczniki i kosmetyki. Kuchnia ze zmywarką, płytą, piekarnikiem, lodówką i wszystkim do zrobienia kawy. Pralka, klimatyzacja, światłowód i Smart TV ze streamingiem. Znajdziesz też nasze własne notatki, gdzie zjeść i co zobaczyć.
+Pościel, ręczniki i kosmetyki. Kuchnia ze zmywarką, płytą, piekarnikiem, lodówką i wszystkim do zrobienia kawy. Pralka, suszarka do ubrań, klimatyzacja, światłowód i Smart TV ze streamingiem. Znajdziesz też nasze własne notatki, gdzie zjeść i co zobaczyć.
 
 </details>
 
@@ -282,7 +282,7 @@ Zamość zbudowano od zera w 1580 roku według planu włoskiego architekta na �
 <details>
 <summary>Czy w apartamentach jest pralka?</summary>
 
-Tak, w obu.
+Tak, w obu jest pralka i suszarka do ubrań.
 
 </details>
 

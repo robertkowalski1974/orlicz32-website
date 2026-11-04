@@ -96,7 +96,7 @@ We did the renovation ourselves, room by room, and we equipped both places for p
 - Queen bed, double sofa bed and single sofa bed
 - Full kitchen — hob, oven, fridge, dishwasher, kettle, coffee
 - Walk-in shower, hotel-grade towels and linen
-- Washing machine in the apartment
+- Washing machine and dryer in the apartment
 - Air conditioning and a Smart TV with streaming
 - Work desk and fibre WiFi
 
@@ -123,12 +123,12 @@ We did the renovation ourselves, room by room, and we equipped both places for p
 [{{< icon bed >}} Sleeps 3]{} [{{< icon area >}} 50m²]{} [{{< icon bath >}} Bathtub with shower]{} [{{< icon kitchen >}} Kitchen with dishwasher]{}
 :::
 
-50 m² with a king bed and a single bed, and windows large enough that the lights stay off until evening. Couples and solo travellers usually choose it, often for the bathtub. Same walk to the Old Town: ten to fifteen minutes.
+50 m² with a king bed and a sofa bed, and windows large enough that the lights stay off until evening. Couples and solo travellers usually choose it, often for the bathtub. Same walk to the Old Town: ten to fifteen minutes.
 
-- King bed plus a single bed
+- King bed plus a sofa bed
 - Full kitchen — hob, oven, fridge, dishwasher, kettle, coffee
 - Bathtub with shower over, hotel-grade towels and linen
-- Washing machine in the apartment
+- Washing machine and dryer in the apartment
 - Air conditioning and a Smart TV with streaming
 - Work desk and fibre WiFi
 
@@ -159,7 +159,7 @@ We did the renovation ourselves, room by room, and we equipped both places for p
 
 {{< icon kitchen >}} Full kitchen with dishwasher
 
-{{< icon laundry >}} Washing machine
+{{< icon laundry >}} Washing machine and dryer
 
 {{< icon climate >}} Air conditioning
 

@@ -38,7 +38,7 @@ format:
               {"@type": "Question", "name": "How far is the Old Town from Apartamenty Orlicz 32?", "acceptedAnswer": {"@type": "Answer", "text": "We are located a 10-15 minute walk from the Great Market Square (Rynek Wielki) and all major attractions. The Zamość Synagogue is 650m away, the Town Hall 800m. You won't need a car to explore the city."}},
               {"@type": "Question", "name": "How do I book an apartment at Orlicz 32?", "acceptedAnswer": {"@type": "Answer", "text": "You can book directly on our website at orlicz32.pl/book.html, call +48 508 209 313, message us on WhatsApp at wa.me/48508209313, or email info@orlicz32.pl."}},
               {"@type": "Question", "name": "Is Zamość worth visiting?", "acceptedAnswer": {"@type": "Answer", "text": "Absolutely. Zamość is a UNESCO World Heritage city founded in 1580 as an 'ideal Renaissance city.' It features a perfectly preserved town square, colourful merchant houses, Renaissance fortifications, and a rich multicultural history. It is often called the 'Pearl of the Renaissance.'"}},
-              {"@type": "Question", "name": "Do the apartments have a washing machine?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, both apartments have a washing machine available for guests."}},
+              {"@type": "Question", "name": "Do the apartments have a washing machine?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, both apartments have a washing machine and a dryer available for guests."}},
               {"@type": "Question", "name": "Can I arrange early check-in or late check-out?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, please contact us in advance and we'll do our best to accommodate your schedule. Early check-in and late check-out are subject to availability."}},
               {"@type": "Question", "name": "What is the nearest airport to Zamość?", "acceptedAnswer": {"@type": "Answer", "text": "The nearest airport is Lublin Airport (LUZ), approximately 80 km away, with connections to Warsaw, London, and other European cities. Rzeszów-Jasionka Airport (RZE) is approximately 120 km away."}}
             ]
@@ -244,7 +244,7 @@ We can arrange a private transfer from Lublin airport (LUZ, about 80 km) or Rzes
 <details>
 <summary>What is included in the apartment?</summary>
 
-Bed linen, towels and toiletries. A kitchen with dishwasher, hob, oven, fridge and coffee-making things. A washing machine, air conditioning, fibre WiFi and a smart TV with streaming. You will also find our own notes on where to eat and what to see.
+Bed linen, towels and toiletries. A kitchen with dishwasher, hob, oven, fridge and coffee-making things. A washing machine, a dryer, air conditioning, fibre WiFi and a smart TV with streaming. You will also find our own notes on where to eat and what to see.
 
 </details>
 
@@ -279,7 +279,7 @@ Zamość was built from scratch in 1580 to an Italian architect's plan for an "i
 <details>
 <summary>Do the apartments have a washing machine?</summary>
 
-Yes, both apartments have one.
+Yes, both apartments have a washing machine and a dryer.
 
 </details>
 
