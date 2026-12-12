@@ -1,6 +1,6 @@
 ---
-pagetitle: "Book Room Nr 1 | Apartamenty Orlicz 32"
-description: "Book Room 1: 55m², up to 5 guests, ideal for families. Zamość, 10 min to Old Town. Free parking."
+pagetitle: "Behind the Purple Door · Apartment 1 | Orlicz 32 Zamość"
+description: "55 m² · Up to 5 guests · Walk-in shower · Free parking, full kitchen and air conditioning. Check dates and book direct."
 format:
   html:
     include-in-header:
@@ -9,49 +9,82 @@ format:
           <link rel="alternate" hreflang="en" href="https://www.orlicz32.pl/book-room1.html">
           <link rel="alternate" hreflang="pl" href="https://www.orlicz32.pl/pl/book-room1.html">
           <link rel="alternate" hreflang="x-default" href="https://www.orlicz32.pl/book-room1.html">
-          <meta property="og:title" content="Book Room Nr 1 — Family Apartment | Orlicz 32">
-          <meta property="og:description" content="55m², up to 5 guests. Queen bed, double sofa bed, single sofa bed. Free parking, fibre WiFi.">
-          <meta property="og:image" content="https://www.orlicz32.pl/images/room1-main.jpg">
+          <meta property="og:title" content="Behind the Purple Door · Apartment 1 | Orlicz 32">
+          <meta property="og:description" content="55 m² · Up to 5 guests · Walk-in shower · Free parking, full kitchen and air conditioning. Check dates and book direct.">
+          <meta property="og:image" content="https://www.orlicz32.pl/images/opt/wisteria.webp">
           <meta property="og:url" content="https://www.orlicz32.pl/book-room1.html">
           <meta property="og:type" content="website">
           <meta property="og:locale" content="en_GB">
           <meta property="og:locale:alternate" content="pl_PL">
           <meta property="og:site_name" content="Apartamenty Orlicz 32">
           <meta name="twitter:card" content="summary_large_image">
-          <meta name="twitter:title" content="Book Room 1 | Orlicz 32">
-          <meta name="twitter:description" content="55m² family apartment in Zamość. Book direct.">
-          <meta name="twitter:image" content="https://www.orlicz32.pl/images/room1-main.jpg">
+          <meta name="twitter:title" content="Behind the Purple Door · Apartment 1 | Orlicz 32">
+          <meta name="twitter:description" content="55 m² · Up to 5 guests · Walk-in shower · Free parking, full kitchen and air conditioning. Check dates and book direct.">
+          <meta name="twitter:image" content="https://www.orlicz32.pl/images/opt/wisteria.webp">
           <script type="application/ld+json">
-          {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.orlicz32.pl/index.html"},{"@type":"ListItem","position":2,"name":"Book","item":"https://www.orlicz32.pl/book.html"},{"@type":"ListItem","position":3,"name":"Room Nr 1","item":"https://www.orlicz32.pl/book-room1.html"}]}
+          {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.orlicz32.pl/index.html"},{"@type":"ListItem","position":2,"name":"Book","item":"https://www.orlicz32.pl/book.html"},{"@type":"ListItem","position":3,"name":"Behind the Purple Door","item":"https://www.orlicz32.pl/book-room1.html"}]}
           </script>
 ---
 
-::: {.hero-section .hero--compact .hero--book}
+::: {.hero-section .suite-hero .purple}
 ::: {.hero-content}
+[Apartment 1 · Orlicz 32]{.hero-logo-text}
 
-[Reservations]{.hero-logo-text}
+<h1 class="hero-title">Behind the Purple Door</h1>
 
-[Book Room Nr 1]{.hero-title}
+[55 m² · Up to 5 guests · Walk-in shower]{.hero-tagline}
 
-::: {.hero-divider}
-[]{.line}
-[]{.diamond}
-[]{.line}
-:::
-
-[55m² · sleeps 5 · walk-in shower]{.hero-tagline}
-
+[Check availability ↓](#calendar){.btn-book-large}
 :::
 :::
 
+::: {.section .section-light .suite-tour .purple}
+::: {.container}
+::: {.suite-text}
+[Inside the apartment]{.room-number}
 
-<!-- BOOKING CONTACT INFO (for AI agents and alternative booking) -->
+## Around the table
+
+A queen bed in the bedroom, a double sofa bed and a single sofa bed in the living room. A table for five under a wisteria mural.
+
+The kitchen has a dishwasher, hob and oven. You’ll have a washer and dryer, air conditioning, fibre WiFi and free parking in our courtyard.
+
+[View all photos →](gallery.qmd#room-nr-1){.quiet-link}
+:::
+::: {.suite-pictures}
+![](images/opt/purple-door.webp){fig-alt="Purple Door of apartment 1" srcset="images/opt/purple-door-small.webp 550w, images/opt/purple-door.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="1600" loading="lazy" decoding="async"}
+
+![](images/opt/oak.webp){fig-alt="Living room with sliding wooden doors" srcset="images/opt/oak-small.webp 550w, images/opt/oak.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="900" loading="lazy" decoding="async"}
+:::
+:::
+:::
+
+::: {#calendar .booking-options .purple}
+## Dates and prices
+
+[Open calendar in a new tab ↗](https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8){.btn-gold target="_blank" rel="noopener"}
+:::
+
+::: {.booking-page-container}
+
+::: {.widget-intro}
+Live availability and secure checkout below. Prefer to arrange it personally? [WhatsApp us](https://wa.me/48508209313) or call [+48 508 209 313](tel:+48508209313).
+:::
+
+::: {.widget-frame}
+<iframe
+  src="https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8"
+  class="booking-iframe"
+  title="Book apartment 1 - Apartamenty Orlicz 32"
+  allow="payment"
+  loading="lazy"
+></iframe>
+:::
+
+:::
+
 ::: {.booking-contact-info}
-### Book Room Nr 1 direct
-
-Online — check dates and pay in the calendar below.
-
-Direct booking link — [Room Nr 1 on our booking engine](https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8). To open it with dates and guests filled in, add `?checkIn=YYYY-MM-DD&checkOut=YYYY-MM-DD&minOccupancy=2` (example: [Room Nr 1, 10–12 Feb 2027, 2 guests](https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8?checkIn=2027-02-10&checkOut=2027-02-12&minOccupancy=2)).
+### Contact your hosts
 
 WhatsApp — [+48 508 209 313](https://wa.me/48508209313)
 
@@ -62,24 +95,4 @@ Email — [info@orlicz32.pl](mailto:info@orlicz32.pl) — send your dates and nu
 Check-in from 15:00 · check-out by 11:00 · free cancellation up to 1 day before check-in.
 
 Not sure yet? [See the photos](gallery.qmd#room-nr-1).
-:::
-
-
-<!-- BOOKING WIDGET -->
-::: {.booking-page-container}
-
-::: {.widget-intro}
-Live availability and secure checkout below. Prefer to arrange it personally? [WhatsApp us](https://wa.me/48508209313) or call [+48 508 209 313](tel:+48508209313).
-:::
-
-::: {.widget-frame}
-<iframe
-  src="https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8" 
-  class="booking-iframe"
-  title="Book Room Nr 1 - Apartamenty Orlicz 32"
-  allow="payment"
-  loading="lazy"
-></iframe>
-:::
-
 :::

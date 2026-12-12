@@ -1,0 +1,25 @@
+<svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="wood" x2=".28" y2="1">
+      <stop stop-color="#fff" stop-opacity=".14"/>
+      <stop offset=".25" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#140515" stop-opacity=".36"/>
+    </linearGradient>
+    <linearGradient id="brass" x2=".7" y2="1">
+      <stop stop-color="#9d6835"/><stop offset=".38" stop-color="#ffecb6"/><stop offset=".58" stop-color="#dfaf56"/><stop offset="1" stop-color="#9b5b28"/>
+    </linearGradient>
+    <path id="panels" d="M22 51V27Q30 24 37 24V45Q30 46 22 51ZM43 44V23Q50 22 57 23V44Q50 43 43 44ZM63 45V24Q70 24 78 27V51Q70 46 63 45ZM21 67Q50 42 79 67Q50 94 21 67ZM22 85Q30 90 37 91V129H22ZM43 92Q50 93 57 92V129H43ZM63 91Q70 90 78 85V129H63ZM22 136H37V180H22ZM43 136H57V180H43ZM63 136H78V180H63Z"/>
+  </defs>
+  <path fill="url(#wood)" d="M0 0h100v200H0z"/>
+  <g fill="none" stroke-width="1.85">
+    <path d="M4 197V4H96V197" stroke="#ffe8b5" opacity=".8"/>
+    <path d="M8 197V8H92V197" stroke="#240e17" opacity=".5"/>
+    <use href="#panels" stroke="#32151c" opacity=".76"/>
+    <use href="#panels" y="1.7" stroke="#f1ca94" opacity=".75"/>
+  </g>
+  <path d="M13 92v21" stroke="#261511" stroke-width="7" stroke-linecap="round"/>
+  <path d="M13 92v21" stroke="url(#brass)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M13 98h14" stroke="#2b1812" stroke-width="5" stroke-linecap="round"/>
+  <path d="M13 97h14" stroke="#ffe3a3" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="13" cy="73" r="3" fill="url(#brass)"/>
+</svg>

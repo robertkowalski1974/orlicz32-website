@@ -21,7 +21,8 @@ website:
   navbar:
     background: "#2D2926"
     foreground: "#FFFFFF"
-    logo: images/logo.webp
+    pinned: true
+    logo: images/arcade.svg
     logo-alt: "Apartamenty Orlicz 32"
     title: false
     left:
@@ -36,7 +37,7 @@ website:
       - text: "Contact"
         href: contact.qmd
     right:
-      - text: "Book Now"
+      - text: "Book now"
         href: book.qmd
       - text: "PL"
         href: pl/index.qmd
@@ -49,7 +50,7 @@ website:
         <div class="footer-logo">ORLICZ 32</div>
         <div class="footer-tagline">"Feel like home while you are away"</div>
         <div class="footer-address">Orlicz-Dreszera 32, 22-400 Zamość, Poland</div>
-        <div class="footer-copyright">© 2025 Apartamenty Orlicz 32. All rights reserved.</div>
+        <div class="footer-copyright">© 2026 Apartamenty Orlicz 32. All rights reserved.</div>
       </div>
 
 format:
@@ -59,6 +60,7 @@ format:
       - custom.scss
     lightbox: true
     toc: false
+    anchor-sections: false
     page-layout: full
     shortcodes:
       - _includes/icons.lua
@@ -79,6 +81,7 @@ format:
           height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <!-- End Google Tag Manager (noscript) -->
     include-after-body:
+      - file: _includes/stay.html
       - text: |
           <!-- WhatsApp Floating Button -->
           <div class="whatsapp-float">
@@ -89,3 +92,9 @@ format:
             </a>
             <span class="whatsapp-tooltip">Chat with us</span>
           </div>
+          <script>
+          if (document.documentElement.lang === 'pl') {
+            document.querySelector('.whatsapp-tooltip').textContent = 'Napisz do nas';
+            document.querySelector('.whatsapp-button').setAttribute('aria-label', 'Napisz na WhatsApp');
+          }
+          </script>

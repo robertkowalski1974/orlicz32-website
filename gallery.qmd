@@ -1,6 +1,6 @@
 ---
-pagetitle: "Photo Gallery | Apartamenty Orlicz 32"
-description: "Photos of our boutique apartments in Zamość. Room 1 (55m², 5 guests) and Room 3 (50m², 3 guests)."
+pagetitle: "Apartment gallery | Orlicz 32 Zamość"
+description: "See the Purple Door and Red Door apartments in Zamość, from the living rooms to the kitchens and bathrooms."
 format:
   html:
     include-in-header:
@@ -9,8 +9,8 @@ format:
           <link rel="alternate" hreflang="en" href="https://www.orlicz32.pl/gallery.html">
           <link rel="alternate" hreflang="pl" href="https://www.orlicz32.pl/pl/gallery.html">
           <link rel="alternate" hreflang="x-default" href="https://www.orlicz32.pl/gallery.html">
-          <meta property="og:title" content="Photo Gallery | Apartamenty Orlicz 32">
-          <meta property="og:description" content="Browse photos of our boutique apartments in Zamość, Poland.">
+          <meta property="og:title" content="Apartment gallery | Orlicz 32">
+          <meta property="og:description" content="See the Purple Door and Red Door apartments in Zamość, from the living rooms to the kitchens and bathrooms.">
           <meta property="og:image" content="https://www.orlicz32.pl/images/room3-main.jpg">
           <meta property="og:url" content="https://www.orlicz32.pl/gallery.html">
           <meta property="og:type" content="website">
@@ -18,8 +18,8 @@ format:
           <meta property="og:locale:alternate" content="pl_PL">
           <meta property="og:site_name" content="Apartamenty Orlicz 32">
           <meta name="twitter:card" content="summary_large_image">
-          <meta name="twitter:title" content="Gallery | Orlicz 32 Zamość">
-          <meta name="twitter:description" content="Photos of boutique apartments in Zamość.">
+          <meta name="twitter:title" content="Apartment gallery | Orlicz 32">
+          <meta name="twitter:description" content="See the Purple Door and Red Door apartments in Zamość, from the living rooms to the kitchens and bathrooms.">
           <meta name="twitter:image" content="https://www.orlicz32.pl/images/room3-main.jpg">
           <script type="application/ld+json">
           {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.orlicz32.pl/index.html"},{"@type":"ListItem","position":2,"name":"Gallery","item":"https://www.orlicz32.pl/gallery.html"}]}
@@ -31,61 +31,59 @@ format:
 
 [Gallery]{.hero-logo-text}
 
-[Have a Look Around]{.hero-title}
-
-::: {.hero-divider}
-[]{.line}
-[]{.diamond}
-[]{.line}
-:::
+<h1 class="hero-title">Have a Look Around</h1>
 
 :::
 :::
 
 
 <!-- ROOM NR 1 GALLERY -->
-::: {.section .section-light}
+::: {.purple .section .section-light}
 ::: {.container}
 ::: {.section-header}
-[Apartment]{.section-subtitle}
+[Apartment 1]{.section-subtitle}
 
-## Room Nr 1 {#room-nr-1}
+## Behind the Purple Door {#room-nr-1}
 
-[55m² · sleeps 5 · walk-in shower]{.spec-line}
+[55 m² · sleeps 5 · walk-in shower]{.spec-line}
 :::
 
 ::: {.gallery-grid}
 
-![](images/opt/room1/01-960.jpg){group="room1" fig-alt="Living room with sofa bed — Room 1" srcset="images/opt/room1/01-480.webp 480w, images/opt/room1/01-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="eager" decoding="async"}
+![](images/opt/purple-door.webp){group="room1" fig-alt="Purple Door of apartment 1" srcset="images/opt/purple-door-small.webp 550w, images/opt/purple-door.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="1600" loading="lazy" decoding="async"}
 
-![](images/opt/room1/02-960.jpg){group="room1" fig-alt="Queen bed — Room 1" srcset="images/opt/room1/02-480.webp 480w, images/opt/room1/02-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
+![](images/opt/wisteria.webp){group="room1" fig-alt="Sunlight on the dining table" srcset="images/opt/wisteria-small.webp 550w, images/opt/wisteria.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="900" loading="lazy" decoding="async"}
 
-![](images/opt/room1/03-960.jpg){group="room1" fig-alt="Kitchen — Room 1" srcset="images/opt/room1/03-480.webp 480w, images/opt/room1/03-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
+![](images/opt/room1/01-960.jpg){group="room1" fig-alt="Dining table and wisteria mural — Room No. 1" srcset="images/opt/room1/01-480.webp 480w, images/opt/room1/01-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
 
-![](images/opt/room1/04-960.jpg){group="room1" fig-alt="Dining table — Room 1" srcset="images/opt/room1/04-480.webp 480w, images/opt/room1/04-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
+![](images/opt/room1/02-960.jpg){group="room1" fig-alt="Queen bed with bedside lamps — Room No. 1" srcset="images/opt/room1/02-480.webp 480w, images/opt/room1/02-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
 
-![](images/opt/room1/05-960.jpg){group="room1" fig-alt="Desk and seating area — Room 1" srcset="images/opt/room1/05-480.webp 480w, images/opt/room1/05-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
+![](images/opt/room1/03-960.jpg){group="room1" fig-alt="Bathroom with a chandelier and shower — Room No. 1" srcset="images/opt/room1/03-480.webp 480w, images/opt/room1/03-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
 
-![](images/opt/room1/06-960.jpg){group="room1" fig-alt="Bathroom with walk-in shower — Room 1" srcset="images/opt/room1/06-480.webp 480w, images/opt/room1/06-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
+![](images/opt/room1/04-960.jpg){group="room1" fig-alt="Kitchen with patterned tiles — Room No. 1" srcset="images/opt/room1/04-480.webp 480w, images/opt/room1/04-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
 
-![](images/opt/room1/07-960.jpg){group="room1" fig-alt="Interior detail — Room 1" srcset="images/opt/room1/07-480.webp 480w, images/opt/room1/07-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
+![](images/opt/room1/05-960.jpg){group="room1" fig-alt="Armchair and television beside the window — Room No. 1" srcset="images/opt/room1/05-480.webp 480w, images/opt/room1/05-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
 
-![](images/opt/room1/08-960.jpg){group="room1" fig-alt="Kitchen appliances and storage — Room 1" srcset="images/opt/room1/08-480.webp 480w, images/opt/room1/08-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
+![](images/opt/room1/06-960.jpg){group="room1" fig-alt="Bathroom mirror and wooden door — Room No. 1" srcset="images/opt/room1/06-480.webp 480w, images/opt/room1/06-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
 
-![](images/opt/room1/09-960.jpg){group="room1" fig-alt="Window and daylight — Room 1" srcset="images/opt/room1/09-480.webp 480w, images/opt/room1/09-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
+![](images/opt/room1/07-960.jpg){group="room1" fig-alt="Table set for dinner in the kitchen — Room No. 1" srcset="images/opt/room1/07-480.webp 480w, images/opt/room1/07-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
 
-![](images/opt/room1/10-960.jpg){group="room1" fig-alt="Sofa bed made up — Room 1" srcset="images/opt/room1/10-480.webp 480w, images/opt/room1/10-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
+![](images/opt/room1/08-960.jpg){group="room1" fig-alt="Walk-in shower behind glass — Room No. 1" srcset="images/opt/room1/08-480.webp 480w, images/opt/room1/08-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
 
-![](images/opt/room1/11-960.jpg){group="room1" fig-alt="Wardrobe and storage — Room 1" srcset="images/opt/room1/11-480.webp 480w, images/opt/room1/11-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
+![](images/opt/room1/09-960.jpg){group="room1" fig-alt="Bedside table and floral artwork — Room No. 1" srcset="images/opt/room1/09-480.webp 480w, images/opt/room1/09-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
 
-![](images/opt/room1/12-960.jpg){group="room1" fig-alt="Smart TV and seating — Room 1" srcset="images/opt/room1/12-480.webp 480w, images/opt/room1/12-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
+![](images/opt/room1/10-960.jpg){group="room1" fig-alt="Sliding wooden doors and television — Room No. 1" srcset="images/opt/room1/10-480.webp 480w, images/opt/room1/10-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
 
-![](images/opt/room1/13-960.jpg){group="room1" fig-alt="Entrance hall — Room 1" srcset="images/opt/room1/13-480.webp 480w, images/opt/room1/13-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
+![](images/opt/room1/11-960.jpg){group="room1" fig-alt="Sofa and side table by the kitchen — Room No. 1" srcset="images/opt/room1/11-480.webp 480w, images/opt/room1/11-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
+
+![](images/opt/room1/12-960.jpg){group="room1" fig-alt="Bedroom with bedside lights on — Room No. 1" srcset="images/opt/room1/12-480.webp 480w, images/opt/room1/12-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
+
+![](images/opt/room1/13-960.jpg){group="room1" fig-alt="Dining area and lounge by the window — Room No. 1" srcset="images/opt/room1/13-480.webp 480w, images/opt/room1/13-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
 
 :::
 
 ::: {.section-cta}
-[Book Room Nr 1](book-room1.qmd){.btn-gold}
+[Book apartment 1](book-room1.qmd){.btn-gold}
 :::
 
 :::
@@ -93,52 +91,56 @@ format:
 
 
 <!-- ROOM NR 3 GALLERY -->
-::: {.section .section-white}
+::: {.red .section .section-white}
 ::: {.container}
 ::: {.section-header}
-[Apartment]{.section-subtitle}
+[Apartment 3]{.section-subtitle}
 
-## Room Nr 3 {#room-nr-3}
+## Behind the Red Door {#room-nr-3}
 
-[50m² · sleeps 3 · bathtub with shower]{.spec-line}
+[50 m² · sleeps 3 · bathtub with shower]{.spec-line}
 :::
 
 ::: {.gallery-grid}
 
-![](images/opt/room3/01-living-960.jpg){group="room3" fig-alt="Living area — Room 3" srcset="images/opt/room3/01-living-480.webp 480w, images/opt/room3/01-living-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="eager" decoding="async"}
+![](images/opt/red-door.webp){group="room3" fig-alt="Red Door of apartment 3" srcset="images/opt/red-door-small.webp 550w, images/opt/red-door.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="1600" loading="lazy" decoding="async"}
 
-![](images/opt/room3/02-bedroom-960.jpg){group="room3" fig-alt="Bedroom with king bed — Room 3" srcset="images/opt/room3/02-bedroom-480.webp 480w, images/opt/room3/02-bedroom-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
+![](images/opt/velvet.webp){group="room3" fig-alt="Living area with blue velvet sofa" srcset="images/opt/velvet-small.webp 550w, images/opt/velvet.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="900" loading="lazy" decoding="async"}
 
-![](images/opt/room3/03-kitchen-960.jpg){group="room3" fig-alt="Kitchen — Room 3" srcset="images/opt/room3/03-kitchen-480.webp 480w, images/opt/room3/03-kitchen-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
+![](images/opt/room3/01-living-960.jpg){group="room3" fig-alt="Navy sofa beneath a floral mural — Room No. 3" srcset="images/opt/room3/01-living-480.webp 480w, images/opt/room3/01-living-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
 
-![](images/opt/room3/04-detail-960.jpg){group="room3" fig-alt="Interior detail — Room 3" srcset="images/opt/room3/04-detail-480.webp 480w, images/opt/room3/04-detail-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
+![](images/opt/room3/02-bedroom-960.jpg){group="room3" fig-alt="Wooden coffee table and sofa — Room No. 3" srcset="images/opt/room3/02-bedroom-480.webp 480w, images/opt/room3/02-bedroom-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
 
-![](images/opt/room3/05-view-960.jpg){group="room3" fig-alt="Window view — Room 3" srcset="images/opt/room3/05-view-480.webp 480w, images/opt/room3/05-view-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
+![](images/opt/room3/03-kitchen-960.jpg){group="room3" fig-alt="Open kitchen and lounge — Room No. 3" srcset="images/opt/room3/03-kitchen-480.webp 480w, images/opt/room3/03-kitchen-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
 
-![](images/opt/room3/06-room-960.jpg){group="room3" fig-alt="Sofa bed and seating — Room 3" srcset="images/opt/room3/06-room-480.webp 480w, images/opt/room3/06-room-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
+![](images/opt/room3/04-detail-960.jpg){group="room3" fig-alt="King bed and chandelier — Room No. 3" srcset="images/opt/room3/04-detail-480.webp 480w, images/opt/room3/04-detail-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
 
-![](images/opt/room3/07-bathroom-960.jpg){group="room3" fig-alt="Bathroom with bathtub and shower — Room 3" srcset="images/opt/room3/07-bathroom-480.webp 480w, images/opt/room3/07-bathroom-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
+![](images/opt/room3/05-view-960.jpg){group="room3" fig-alt="Kitchen sink and worktop — Room No. 3" srcset="images/opt/room3/05-view-480.webp 480w, images/opt/room3/05-view-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
 
-![](images/opt/room3/08-interior-960.jpg){group="room3" fig-alt="Interior and furnishings — Room 3" srcset="images/opt/room3/08-interior-480.webp 480w, images/opt/room3/08-interior-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
+![](images/opt/room3/06-room-960.jpg){group="room3" fig-alt="Bathroom tiles and towel radiator — Room No. 3" srcset="images/opt/room3/06-room-480.webp 480w, images/opt/room3/06-room-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
 
-![](images/opt/room3/09-space-960.jpg){group="room3" fig-alt="Open-plan layout — Room 3" srcset="images/opt/room3/09-space-480.webp 480w, images/opt/room3/09-space-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
+![](images/opt/room3/07-bathroom-960.jpg){group="room3" fig-alt="Hallway with patterned floor — Room No. 3" srcset="images/opt/room3/07-bathroom-480.webp 480w, images/opt/room3/07-bathroom-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
 
-![](images/opt/room3/10-amenity-960.jpg){group="room3" fig-alt="Towels and toiletries — Room 3" srcset="images/opt/room3/10-amenity-480.webp 480w, images/opt/room3/10-amenity-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
+![](images/opt/room3/08-interior-960.jpg){group="room3" fig-alt="Washbasin and square mirror — Room No. 3" srcset="images/opt/room3/08-interior-480.webp 480w, images/opt/room3/08-interior-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
 
-![](images/opt/room3/11-area-960.jpg){group="room3" fig-alt="Dining and work area — Room 3" srcset="images/opt/room3/11-area-480.webp 480w, images/opt/room3/11-area-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
+![](images/opt/room3/09-space-960.jpg){group="room3" fig-alt="Coffee table and kitchen — Room No. 3" srcset="images/opt/room3/09-space-480.webp 480w, images/opt/room3/09-space-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
 
-![](images/opt/room3/12-corner-960.jpg){group="room3" fig-alt="Reading corner — Room 3" srcset="images/opt/room3/12-corner-480.webp 480w, images/opt/room3/12-corner-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
+![](images/opt/room3/10-amenity-960.jpg){group="room3" fig-alt="Bathtub with shower and screen — Room No. 3" srcset="images/opt/room3/10-amenity-480.webp 480w, images/opt/room3/10-amenity-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
 
-![](images/opt/room3/13-feature-960.jpg){group="room3" fig-alt="Smart TV — Room 3" srcset="images/opt/room3/13-feature-480.webp 480w, images/opt/room3/13-feature-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
+![](images/opt/room3/11-area-960.jpg){group="room3" fig-alt="Bedroom and window in the evening — Room No. 3" srcset="images/opt/room3/11-area-480.webp 480w, images/opt/room3/11-area-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
 
-![](images/opt/room3/14-extra-960.jpg){group="room3" fig-alt="Wardrobe and storage — Room 3" srcset="images/opt/room3/14-extra-480.webp 480w, images/opt/room3/14-extra-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
+![](images/opt/room3/12-corner-960.jpg){group="room3" fig-alt="Bedroom with warm lighting — Room No. 3" srcset="images/opt/room3/12-corner-480.webp 480w, images/opt/room3/12-corner-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
 
-![](images/opt/room3/15-final-960.jpg){group="room3" fig-alt="Entrance hall — Room 3" srcset="images/opt/room3/15-final-480.webp 480w, images/opt/room3/15-final-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
+![](images/opt/room3/13-feature-960.jpg){group="room3" fig-alt="Living room with dining table and TV — Room No. 3" srcset="images/opt/room3/13-feature-480.webp 480w, images/opt/room3/13-feature-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="720" loading="lazy" decoding="async"}
+
+![](images/opt/room3/14-extra-960.jpg){group="room3" fig-alt="Wall-mounted television and luggage rack — Room No. 3" srcset="images/opt/room3/14-extra-480.webp 480w, images/opt/room3/14-extra-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
+
+![](images/opt/room3/15-final-960.jpg){group="room3" fig-alt="Kitchen corner beside the sofa — Room No. 3" srcset="images/opt/room3/15-final-480.webp 480w, images/opt/room3/15-final-960.webp 960w" sizes="(max-width: 768px) 50vw, 33vw" width="960" height="1280" loading="lazy" decoding="async"}
 
 :::
 
 ::: {.section-cta}
-[Book Room Nr 3](book-room3.qmd){.btn-gold}
+[Book apartment 3](book-room3.qmd){.btn-gold}
 :::
 
 :::
@@ -149,7 +151,7 @@ format:
 ::: {.section .section-light}
 ::: {.container}
 ::: {.section-header}
-[Seen Enough?]{.section-subtitle}
+[Reservations]{.section-subtitle}
 
 ## Check the Dates
 :::

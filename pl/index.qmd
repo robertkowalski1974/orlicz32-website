@@ -1,6 +1,7 @@
 ---
+lang: pl
 pagetitle: "Apartamenty Orlicz 32 | Apartamenty butikowe w Zamościu"
-description: "Butikowe apartamenty w sercu Zamościa — Perła Renesansu, UNESCO. 2 apartamenty, 10 min do Starego Miasta, darmowy parking, WiFi."
+description: "Butikowe apartamenty w sercu Zamościa — Perła Renesansu, UNESCO. 2 apartamenty, 15 min do Rynku Wielkiego, darmowy parking, WiFi."
 format:
   html:
     include-in-header:
@@ -10,7 +11,7 @@ format:
           <link rel="alternate" hreflang="pl" href="https://www.orlicz32.pl/pl/index.html">
           <link rel="alternate" hreflang="x-default" href="https://www.orlicz32.pl/index.html">
           <meta property="og:title" content="Apartamenty Orlicz 32 | Apartamenty butikowe w Zamościu">
-          <meta property="og:description" content="2 butikowe apartamenty w sercu Zamościa, miasta UNESCO. 10 min do Rynku Wielkiego. Darmowy parking, WiFi, klimatyzacja.">
+          <meta property="og:description" content="2 butikowe apartamenty w sercu Zamościa, miasta UNESCO. 15 min do Rynku Wielkiego. Darmowy parking, WiFi, klimatyzacja.">
           <meta property="og:image" content="https://www.orlicz32.pl/images/room1-main.jpg">
           <meta property="og:url" content="https://www.orlicz32.pl/pl/index.html">
           <meta property="og:type" content="website">
@@ -26,225 +27,181 @@ format:
       - file: navbar-pl.html
 ---
 
-<!-- HERO -->
-::: {.hero-section .hero--home}
-::: {.hero-content}
+:::: {.hero-section .hero--home}
+```{=html}
+<div class="stay-photos">
+  <img class="stay-photo is-current" src="../images/opt/wisteria.webp" srcset="../images/opt/wisteria-small.webp 550w, ../images/opt/wisteria.webp 1200w" sizes="100vw" width="1200" height="900" fetchpriority="high" alt="Stół pod malowidłem z glicynią" data-caption="Fioletowe drzwi · Jadalnia">
+  <img class="stay-photo" aria-hidden="true" src="../images/opt/velvet.webp" srcset="../images/opt/velvet-small.webp 550w, ../images/opt/velvet.webp 1200w" sizes="100vw" width="1200" height="900" fetchpriority="low" alt="Granatowa sofa i otwarta kuchnia" data-caption="Czerwone drzwi · Salon">
+  <img class="stay-photo" aria-hidden="true" src="../images/opt/hero-zamosc-1200.webp" width="1200" height="900" fetchpriority="low" alt="Duże łóżko przy długich zasłonach" data-caption="Czerwone drzwi · Sypialnia">
+  <img class="stay-photo" aria-hidden="true" src="../images/opt/room1/07-960.webp" width="960" height="720" fetchpriority="low" alt="Stół z widokiem na kuchnię" data-caption="Fioletowe drzwi · Kuchnia">
+</div>
+<div class="welcome">
+  <div class="place"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg>Zamość, Polska</div>
+  <h1>Jeden adres. <em>Dwoje drzwi.</em></h1>
+  <p>Dwa butikowe apartamenty przy cichej ulicy, kwadrans spacerem od Rynku Wielkiego.</p>
+  <div class="portals">
+    <a class="portal purple" href="book-room1.html">
+      <span class="threshold" aria-hidden="true"><span class="leaf"></span></span>
+      <span><small>Apartament 1</small>Fioletowe drzwi</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+    </a>
+    <a class="portal red" href="book-room3.html">
+      <span class="threshold" aria-hidden="true"><span class="leaf"></span></span>
+      <span><small>Apartament 3</small>Czerwone drzwi</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+    </a>
+  </div>
+</div>
+<div class="photo-controls" role="group" aria-label="Zdjęcia apartamentów">
+  <div class="photo-steps">
+    <span class="photo-number">01</span>
+      <button class="photo-step" aria-pressed="true" aria-label="Fioletowe drzwi · Jadalnia"></button>
+      <button class="photo-step" aria-pressed="false" aria-label="Czerwone drzwi · Salon"></button>
+      <button class="photo-step" aria-pressed="false" aria-label="Czerwone drzwi · Sypialnia"></button>
+      <button class="photo-step" aria-pressed="false" aria-label="Fioletowe drzwi · Kuchnia"></button>
+    <span>04</span>
+  </div>
+  <span class="photo-caption" aria-live="polite">Fioletowe drzwi · Jadalnia</span>
+  <button class="prev" aria-label="Poprzednie zdjęcie"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
+  <button class="next" aria-label="Następne zdjęcie"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
+</div>
+```
+::::
 
-
-[APARTAMENTY]{.hero-logo-text}
-
-[ORLICZ 32]{.hero-title}
-
-::: {.hero-divider}
-[]{.line}
-[]{.diamond}
-[]{.line}
+::: {.date-strip}
+```{=html}
+<form class="stay-finder" action="https://orlicz32.guestybookings.com/pl/properties" method="get" aria-label="Sprawdź dostępność">
+  <label class="date-field">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18M7 14h2m2 0h2m2 0h2M7 17h2m2 0h2"/></svg>
+    <span>Przyjazd</span><input aria-label="Przyjazd" type="date" name="checkIn" required>
+    <span class="field-value" aria-hidden="true">Wybierz datę</span>
+  </label>
+  <label class="date-field">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18M7 14h2m2 0h2m2 0h2M7 17h2m2 0h2"/></svg>
+    <span>Wyjazd</span><input aria-label="Wyjazd" type="date" name="checkOut" required>
+    <span class="field-value" aria-hidden="true">Wybierz datę</span>
+  </label>
+  <label class="party-field">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21v-2a7 6 0 0 1 14 0v2m0-17a4 4 0 0 1 0 8m2 2q4 1 4 5v2"/></svg>
+    <span>Goście</span>
+    <select name="minOccupancy" aria-label="Liczba gości">
+      <option value="1">1 osoba</option>
+      <option value="2" selected>2 osoby</option>
+      <option value="3">3 osoby</option>
+      <option value="4">4 osoby</option>
+      <option value="5">5 osób</option>
+    </select>
+  </label>
+  <button type="submit">Sprawdź dostępność<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
+</form>
+```
 :::
 
-[„Poczuj się jak w domu będąc daleko”]{.hero-tagline}
+::: {.reputation}
+[{{< icon star >}} 190 opinii · XI 2026](#reviews)
 
-[Miasto z Listy UNESCO • Zamość]{.hero-subtitle}
+[Booking.com **9,6**/10](https://www.booking.com/hotel/pl/orlicz-32-apartments.html)
 
-::: {.hero-cta}
-[Zarezerwuj pobyt](book.qmd){.btn-book}
+Airbnb [**4,98**](https://www.airbnb.com/rooms/824331245761018759) · [**4,97**](https://www.airbnb.com/rooms/908338363400216391)/5
+
+[Google **5,0**/5](#reviews)
 :::
 
-:::
-
-::: {.scroll-indicator}
-::: {.mouse}
-:::
-:::
-
-:::
-
-
-<!-- O NAS + GOSPODARZ -->
-::: {.section .section-light}
+::: {#apartments .section .section-light .home-rooms}
 ::: {.container}
 ::: {.section-header}
-[Nasze miejsce]{.section-subtitle}
+[Dwie historie]{.section-subtitle}
 
-## Witamy w Orlicz 32
-
-::: {.divider-arch}
-:::
-:::
-
-::: {.about-content}
-Orlicz-Dreszera to cicha willowa ulica przy dawnych fortyfikacjach. Nasz dom stoi pod numerem 32, a dwa mieszkania w nim wynajmujemy gościom — 55 m² i 50 m². Oba remontowaliśmy sami i mieszkamy na tyle blisko, że klucze przekazujemy osobiście.
-
-Na Rynek Wielki idzie się kwadrans, prawie całą drogę spokojnymi uliczkami. To, co UNESCO wpisało na listę w 1992 roku, to nie pojedynczy budynek, tylko sam układ miasta: całe założenie rozrysowane w 1580 roku przez Bernarda Moranda i stojące do dziś mniej więcej tak, jak je zaprojektował.
-
-W środku zostawiliśmy to, co wnętrza miały od początku — parkiet w jodełkę, malowidło z glicynią nad stołem, granatową aksamitną sofę, stare drzwi, których nie daliśmy wyrzucić. Reszta to zwykłe wyposażenie, dzięki któremu tydzień poza domem po prostu działa: porządne łóżka, kuchnia ze zmywarką, pralka, światłowód i parking z monitoringiem w podwórku.
-:::
-
-::: {.host-block}
-::: {.host-monogram}
-K·R
-:::
-::: {.host-text}
-### Twoi gospodarze — Katarzyna i Robert
-
-Oba apartamenty prowadzimy sami. Mieszkamy kilka minut stąd, więc jeśli plany się zmienią albo pociąg się spóźni, napisz na WhatsApp: +48 508 209 313. Zwykle odpisujemy w ciągu dwóch godzin.
-
-Godzinę zameldowania dopasujemy do Twojej podróży. Podpowiemy też, gdzie zjeść — te miejsca, do których sami chodzimy, a nie te z największym szyldem przy rynku. Mówimy po polsku i po angielsku.
-:::
-:::
-:::
-:::
-
-
-<!-- CO DOSTAJESZ -->
-::: {.section .section-white}
-::: {.container}
-::: {.section-header}
-[Co dostajesz]{.section-subtitle}
-
-## Na co możesz liczyć
-:::
-
-::: {.features-grid}
-
-::: {.feature-card}
-::: {.feature-icon}
-{{< icon key >}}
-:::
-### Prawdziwa baza
-Kuchnia ze zmywarką, pralka, suszarka do ubrań i miejsce, w którym rozłoży się pięć osób. Można tu zostać tydzień i nie jeść co wieczór na mieście.
-:::
-
-::: {.feature-card}
-::: {.feature-icon}
-{{< icon arch >}}
-:::
-### Renesans w zasięgu spaceru
-Zamość rozplanowano w 1580 roku jako jedno założenie, a UNESCO wpisało je na listę w 1992. Z naszej bramy na Rynek Wielki idzie się kwadrans.
-:::
-
-::: {.feature-card}
-::: {.feature-icon}
-{{< icon message >}}
-:::
-### Gospodarze, którzy odpisują
-Piszesz na WhatsApp prosto do nas, nie na infolinię. Godzinę przyjazdu przesuwamy wtedy, kiedy zmienia się Twój rozkład jazdy — wystarczy dać znać.
-:::
-
-:::
-:::
-:::
-
-
-<!-- PODGLĄD APARTAMENTÓW -->
-::: {.section .section-light}
-::: {.container}
-::: {.section-header}
-[Zakwaterowanie]{.section-subtitle}
-
-## Dwa apartamenty
+## Które drzwi otworzysz?
 :::
 
 ::: {.row}
 ::: {.col-md-6}
-::: {.apartment-card}
+::: {.apartment-card .purple}
 ::: {.apartment-image}
-![](../images/opt/room1-main-960.jpg){fig-alt="Kącik jadalny z malowidłem z glicynią i parkietem w jodełkę — Apartament Nr 1" srcset="../images/opt/room1-main-480.webp 480w, ../images/opt/room1-main-960.webp 960w" sizes="(max-width: 768px) 100vw, 50vw" width="960" height="720" loading="lazy" decoding="async"}
+![](../images/opt/room1-main-960.jpg){fig-alt="Kącik jadalny z malowidłem z glicynią i parkietem w jodełkę — Apartament nr 1" srcset="../images/opt/room1-main-480.webp 480w, ../images/opt/room1-main-960.webp 960w" sizes="(max-width: 992px) 100vw, 50vw" width="960" height="720" loading="lazy" decoding="async"}
+:::
+::: {.door-portrait}
+![](../images/opt/purple-door.webp){fig-alt="Fioletowe drzwi do apartamentu nr 1" srcset="../images/opt/purple-door-small.webp 550w, ../images/opt/purple-door.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="1600" loading="lazy" decoding="async"}
 :::
 ::: {.apartment-details}
-### Apartament Nr 1
-::: {.apartment-features}
-[{{< icon bed >}} 5 osób]{} [{{< icon area >}} 55m²]{} [{{< icon shower >}} Prysznic walk-in]{}
-:::
-55 m² na jednym poziomie: łóżko queen w sypialni, rozkładana sofa podwójna i pojedyncza w salonie. Biorą go głównie rodziny — jest miejsce na łóżeczko i stół, przy którym siądą wszyscy.
+[Apartament nr 1]{.room-number}
 
-[Szczegóły →](apartments.qmd){.btn-details}
-[Zdjęcia →](gallery.qmd#room-nr-1){.btn-details}
-[Rezerwuj →](book-room1.qmd){.btn-details}
+### Za Fioletowymi Drzwiami
+
+[55 m² · Do 5 osób · Prysznic walk-in]{.capacity}
+
+Przy stole pod glicynią zmieścicie się wszyscy. W sypialni są miejsca dla dwóch osób, a w salonie dla kolejnych trzech.
+
+[Zobacz apartament →](book-room1.qmd){.btn-details}
+[Zdjęcia](gallery.qmd#room-nr-1){.btn-details}
 :::
 :::
 :::
 
 ::: {.col-md-6}
-::: {.apartment-card}
+::: {.apartment-card .red}
 ::: {.apartment-image}
-![](../images/opt/room3-main-960.jpg){fig-alt="Jasny salon z granatową aksamitną sofą — Apartament Nr 3" srcset="../images/opt/room3-main-480.webp 480w, ../images/opt/room3-main-960.webp 960w" sizes="(max-width: 768px) 100vw, 50vw" width="960" height="1280" loading="lazy" decoding="async"}
+![](../images/opt/velvet.webp){fig-alt="Granatowa sofa i drewniany stolik w apartamencie nr 3" srcset="../images/opt/velvet-small.webp 550w, ../images/opt/velvet.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="900" loading="lazy" decoding="async"}
+:::
+::: {.door-portrait}
+![](../images/opt/red-door.webp){fig-alt="Czerwone drzwi do apartamentu nr 3" srcset="../images/opt/red-door-small.webp 550w, ../images/opt/red-door.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="1600" loading="lazy" decoding="async"}
 :::
 ::: {.apartment-details}
-### Apartament Nr 3
-::: {.apartment-features}
-[{{< icon bed >}} 3 osoby]{} [{{< icon area >}} 50m²]{} [{{< icon bath >}} Wanna]{}
-:::
-50 m² z łóżkiem king i rozkładaną sofą, okna na tyle duże, że światło zapala się dopiero wieczorem. Obok prysznica jest wanna — zwykle właśnie dlatego wybierają go pary.
+[Apartament nr 3]{.room-number}
 
-[Szczegóły →](apartments.qmd){.btn-details}
-[Zdjęcia →](gallery.qmd#room-nr-3){.btn-details}
-[Rezerwuj →](book-room3.qmd){.btn-details}
+### Za Czerwonymi Drzwiami
+
+[50 m² · Do 3 osób · Wanna]{.capacity}
+
+Przy oknie czeka granatowa sofa z aksamitu. Po spacerze po Starym Mieście możesz odpocząć w wannie albo z książką w sypialni.
+
+[Zobacz apartament →](book-room3.qmd){.btn-details}
+[Zdjęcia](gallery.qmd#room-nr-3){.btn-details}
 :::
 :::
 :::
+
 :::
 
 ::: {.section-cta}
-[Zobacz oba apartamenty](apartments.qmd){.btn-gold}
+[Porównaj apartamenty](apartments.qmd){.btn-gold}
 :::
 
 :::
 :::
 
 
-<!-- REZERWACJA BEZPOŚREDNIA -->
-::: {#booking .section .booking-section}
+<!-- O NAS + GOSPODARZ -->
+::: {.section .section-white .home-story}
 ::: {.container}
-::: {.section-header}
-[Rezerwacja]{.section-subtitle}
+::: {.story-images}
+![](../images/opt/salon.webp){fig-alt="Salon przy oknie w apartamencie nr 3" srcset="../images/opt/salon-small.webp 550w, ../images/opt/salon.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="900" loading="lazy" decoding="async"}
 
-## Rezerwuj bezpośrednio
+![](../images/opt/coffee.webp){fig-alt="Ekspres do kawy na tle wzorzystych płytek w apartamencie nr 1" srcset="../images/opt/coffee-small.webp 550w, ../images/opt/coffee.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="1600" loading="lazy" decoding="async"}
 :::
 
-::: {.why-direct}
+::: {.letter}
+[Twoi gospodarze]{.section-subtitle}
 
-::: {.why-item}
-{{< icon tag >}}
+## Katarzyna i Robert
 
-### Zawsze najlepsza cena
-Najniższą cenę mamy tutaj, na tej stronie. Nie doliczamy do niej prowizji portalu.
+Oba apartamenty wyremontowaliśmy sami. Zostawiliśmy parkiet w jodełkę i stare drewniane drzwi. W jednym mieszkaniu nad stołem kwitnie malowana glicynia. W drugim przy oknie stoi granatowa sofa z aksamitu.
+
+Mieszkamy kilka minut stąd. Daj nam znać, kiedy przyjedziesz. Chętnie podpowiemy, gdzie zjeść i jak dojść na rynek. Mówimy po polsku i angielsku.
+
+[Napisz do nas na WhatsApp ↗](https://wa.me/48508209313){.quiet-link}
 :::
-
-::: {.why-item}
-{{< icon message >}}
-
-### Jedna wiadomość
-Piszesz do nas, a odpisuje Katarzyna albo Robert. WhatsApp +48 508 209 313 albo info@orlicz32.pl.
-:::
-
-::: {.why-item}
-{{< icon key >}}
-
-### Elastyczny przyjazd
-Zameldowanie jest od 15:00, bez ustalonej godziny końcowej, a kiedy podróż wygląda inaczej, umawiamy się na inną godzinę.
-:::
-
-:::
-
-::: {.section-cta}
-[Sprawdź dostępność](book.qmd){.btn-book-large}
-:::
-
 :::
 :::
 
-
-<!-- OPINIE -->
-::: {.section .section-light .testimonials-section}
+::: {#reviews .section .section-light .testimonials-section}
 ::: {.container}
 ::: {.section-header}
 [Goście]{.section-subtitle}
 
 ## Co mówią goście
 
-::: {.rating-badge}
-{{< icon star >}} Booking.com **9,6**/10 · Airbnb **4,98** i **4,97**/5 · Google **5,0**/5 — 190 opinii, listopad 2026
-:::
 :::
 
 ::: {.review-excerpts}
@@ -275,9 +232,9 @@ Zameldowanie jest od 15:00, bez ustalonej godziny końcowej, a kiedy podróż wy
 
 :::
 
-::: {.reviews-live-rule}
-Więcej opinii — na żywo z Booking i Google
-:::
+<details class="reviews-more">
+<summary>Więcej opinii z Booking.com i Google</summary>
+
 
 ::: {.testimonial-widget-container}
 
@@ -286,11 +243,34 @@ Więcej opinii — na żywo z Booking i Google
 <div class="elfsight-app-ba61a78d-0422-4329-9e8f-3158cb7c9d21" data-elfsight-app-lazy></div>
 
 :::
+
+</details>
+
 :::
 :::
 
 
 <!-- LOKALIZACJA -->
+::: {.section .section-dark .old-town}
+::: {.container}
+::: {.section-header}
+[Od naszych drzwi]{.section-subtitle}
+
+## Wieczór w Zamościu
+:::
+
+::: {.about-content}
+Na Rynek Wielki dojdziesz w kwadrans. Wybierz się tam o zmierzchu, gdy zapalają się światła pod podcieniami. Wróć Grodzką, obok kawiarni i witryn sklepów.
+
+[Zobacz nasze dwie trasy →](zamosc.qmd){.quiet-link}
+:::
+:::
+:::
+
+::: {.photo-credit}
+Rynek Wielki · [MarW](https://commons.wikimedia.org/wiki/File:Zamosc_Great_Market_panorama1.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · zmiana rozmiaru i kadru
+:::
+
 ::: {.section .section-white}
 ::: {.container}
 ::: {.section-header}
@@ -302,7 +282,7 @@ Więcej opinii — na żywo z Booking i Google
 ::: {.row}
 ::: {.col-lg-8}
 ::: {.map-frame}
-<iframe src="https://www.google.com/maps?q=50.717276,23.263793&hl=en&z=16&output=embed" title="Mapa — Apartamenty Orlicz 32, Orlicz-Dreszera 32, Zamość" width="100%" height="400" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.google.com/maps?q=50.717276,23.263793&hl=pl&z=16&output=embed" title="Mapa — Apartamenty Orlicz 32, Orlicz-Dreszera 32, Zamość" width="100%" height="400" allowfullscreen loading="lazy"></iframe>
 
 ::: {.map-caption}
 {{< icon pin >}} Orlicz-Dreszera 32, 22-400 Zamość · 15 min pieszo na Rynek Wielki
@@ -361,23 +341,42 @@ Do 11:00
 :::
 
 
-<!-- ZAPOWIEDŹ ZAMOŚCIA -->
-::: {.section .section-dark}
+::: {#booking .section .booking-section}
 ::: {.container}
 ::: {.section-header}
-[Miasto]{.section-subtitle}
+[Rezerwacja]{.section-subtitle}
 
-## Perła Renesansu
+## Rezerwuj bezpośrednio
 :::
 
-::: {.about-content}
-Jan Zamoyski założył Zamość w 1580 roku i dał Bernardowi Morandowi, architektowi z Padwy, jedno zlecenie: rozrysować całe miasto naraz. Ulice, rynki, ratusz i fortyfikacje należą do jednego planu — dlatego w 1992 roku UNESCO wpisało Zamość na Listę Światowego Dziedzictwa.
+::: {.why-direct}
 
-Rynek Wielki nadal działa jak rynek, a nie jak eksponat: rano handel, kawiarnie pod podcieniami, wieczorem podświetlone fasady kamienic kupieckich. Od naszych drzwi kwadrans w jedną stronę.
+::: {.why-item}
+{{< icon tag >}}
+
+### Zawsze najlepsza cena
+Najniższą cenę mamy tutaj, na tej stronie. Nie doliczamy do niej prowizji portalu.
+:::
+
+::: {.why-item}
+{{< icon message >}}
+
+### Jedna wiadomość
+Piszesz do nas, a odpisuje Katarzyna albo Robert. WhatsApp +48 508 209 313 albo info@orlicz32.pl.
+:::
+
+::: {.why-item}
+{{< icon key >}}
+
+### Elastyczny przyjazd
+Zameldowanie jest od 15:00, bez ustalonej godziny końcowej, a kiedy podróż wygląda inaczej, umawiamy się na inną godzinę.
+:::
+
+:::
 
 ::: {.section-cta}
-[Poznaj Zamość](zamosc.qmd){.btn-outline-gold}
+[Sprawdź dostępność](book.qmd){.btn-book-large}
 :::
-:::
+
 :::
 :::

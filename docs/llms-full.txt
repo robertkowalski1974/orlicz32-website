@@ -2,7 +2,7 @@
 
 > Boutique self-catering apartments in the heart of Zamość, Poland — a UNESCO World Heritage Renaissance city.
 
-Last updated: 2026-11-04
+Last updated: 2026-12-12
 
 ## Property Overview
 
@@ -19,8 +19,8 @@ Apartamenty Orlicz 32 offers 2 boutique apartments at Orlicz-Dreszera 32, 22-400
 
 The website shows no prices. The booking engine shows live availability and the total price for the dates and number of guests. Build a link with dates and guests filled in:
 
-- Room Nr 1 (up to 5 guests): https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8?checkIn=YYYY-MM-DD&checkOut=YYYY-MM-DD&minOccupancy=N
-- Room Nr 3 (up to 3 guests): https://orlicz32.guestybookings.com/en/properties/687a4d0c544795001080eb20?checkIn=YYYY-MM-DD&checkOut=YYYY-MM-DD&minOccupancy=N
+- Apartment 1 (up to 5 guests): https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8?checkIn=YYYY-MM-DD&checkOut=YYYY-MM-DD&minOccupancy=N
+- Apartment 3 (up to 3 guests): https://orlicz32.guestybookings.com/en/properties/687a4d0c544795001080eb20?checkIn=YYYY-MM-DD&checkOut=YYYY-MM-DD&minOccupancy=N
 - Polish interface: replace `/en/` with `/pl/`.
 - Example: https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8?checkIn=2027-02-10&checkOut=2027-02-12&minOccupancy=3
 - Both apartments are also listed on Google Vacation Rentals with live prices.
@@ -29,13 +29,13 @@ The website shows no prices. The booking engine shows live availability and the 
 ## Guest Ratings (checked 2026-11-04)
 
 - Booking.com (whole property): 9.6/10 ("Exceptional") from 95 reviews
-- Airbnb, Room Nr 1: 4.98/5 from 43 reviews — https://www.airbnb.com/rooms/824331245761018759
-- Airbnb, Room Nr 3: 4.97/5 from 33 reviews — https://www.airbnb.com/rooms/908338363400216391
+- Airbnb, Apartment 1: 4.98/5 from 43 reviews — https://www.airbnb.com/rooms/824331245761018759
+- Airbnb, Apartment 3: 4.97/5 from 33 reviews — https://www.airbnb.com/rooms/908338363400216391
 - Google: 5.0/5 from 19 reviews
 
 ## Apartments
 
-### Room Nr 1 – Spacious Family Apartment
+### Behind the Purple Door – Apartment 1 (Za Fioletowymi Drzwiami)
 - Size: 55 m²
 - Guests: up to 5
 - Beds: 1 queen bed, 1 double sofa bed, 1 single sofa bed
@@ -44,7 +44,7 @@ The website shows no prices. The booking engine shows live availability and the 
 - Ideal for: families visiting Zamość Old Town, groups exploring eastern Poland
 - Book: https://www.orlicz32.pl/book-room1.html
 
-### Room Nr 3 – Cozy Couples Retreat
+### Behind the Red Door – Apartment 3 (Za Czerwonymi Drzwiami)
 - Size: 50 m²
 - Guests: up to 3
 - Beds: 1 king bed, 1 sofa bed
@@ -98,95 +98,53 @@ This file holds the text of the current website pages (English, then Polish). Pr
 
 ## Homepage (https://www.orlicz32.pl/index.html)
 
-APARTAMENTY
+[190 reviews · Nov 2026](https://www.orlicz32.pl/index.html#reviews)
 
-ORLICZ 32
+[Booking.com **9.6**/10](https://www.booking.com/hotel/pl/orlicz-32-apartments.html)
 
-“Feel like home while you are away”
+Airbnb [**4.98**](https://www.airbnb.com/rooms/824331245761018759) · [**4.97**](https://www.airbnb.com/rooms/908338363400216391)/5
 
-UNESCO World Heritage City • Zamość, Poland
+[Google **5.0**/5](https://www.orlicz32.pl/index.html#reviews)
 
-[Book Your Stay](https://www.orlicz32.pl/book.html)
+Two stories
 
-Our Place
+### Which door will you open?
 
-### Welcome to Orlicz 32
+Apartment 1
 
-Orlicz-Dreszera is a quiet villa street on the edge of the old fortifications. Our house stands at number 32, and two of its apartments are let to guests — 55 m² and 50 m². We renovated both ourselves and we still live close enough to hand over the keys in person.
+#### Behind the Purple Door
 
-The walk to Rynek Wielki takes about fifteen minutes, most of it along residential streets. What UNESCO listed in 1992 is not a single building but the plan itself: a whole town set out in 1580 to one Renaissance design by Bernardo Morando, and still standing largely as he drew it.
+55 m² · Up to 5 guests · Walk-in shower
 
-Inside, we let the rooms keep the character they came with — herringbone parquet, a floral mural above the dining table, a navy velvet sofa, a distressed old door we refused to throw out. The rest is the ordinary equipment that makes a week away work: proper beds, a full kitchen with a dishwasher, a washing machine, fibre WiFi, and free parking in the yard.
+Gather around the table under the wisteria. The bedroom sleeps two, and the sofas in the living room make up three more beds.
 
-K·R
+[Explore the apartment →](https://www.orlicz32.pl/book-room1.html) [Photos](https://www.orlicz32.pl/gallery.html#room-nr-1)
 
-#### Your hosts — Katarzyna & Robert
+Apartment 3
 
-We look after both apartments ourselves and live a few minutes away, so if a plan changes or a train runs late, send us a message on WhatsApp — one of us normally replies within a couple of hours.
+#### Behind the Red Door
 
-We are glad to fix a check-in time that suits your journey, and to point you at the restaurants we actually eat in rather than the ones on the square with the biggest sign. English and Polish are both fine.
+50 m² · Up to 3 guests · Bathtub
 
-What You Get
+Settle into the blue velvet sofa by the window. After a walk through the Old Town, there’s a deep bath and a king bed.
 
-### What you can count on
+[Explore the apartment →](https://www.orlicz32.pl/book-room3.html) [Photos](https://www.orlicz32.pl/gallery.html#room-nr-3)
 
-#### A real home base
+[Compare apartments](https://www.orlicz32.pl/apartments.html)
 
-A full kitchen with a dishwasher, a washing machine, a dryer and room for five people to spread out. Stay a week without eating in a restaurant every night.
+Your hosts
 
-#### The Renaissance at a walk
+### Katarzyna & Robert
 
-Zamość was laid out in 1580 as one planned town and UNESCO listed it in 1992. Rynek Wielki is fifteen minutes on foot from our gate.
+We renovated both apartments ourselves. We kept the herringbone parquet and the old wooden doors. The wisteria above the dining table gives the Purple Door its own corner of the garden.
 
-#### Hosts who answer
+We live a few minutes away. Tell us when your train arrives or ask where we go for dinner. We speak English and Polish.
 
-You have a direct WhatsApp line to us, not a call centre queue. Arrivals move when your travel does — just tell us when.
-
-Accommodation
-
-### Two apartments
-
-#### Room Nr 1
-
-Sleeps 5 55m² Walk-in shower
-
-55 m² on one floor, with a queen bed in the bedroom and a double plus a single sofa bed in the living room. Families take this one — there is floor space for a cot and a table everyone fits around.
-
-[Details →](https://www.orlicz32.pl/apartments.html) [Photos →](https://www.orlicz32.pl/gallery.html#room-nr-1) [Book →](https://www.orlicz32.pl/book-room1.html)
-
-#### Room Nr 3
-
-Sleeps 3 50m² Bathtub
-
-50 m² with a king bed, a sofa bed and windows large enough that the lights stay off until evening. It has a bathtub as well as a shower, which is usually why couples pick it.
-
-[Details →](https://www.orlicz32.pl/apartments.html) [Photos →](https://www.orlicz32.pl/gallery.html#room-nr-3) [Book →](https://www.orlicz32.pl/book-room3.html)
-
-[See both apartments](https://www.orlicz32.pl/apartments.html)
-
-Reservations
-
-### Book Direct
-
-#### Best rate, always
-
-Our lowest rate is the one on this site. No platform commission is added on top of it.
-
-#### One message away
-
-You write to us and Katarzyna or Robert writes back. WhatsApp +48 508 209 313, or info@orlicz32.pl.
-
-#### Flexible arrivals
-
-Check-in is from 15:00 with no fixed end time, and we move it by arrangement when your travel says otherwise.
-
-[Check availability](https://www.orlicz32.pl/book.html)
+[Message us on WhatsApp ↗](https://wa.me/48508209313)
 
 Guests
 
 ### What Guests Say
-
-Booking.com **9.6**/10 · Airbnb **4.98** and **4.97**/5 · Google **5.0**/5 — 190 reviews, November 2026
 
 > “The apartment deserves the highest rating. Contact with the owner — 5 stars. Clean, beautiful, tastefully decorated. Kitchen equipped brilliantly. Everything you need and even more.”
 
@@ -204,11 +162,21 @@ Booking.com **9.6**/10 · Airbnb **4.98** and **4.97**/5 · Google **5.0**/5 —
 
 — Kazimierz, Booking.com
 
-More reviews, live from Booking & Google
+**More reviews from Booking.com and Google**
+
+From our doorstep
+
+### An evening in Zamość
+
+Walk to the square as the lights come on under the arcades. Take the long way back along Grodzka, past the cafés and shop windows.
+
+[Explore our two walks →](https://www.orlicz32.pl/zamosc.html)
+
+Great Market Square · [MarW](https://commons.wikimedia.org/wiki/File:Zamosc_Great_Market_panorama1.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · resized, cropped
 
 Location
 
-### A quiet street, ten minutes out
+### A fifteen-minute walk to the square
 
 Orlicz-Dreszera 32, 22-400 Zamość · 15 min on foot to Rynek Wielki
 
@@ -230,41 +198,43 @@ Before 11:00
 
 [+48 508 209 313](tel:+48508209313)
 
-The City
+Reservations
 
-### Pearl of the Renaissance
+### Book Direct
 
-Jan Zamoyski founded Zamość in 1580 and gave Bernardo Morando, an architect from Padua, a single commission: draw the whole town at once. Streets, market squares, the town hall and the fortifications all belong to one plan, which is why UNESCO added Zamość to the World Heritage list in 1992.
+#### Best rate, always
 
-Rynek Wielki still works as a square rather than a museum piece — a market in the morning, cafés under the arcades, and the merchant house façades lit after dark. From our door it is a fifteen-minute walk each way.
+Our lowest rate is the one on this site. No platform commission is added on top of it.
 
-[Explore Zamość](https://www.orlicz32.pl/zamosc.html)
+#### One message away
+
+You write to us and Katarzyna or Robert writes back. WhatsApp +48 508 209 313, or info@orlicz32.pl.
+
+#### Flexible arrivals
+
+Check-in is from 15:00 with no fixed end time, and we move it by arrangement when your travel says otherwise.
+
+[Check availability](https://www.orlicz32.pl/book.html)
 
 ## Apartments (https://www.orlicz32.pl/apartments.html)
 
-Apartamenty
+Orlicz 32
 
-The Apartments
+## The Apartments
 
 Two apartments on one quiet villa street
 
-Straightforward comfort
-
-### Two apartments, one house
-
-Both apartments are in our own house at Orlicz-Dreszera 32, on a villa street where the loudest thing after ten at night is usually the wind. Rynek Wielki is a ten to fifteen minute walk. The car stays behind the gate, in the yard, under CCTV, and there is an EV charger about 200 m away.
-
-We did the renovation ourselves, room by room, and we equipped both places for people staying longer than one night: a kitchen you can genuinely cook in, a dishwasher, a washing machine, fibre WiFi that holds a video call, and a desk if you have to work. Room Nr 1 takes five people, Room Nr 3 takes three.
-
 Choose Your Space
 
-### Room Nr 1 and Room Nr 3
+### Which door is yours?
 
-#### Room Nr 1
+Apartment 1
 
-Sleeps 5 55m² Walk-in shower Kitchen with dishwasher
+#### Behind the Purple Door
 
-55 m² on one floor: a queen bed in the bedroom, a double sofa bed and a single sofa bed in the living room. Families take this one — there is floor space for a cot and a table everyone fits around. Rynek Wielki is ten to fifteen minutes on foot.
+Sleeps 5 55 m² Walk-in shower Kitchen with dishwasher
+
+A queen bed in the bedroom, a double sofa bed and a single sofa bed in the living room. A table for five under a wisteria mural.
 
 - Queen bed, double sofa bed and single sofa bed
 - Full kitchen — hob, oven, fridge, dishwasher, kettle, coffee
@@ -273,15 +243,17 @@ Sleeps 5 55m² Walk-in shower Kitchen with dishwasher
 - Air conditioning and a Smart TV with streaming
 - Work desk and fibre WiFi
 
-[Book Room Nr 1](https://www.orlicz32.pl/book-room1.html)
+[Details and booking](https://www.orlicz32.pl/book-room1.html)
 
-[See all 13 photos →](https://www.orlicz32.pl/gallery.html#room-nr-1)
+[See all 15 photos →](https://www.orlicz32.pl/gallery.html#room-nr-1)
 
-#### Room Nr 3
+Apartment 3
 
-Sleeps 3 50m² Bathtub with shower Kitchen with dishwasher
+#### Behind the Red Door
 
-50 m² with a king bed and a sofa bed, and windows large enough that the lights stay off until evening. Couples and solo travellers usually choose it, often for the bathtub. Same walk to the Old Town: ten to fifteen minutes.
+Sleeps 3 50 m² Bathtub with shower Kitchen with dishwasher
+
+A king bed in the bedroom and a sofa bed in the living room. A bathtub with an overhead shower and a kitchen open to the lounge.
 
 - King bed plus a sofa bed
 - Full kitchen — hob, oven, fridge, dishwasher, kettle, coffee
@@ -290,13 +262,13 @@ Sleeps 3 50m² Bathtub with shower Kitchen with dishwasher
 - Air conditioning and a Smart TV with streaming
 - Work desk and fibre WiFi
 
-[Book Room Nr 3](https://www.orlicz32.pl/book-room3.html)
+[Details and booking](https://www.orlicz32.pl/book-room3.html)
 
-[See all 15 photos →](https://www.orlicz32.pl/gallery.html#room-nr-3)
+[See all 17 photos →](https://www.orlicz32.pl/gallery.html#room-nr-3)
 
 Included
 
-### What’s in both apartments
+### Amenities and services
 
 Fibre WiFi
 
@@ -308,9 +280,9 @@ Air conditioning
 
 Smart TV with streaming
 
-Walk-in shower (Room Nr 1)
+Walk-in shower (Apartment 1)
 
-Bathtub with shower (Room Nr 3)
+Bathtub with shower (Apartment 3)
 
 Free CCTV-monitored parking
 
@@ -354,7 +326,23 @@ Early or late arrival? [Write to us](https://www.orlicz32.pl/contact.html) — w
 
 Reservations
 
-Book Your Stay
+## Book Your Stay
+
+Choose an apartment to check dates in a new tab.
+
+[Apartment 1 · Purple Door ↗](https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8) [Apartment 3 · Red Door ↗](https://orlicz32.guestybookings.com/en/properties/687a4d0c544795001080eb20)
+
+Live availability and secure checkout below. Prefer to arrange it personally? [WhatsApp us](https://wa.me/48508209313) or call [+48 508 209 313](tel:+48508209313).
+
+#### Book direct
+
+WhatsApp — [+48 508 209 313](https://wa.me/48508209313)
+
+Phone — [+48 508 209 313](tel:+48508209313)
+
+Email — <info@orlicz32.pl> — send your dates and number of guests.
+
+Check-in from 15:00 · check-out by 11:00 · free cancellation up to 1 day before check-in.
 
 #### Best rate, always
 
@@ -368,37 +356,33 @@ WhatsApp goes straight to us, not to a call centre. Ask anything before you comm
 
 Check-in is from 15:00 with no fixed end time. Tell us your train or flight and we will arrange it around you.
 
-#### Book direct
+## Behind the Purple Door (https://www.orlicz32.pl/book-room1.html)
 
-Online — check dates and pay in the calendar below.
+Apartment 1 · Orlicz 32
 
-Direct booking link — [Room Nr 1 on our booking engine](https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8). To open it with dates and guests filled in, add `?checkIn=YYYY-MM-DD&checkOut=YYYY-MM-DD&minOccupancy=2` (example: [Room Nr 1, 10–12 Feb 2027, 2 guests](https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8?checkIn=2027-02-10&checkOut=2027-02-12&minOccupancy=2)).
+## Behind the Purple Door
 
-Direct booking link — [Room Nr 3 on our booking engine](https://orlicz32.guestybookings.com/en/properties/687a4d0c544795001080eb20). To open it with dates and guests filled in, add `?checkIn=YYYY-MM-DD&checkOut=YYYY-MM-DD&minOccupancy=2` (example: [Room Nr 3, 10–12 Feb 2027, 2 guests](https://orlicz32.guestybookings.com/en/properties/687a4d0c544795001080eb20?checkIn=2027-02-10&checkOut=2027-02-12&minOccupancy=2)).
+55 m² · Up to 5 guests · Walk-in shower
 
-WhatsApp — [+48 508 209 313](https://wa.me/48508209313)
+[Check availability ↓](https://www.orlicz32.pl/book-room1.html#calendar)
 
-Phone — [+48 508 209 313](tel:+48508209313)
+Inside the apartment
 
-Email — <info@orlicz32.pl> — send your dates and number of guests.
+### Around the table
 
-Check-in from 15:00 · check-out by 11:00 · free cancellation up to 1 day before check-in.
+A queen bed in the bedroom, a double sofa bed and a single sofa bed in the living room. A table for five under a wisteria mural.
+
+The kitchen has a dishwasher, hob and oven. You’ll have a washer and dryer, air conditioning, fibre WiFi and free parking in our courtyard.
+
+[View all photos →](https://www.orlicz32.pl/gallery.html#room-nr-1)
+
+### Dates and prices
+
+[Open calendar in a new tab ↗](https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8)
 
 Live availability and secure checkout below. Prefer to arrange it personally? [WhatsApp us](https://wa.me/48508209313) or call [+48 508 209 313](tel:+48508209313).
 
-## Book Room Nr 1 (https://www.orlicz32.pl/book-room1.html)
-
-Reservations
-
-Book Room Nr 1
-
-55m² · sleeps 5 · walk-in shower
-
-#### Book Room Nr 1 direct
-
-Online — check dates and pay in the calendar below.
-
-Direct booking link — [Room Nr 1 on our booking engine](https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8). To open it with dates and guests filled in, add `?checkIn=YYYY-MM-DD&checkOut=YYYY-MM-DD&minOccupancy=2` (example: [Room Nr 1, 10–12 Feb 2027, 2 guests](https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8?checkIn=2027-02-10&checkOut=2027-02-12&minOccupancy=2)).
+#### Contact your hosts
 
 WhatsApp — [+48 508 209 313](https://wa.me/48508209313)
 
@@ -410,21 +394,33 @@ Check-in from 15:00 · check-out by 11:00 · free cancellation up to 1 day befor
 
 Not sure yet? [See the photos](https://www.orlicz32.pl/gallery.html#room-nr-1).
 
+## Behind the Red Door (https://www.orlicz32.pl/book-room3.html)
+
+Apartment 3 · Orlicz 32
+
+## Behind the Red Door
+
+50 m² · Up to 3 guests · Bathtub
+
+[Check availability ↓](https://www.orlicz32.pl/book-room3.html#calendar)
+
+Inside the apartment
+
+### A place to unwind
+
+A king bed in the bedroom and a sofa bed in the living room. A bathtub with an overhead shower and a kitchen open to the lounge.
+
+The kitchen has a dishwasher, hob and oven. You’ll have a washer and dryer, air conditioning, fibre WiFi and free parking in our courtyard.
+
+[View all photos →](https://www.orlicz32.pl/gallery.html#room-nr-3)
+
+### Dates and prices
+
+[Open calendar in a new tab ↗](https://orlicz32.guestybookings.com/en/properties/687a4d0c544795001080eb20)
+
 Live availability and secure checkout below. Prefer to arrange it personally? [WhatsApp us](https://wa.me/48508209313) or call [+48 508 209 313](tel:+48508209313).
 
-## Book Room Nr 3 (https://www.orlicz32.pl/book-room3.html)
-
-Reservations
-
-Book Room Nr 3
-
-50m² · sleeps 3 · bathtub with shower
-
-#### Book Room Nr 3 direct
-
-Online — check dates and pay in the calendar below.
-
-Direct booking link — [Room Nr 3 on our booking engine](https://orlicz32.guestybookings.com/en/properties/687a4d0c544795001080eb20). To open it with dates and guests filled in, add `?checkIn=YYYY-MM-DD&checkOut=YYYY-MM-DD&minOccupancy=2` (example: [Room Nr 3, 10–12 Feb 2027, 2 guests](https://orlicz32.guestybookings.com/en/properties/687a4d0c544795001080eb20?checkIn=2027-02-10&checkOut=2027-02-12&minOccupancy=2)).
+#### Contact your hosts
 
 WhatsApp — [+48 508 209 313](https://wa.me/48508209313)
 
@@ -436,15 +432,15 @@ Check-in from 15:00 · check-out by 11:00 · free cancellation up to 1 day befor
 
 Not sure yet? [See the photos](https://www.orlicz32.pl/gallery.html#room-nr-3).
 
-Live availability and secure checkout below. Prefer to arrange it personally? [WhatsApp us](https://wa.me/48508209313) or call [+48 508 209 313](tel:+48508209313).
-
 ## Zamość guide (https://www.orlicz32.pl/zamosc.html)
 
 Discover
 
-Zamość
+## Zamość
 
 Pearl of the Renaissance · UNESCO World Heritage
+
+Great Market Square · [MarW](https://commons.wikimedia.org/wiki/File:Zamosc_Great_Market_panorama1.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · resized, cropped
 
 Since 1580
 
@@ -462,7 +458,7 @@ On Foot From Our Door
 
 #### Great Market Square (Rynek Wielki)
 
-850 m · 11 min walk
+15 min on foot
 
 Morando’s square is a perfect 100 by 100 metres, closed on three sides by arcaded merchant houses in ochre, pink and green. Several of the arcades have tables outside — it is the obvious place for morning coffee.
 
@@ -548,7 +544,7 @@ A supermarket is a few minutes’ walk from the apartments, open late. The town 
 
 Contact
 
-Talk to Us
+## Talk to Us
 
 #### Contact Information
 
@@ -641,7 +637,7 @@ Free cancellation up to 1 day before check-in. The exact terms for your dates ar
 
 **How far is the Old Town?**
 
-Rynek Wielki is about 850 m from our door — 10 to 15 minutes on foot. The synagogue is 650 m, the Town Hall 800 m, Bastion VII 1.2 km. Once you have parked the car you will not need it again.
+Rynek Wielki is about 15 minutes away on foot. The synagogue is 650 m, the Town Hall 800 m, Bastion VII 1.2 km. Once you have parked the car you will not need it again.
 
 **How do I book an apartment at Orlicz 32?**
 
@@ -669,95 +665,53 @@ Lublin airport (LUZ), about 80 km away, about 1 h 20 min by road, with connectio
 
 ## Strona główna (https://www.orlicz32.pl/pl/index.html)
 
-APARTAMENTY
+[190 opinii · XI 2026](https://www.orlicz32.pl/pl/index.html#reviews)
 
-ORLICZ 32
+[Booking.com **9,6**/10](https://www.booking.com/hotel/pl/orlicz-32-apartments.html)
 
-„Poczuj się jak w domu będąc daleko”
+Airbnb [**4,98**](https://www.airbnb.com/rooms/824331245761018759) · [**4,97**](https://www.airbnb.com/rooms/908338363400216391)/5
 
-Miasto z Listy UNESCO • Zamość
+[Google **5,0**/5](https://www.orlicz32.pl/pl/index.html#reviews)
 
-[Zarezerwuj pobyt](https://www.orlicz32.pl/pl/book.html)
+Dwie historie
 
-Nasze miejsce
+### Które drzwi otworzysz?
 
-### Witamy w Orlicz 32
+Apartament nr 1
 
-Orlicz-Dreszera to cicha willowa ulica przy dawnych fortyfikacjach. Nasz dom stoi pod numerem 32, a dwa mieszkania w nim wynajmujemy gościom — 55 m² i 50 m². Oba remontowaliśmy sami i mieszkamy na tyle blisko, że klucze przekazujemy osobiście.
+#### Za Fioletowymi Drzwiami
 
-Na Rynek Wielki idzie się kwadrans, prawie całą drogę spokojnymi uliczkami. To, co UNESCO wpisało na listę w 1992 roku, to nie pojedynczy budynek, tylko sam układ miasta: całe założenie rozrysowane w 1580 roku przez Bernarda Moranda i stojące do dziś mniej więcej tak, jak je zaprojektował.
+55 m² · Do 5 osób · Prysznic walk-in
 
-W środku zostawiliśmy to, co wnętrza miały od początku — parkiet w jodełkę, malowidło z glicynią nad stołem, granatową aksamitną sofę, stare drzwi, których nie daliśmy wyrzucić. Reszta to zwykłe wyposażenie, dzięki któremu tydzień poza domem po prostu działa: porządne łóżka, kuchnia ze zmywarką, pralka, światłowód i parking z monitoringiem w podwórku.
+Przy stole pod glicynią zmieścicie się wszyscy. W sypialni są miejsca dla dwóch osób, a w salonie dla kolejnych trzech.
 
-K·R
+[Zobacz apartament →](https://www.orlicz32.pl/pl/book-room1.html) [Zdjęcia](https://www.orlicz32.pl/pl/gallery.html#room-nr-1)
 
-#### Twoi gospodarze — Katarzyna i Robert
+Apartament nr 3
 
-Oba apartamenty prowadzimy sami. Mieszkamy kilka minut stąd, więc jeśli plany się zmienią albo pociąg się spóźni, napisz na WhatsApp: +48 508 209 313. Zwykle odpisujemy w ciągu dwóch godzin.
+#### Za Czerwonymi Drzwiami
 
-Godzinę zameldowania dopasujemy do Twojej podróży. Podpowiemy też, gdzie zjeść — te miejsca, do których sami chodzimy, a nie te z największym szyldem przy rynku. Mówimy po polsku i po angielsku.
+50 m² · Do 3 osób · Wanna
 
-Co dostajesz
+Przy oknie czeka granatowa sofa z aksamitu. Po spacerze po Starym Mieście możesz odpocząć w wannie albo z książką w sypialni.
 
-### Na co możesz liczyć
+[Zobacz apartament →](https://www.orlicz32.pl/pl/book-room3.html) [Zdjęcia](https://www.orlicz32.pl/pl/gallery.html#room-nr-3)
 
-#### Prawdziwa baza
+[Porównaj apartamenty](https://www.orlicz32.pl/pl/apartments.html)
 
-Kuchnia ze zmywarką, pralka, suszarka do ubrań i miejsce, w którym rozłoży się pięć osób. Można tu zostać tydzień i nie jeść co wieczór na mieście.
+Twoi gospodarze
 
-#### Renesans w zasięgu spaceru
+### Katarzyna i Robert
 
-Zamość rozplanowano w 1580 roku jako jedno założenie, a UNESCO wpisało je na listę w 1992. Z naszej bramy na Rynek Wielki idzie się kwadrans.
+Oba apartamenty wyremontowaliśmy sami. Zostawiliśmy parkiet w jodełkę i stare drewniane drzwi. W jednym mieszkaniu nad stołem kwitnie malowana glicynia. W drugim przy oknie stoi granatowa sofa z aksamitu.
 
-#### Gospodarze, którzy odpisują
+Mieszkamy kilka minut stąd. Daj nam znać, kiedy przyjedziesz. Chętnie podpowiemy, gdzie zjeść i jak dojść na rynek. Mówimy po polsku i angielsku.
 
-Piszesz na WhatsApp prosto do nas, nie na infolinię. Godzinę przyjazdu przesuwamy wtedy, kiedy zmienia się Twój rozkład jazdy — wystarczy dać znać.
-
-Zakwaterowanie
-
-### Dwa apartamenty
-
-#### Apartament Nr 1
-
-5 osób 55m² Prysznic walk-in
-
-55 m² na jednym poziomie: łóżko queen w sypialni, rozkładana sofa podwójna i pojedyncza w salonie. Biorą go głównie rodziny — jest miejsce na łóżeczko i stół, przy którym siądą wszyscy.
-
-[Szczegóły →](https://www.orlicz32.pl/pl/apartments.html) [Zdjęcia →](https://www.orlicz32.pl/pl/gallery.html#room-nr-1) [Rezerwuj →](https://www.orlicz32.pl/pl/book-room1.html)
-
-#### Apartament Nr 3
-
-3 osoby 50m² Wanna
-
-50 m² z łóżkiem king i rozkładaną sofą, okna na tyle duże, że światło zapala się dopiero wieczorem. Obok prysznica jest wanna — zwykle właśnie dlatego wybierają go pary.
-
-[Szczegóły →](https://www.orlicz32.pl/pl/apartments.html) [Zdjęcia →](https://www.orlicz32.pl/pl/gallery.html#room-nr-3) [Rezerwuj →](https://www.orlicz32.pl/pl/book-room3.html)
-
-[Zobacz oba apartamenty](https://www.orlicz32.pl/pl/apartments.html)
-
-Rezerwacja
-
-### Rezerwuj bezpośrednio
-
-#### Zawsze najlepsza cena
-
-Najniższą cenę mamy tutaj, na tej stronie. Nie doliczamy do niej prowizji portalu.
-
-#### Jedna wiadomość
-
-Piszesz do nas, a odpisuje Katarzyna albo Robert. WhatsApp +48 508 209 313 albo info@orlicz32.pl.
-
-#### Elastyczny przyjazd
-
-Zameldowanie jest od 15:00, bez ustalonej godziny końcowej, a kiedy podróż wygląda inaczej, umawiamy się na inną godzinę.
-
-[Sprawdź dostępność](https://www.orlicz32.pl/pl/book.html)
+[Napisz do nas na WhatsApp ↗](https://wa.me/48508209313)
 
 Goście
 
 ### Co mówią goście
-
-Booking.com **9,6**/10 · Airbnb **4,98** i **4,97**/5 · Google **5,0**/5 — 190 opinii, listopad 2026
 
 > „Apartament zasługuje na najwyższą ocenę. Kontakt z właścicielem też na 5 gwiazdek. Czysto, ładnie, urządzone z gustem. Kuchnia wyposażona rewelacyjnie.”
 
@@ -775,7 +729,17 @@ Booking.com **9,6**/10 · Airbnb **4,98** i **4,97**/5 · Google **5,0**/5 — 1
 
 — Kazimierz, Booking.com
 
-Więcej opinii — na żywo z Booking i Google
+**Więcej opinii z Booking.com i Google**
+
+Od naszych drzwi
+
+### Wieczór w Zamościu
+
+Na Rynek Wielki dojdziesz w kwadrans. Wybierz się tam o zmierzchu, gdy zapalają się światła pod podcieniami. Wróć Grodzką, obok kawiarni i witryn sklepów.
+
+[Zobacz nasze dwie trasy →](https://www.orlicz32.pl/pl/zamosc.html)
+
+Rynek Wielki · [MarW](https://commons.wikimedia.org/wiki/File:Zamosc_Great_Market_panorama1.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · zmiana rozmiaru i kadru
 
 Lokalizacja
 
@@ -801,41 +765,43 @@ Do 11:00
 
 [+48 508 209 313](tel:+48508209313)
 
-Miasto
+Rezerwacja
 
-### Perła Renesansu
+### Rezerwuj bezpośrednio
 
-Jan Zamoyski założył Zamość w 1580 roku i dał Bernardowi Morandowi, architektowi z Padwy, jedno zlecenie: rozrysować całe miasto naraz. Ulice, rynki, ratusz i fortyfikacje należą do jednego planu — dlatego w 1992 roku UNESCO wpisało Zamość na Listę Światowego Dziedzictwa.
+#### Zawsze najlepsza cena
 
-Rynek Wielki nadal działa jak rynek, a nie jak eksponat: rano handel, kawiarnie pod podcieniami, wieczorem podświetlone fasady kamienic kupieckich. Od naszych drzwi kwadrans w jedną stronę.
+Najniższą cenę mamy tutaj, na tej stronie. Nie doliczamy do niej prowizji portalu.
 
-[Poznaj Zamość](https://www.orlicz32.pl/pl/zamosc.html)
+#### Jedna wiadomość
+
+Piszesz do nas, a odpisuje Katarzyna albo Robert. WhatsApp +48 508 209 313 albo info@orlicz32.pl.
+
+#### Elastyczny przyjazd
+
+Zameldowanie jest od 15:00, bez ustalonej godziny końcowej, a kiedy podróż wygląda inaczej, umawiamy się na inną godzinę.
+
+[Sprawdź dostępność](https://www.orlicz32.pl/pl/book.html)
 
 ## Apartamenty (https://www.orlicz32.pl/pl/apartments.html)
 
-Apartamenty
+Orlicz 32
 
-Nasze apartamenty
+## Nasze apartamenty
 
 Dwa apartamenty przy jednej cichej willowej ulicy
 
-Zwyczajna wygoda
-
-### Dwa apartamenty, jeden dom
-
-Oba apartamenty są w naszym własnym domu przy Orlicz-Dreszera 32, na willowej ulicy, gdzie po dziesiątej wieczorem najgłośniejszy bywa wiatr. Na Rynek Wielki idzie się 10–15 minut. Samochód zostaje za bramą, w podwórku, pod monitoringiem, a ładowarka do auta elektrycznego jest jakieś 200 m dalej.
-
-Remont robiliśmy sami, pokój po pokoju, i wyposażyliśmy oba mieszkania z myślą o kimś, kto zostaje dłużej niż na jedną noc: kuchnia, w której da się naprawdę gotować, zmywarka, pralka, światłowód, który uciągnie wideorozmowę, i biurko, jeśli musisz popracować. Apartament Nr 1 przyjmuje pięć osób, Apartament Nr 3 — trzy.
-
 Wybierz swoje miejsce
 
-### Apartament Nr 1 i Apartament Nr 3
+### Które drzwi wybierzesz?
 
-#### Apartament Nr 1
+Apartament nr 1
 
-5 osób 55m² Prysznic walk-in Kuchnia ze zmywarką
+#### Za Fioletowymi Drzwiami
 
-55 m² na jednym poziomie: łóżko queen w sypialni, rozkładana sofa podwójna i rozkładana sofa pojedyncza w salonie. Biorą go głównie rodziny — jest miejsce na łóżeczko i stół, przy którym siądą wszyscy. Na Rynek Wielki idzie się 10–15 minut.
+5 osób 55 m² Prysznic walk-in Kuchnia ze zmywarką
+
+W sypialni jest łóżko queen size. W salonie czekają dwie rozkładane sofy, dwuosobowa i pojedyncza. Przy stole pod glicynią jest miejsce dla pięciu osób.
 
 - Łóżko queen, rozkładana sofa podwójna i pojedyncza
 - Pełna kuchnia — płyta, piekarnik, lodówka, zmywarka, czajnik, kawa
@@ -844,15 +810,17 @@ Wybierz swoje miejsce
 - Klimatyzacja i Smart TV ze streamingiem
 - Biurko do pracy i światłowód
 
-[Zarezerwuj Apartament Nr 1](https://www.orlicz32.pl/pl/book-room1.html)
+[Szczegóły i rezerwacja](https://www.orlicz32.pl/pl/book-room1.html)
 
-[Zobacz wszystkie 13 zdjęć →](https://www.orlicz32.pl/pl/gallery.html#room-nr-1)
+[Zobacz wszystkie zdjęcia (15) →](https://www.orlicz32.pl/pl/gallery.html#room-nr-1)
 
-#### Apartament Nr 3
+Apartament nr 3
 
-3 osoby 50m² Wanna z prysznicem Kuchnia ze zmywarką
+#### Za Czerwonymi Drzwiami
 
-50 m² z łóżkiem king i rozkładaną sofą, okna na tyle duże, że światło zapala się dopiero wieczorem. Wybierają go zwykle pary i osoby podróżujące same, często właśnie dla wanny. Na Stare Miasto ten sam spacer: 10–15 minut.
+3 osoby 50 m² Wanna z prysznicem Kuchnia ze zmywarką
+
+W sypialni jest łóżko king size, a w salonie rozkładana sofa. Kuchnia łączy się z salonem. W łazience jest wanna z prysznicem.
 
 - Łóżko king i rozkładana sofa
 - Pełna kuchnia — płyta, piekarnik, lodówka, zmywarka, czajnik, kawa
@@ -861,13 +829,13 @@ Wybierz swoje miejsce
 - Klimatyzacja i Smart TV ze streamingiem
 - Biurko do pracy i światłowód
 
-[Zarezerwuj Apartament Nr 3](https://www.orlicz32.pl/pl/book-room3.html)
+[Szczegóły i rezerwacja](https://www.orlicz32.pl/pl/book-room3.html)
 
-[Zobacz wszystkie 15 zdjęć →](https://www.orlicz32.pl/pl/gallery.html#room-nr-3)
+[Zobacz wszystkie zdjęcia (17) →](https://www.orlicz32.pl/pl/gallery.html#room-nr-3)
 
 W cenie
 
-### Co jest w obu apartamentach
+### Udogodnienia i usługi
 
 Światłowód
 
@@ -879,9 +847,9 @@ Klimatyzacja
 
 Smart TV ze streamingiem
 
-Prysznic walk-in (Apartament Nr 1)
+Prysznic walk-in (Apartament nr 1)
 
-Wanna z prysznicem (Apartament Nr 3)
+Wanna z prysznicem (Apartament nr 3)
 
 Bezpłatny parking z monitoringiem
 
@@ -925,7 +893,23 @@ Wcześniejszy albo późniejszy przyjazd? [Napisz do nas](https://www.orlicz32.p
 
 Rezerwacja
 
-Zarezerwuj pobyt
+## Zarezerwuj pobyt
+
+Wybierz apartament, aby sprawdzić terminy w nowej karcie.
+
+[Apartament nr 1 · Fioletowe drzwi ↗](https://orlicz32.guestybookings.com/pl/properties/687a4d0d5ee48b000fe42ea8) [Apartament nr 3 · Czerwone drzwi ↗](https://orlicz32.guestybookings.com/pl/properties/687a4d0c544795001080eb20)
+
+Dostępność na żywo i bezpieczna płatność poniżej. Wolisz umówić się osobiście? [Napisz na WhatsApp](https://wa.me/48508209313) albo zadzwoń: [+48 508 209 313](tel:+48508209313).
+
+#### Zarezerwuj bezpośrednio
+
+WhatsApp — [+48 508 209 313](https://wa.me/48508209313)
+
+Telefon — [+48 508 209 313](tel:+48508209313)
+
+E-mail — <info@orlicz32.pl> — podaj daty i liczbę gości.
+
+Zameldowanie od 15:00 · wymeldowanie do 11:00 · bezpłatne anulowanie do 1 dnia przed zameldowaniem.
 
 #### Zawsze najlepsza cena
 
@@ -939,37 +923,33 @@ WhatsApp trafia prosto do nas, nie na infolinię. Zapytaj o wszystko, zanim się
 
 Zameldowanie jest od 15:00, bez ustalonej godziny końcowej. Podaj godzinę pociągu albo samolotu, a ułożymy to pod Ciebie.
 
-#### Zarezerwuj bezpośrednio
+## Za Fioletowymi Drzwiami (https://www.orlicz32.pl/pl/book-room1.html)
 
-Online — sprawdź terminy i zapłać w kalendarzu poniżej.
+Apartament nr 1 · Orlicz 32
 
-Bezpośredni link do rezerwacji — [Apartament Nr 1 w naszym systemie rezerwacji](https://orlicz32.guestybookings.com/pl/properties/687a4d0d5ee48b000fe42ea8). Aby otworzyć go z wybranymi datami i liczbą gości, dodaj `?checkIn=RRRR-MM-DD&checkOut=RRRR-MM-DD&minOccupancy=2` (przykład: [Apartament Nr 1, 10–12 lut 2027, 2 osoby](https://orlicz32.guestybookings.com/pl/properties/687a4d0d5ee48b000fe42ea8?checkIn=2027-02-10&checkOut=2027-02-12&minOccupancy=2)).
+## Za Fioletowymi Drzwiami
 
-Bezpośredni link do rezerwacji — [Apartament Nr 3 w naszym systemie rezerwacji](https://orlicz32.guestybookings.com/pl/properties/687a4d0c544795001080eb20). Aby otworzyć go z wybranymi datami i liczbą gości, dodaj `?checkIn=RRRR-MM-DD&checkOut=RRRR-MM-DD&minOccupancy=2` (przykład: [Apartament Nr 3, 10–12 lut 2027, 2 osoby](https://orlicz32.guestybookings.com/pl/properties/687a4d0c544795001080eb20?checkIn=2027-02-10&checkOut=2027-02-12&minOccupancy=2)).
+55 m² · Do 5 osób · Prysznic walk-in
 
-WhatsApp — [+48 508 209 313](https://wa.me/48508209313)
+[Sprawdź dostępność ↓](https://www.orlicz32.pl/pl/book-room1.html#calendar)
 
-Telefon — [+48 508 209 313](tel:+48508209313)
+W apartamencie
 
-E-mail — <info@orlicz32.pl> — podaj daty i liczbę gości.
+### Przy wspólnym stole
 
-Zameldowanie od 15:00 · wymeldowanie do 11:00 · bezpłatne anulowanie do 1 dnia przed zameldowaniem.
+W sypialni jest łóżko queen size. W salonie czekają dwie rozkładane sofy, dwuosobowa i pojedyncza. Przy stole pod glicynią jest miejsce dla pięciu osób.
+
+W kuchni są zmywarka, płyta i piekarnik. Do dyspozycji masz pralkę, suszarkę, klimatyzację i światłowód. Samochód zaparkujesz bezpłatnie na podwórku.
+
+[Zobacz wszystkie zdjęcia →](https://www.orlicz32.pl/pl/gallery.html#room-nr-1)
+
+### Terminy i ceny
+
+[Otwórz kalendarz w nowej karcie ↗](https://orlicz32.guestybookings.com/pl/properties/687a4d0d5ee48b000fe42ea8)
 
 Dostępność na żywo i bezpieczna płatność poniżej. Wolisz umówić się osobiście? [Napisz na WhatsApp](https://wa.me/48508209313) albo zadzwoń: [+48 508 209 313](tel:+48508209313).
 
-## Rezerwacja Apartament Nr 1 (https://www.orlicz32.pl/pl/book-room1.html)
-
-Rezerwacja
-
-Apartament Nr 1
-
-55m² · 5 osób · prysznic walk-in
-
-#### Zarezerwuj Apartament Nr 1 bezpośrednio
-
-Online — sprawdź terminy i zapłać w kalendarzu poniżej.
-
-Bezpośredni link do rezerwacji — [Apartament Nr 1 w naszym systemie rezerwacji](https://orlicz32.guestybookings.com/pl/properties/687a4d0d5ee48b000fe42ea8). Aby otworzyć go z wybranymi datami i liczbą gości, dodaj `?checkIn=RRRR-MM-DD&checkOut=RRRR-MM-DD&minOccupancy=2` (przykład: [Apartament Nr 1, 10–12 lut 2027, 2 osoby](https://orlicz32.guestybookings.com/pl/properties/687a4d0d5ee48b000fe42ea8?checkIn=2027-02-10&checkOut=2027-02-12&minOccupancy=2)).
+#### Kontakt z gospodarzami
 
 WhatsApp — [+48 508 209 313](https://wa.me/48508209313)
 
@@ -981,21 +961,33 @@ Zameldowanie od 15:00 · wymeldowanie do 11:00 · bezpłatne anulowanie do 1 dni
 
 Jeszcze się wahasz? [Zobacz zdjęcia](https://www.orlicz32.pl/pl/gallery.html#room-nr-1).
 
+## Za Czerwonymi Drzwiami (https://www.orlicz32.pl/pl/book-room3.html)
+
+Apartament nr 3 · Orlicz 32
+
+## Za Czerwonymi Drzwiami
+
+50 m² · Do 3 osób · Wanna
+
+[Sprawdź dostępność ↓](https://www.orlicz32.pl/pl/book-room3.html#calendar)
+
+W apartamencie
+
+### Czas dla siebie
+
+W sypialni jest łóżko king size, a w salonie rozkładana sofa. Kuchnia łączy się z salonem. W łazience jest wanna z prysznicem.
+
+W kuchni są zmywarka, płyta i piekarnik. Do dyspozycji masz pralkę, suszarkę, klimatyzację i światłowód. Samochód zaparkujesz bezpłatnie na podwórku.
+
+[Zobacz wszystkie zdjęcia →](https://www.orlicz32.pl/pl/gallery.html#room-nr-3)
+
+### Terminy i ceny
+
+[Otwórz kalendarz w nowej karcie ↗](https://orlicz32.guestybookings.com/pl/properties/687a4d0c544795001080eb20)
+
 Dostępność na żywo i bezpieczna płatność poniżej. Wolisz umówić się osobiście? [Napisz na WhatsApp](https://wa.me/48508209313) albo zadzwoń: [+48 508 209 313](tel:+48508209313).
 
-## Rezerwacja Apartament Nr 3 (https://www.orlicz32.pl/pl/book-room3.html)
-
-Rezerwacja
-
-Apartament Nr 3
-
-50m² · 3 osoby · wanna z prysznicem
-
-#### Zarezerwuj Apartament Nr 3 bezpośrednio
-
-Online — sprawdź terminy i zapłać w kalendarzu poniżej.
-
-Bezpośredni link do rezerwacji — [Apartament Nr 3 w naszym systemie rezerwacji](https://orlicz32.guestybookings.com/pl/properties/687a4d0c544795001080eb20). Aby otworzyć go z wybranymi datami i liczbą gości, dodaj `?checkIn=RRRR-MM-DD&checkOut=RRRR-MM-DD&minOccupancy=2` (przykład: [Apartament Nr 3, 10–12 lut 2027, 2 osoby](https://orlicz32.guestybookings.com/pl/properties/687a4d0c544795001080eb20?checkIn=2027-02-10&checkOut=2027-02-12&minOccupancy=2)).
+#### Kontakt z gospodarzami
 
 WhatsApp — [+48 508 209 313](https://wa.me/48508209313)
 
@@ -1007,15 +999,15 @@ Zameldowanie od 15:00 · wymeldowanie do 11:00 · bezpłatne anulowanie do 1 dni
 
 Jeszcze się wahasz? [Zobacz zdjęcia](https://www.orlicz32.pl/pl/gallery.html#room-nr-3).
 
-Dostępność na żywo i bezpieczna płatność poniżej. Wolisz umówić się osobiście? [Napisz na WhatsApp](https://wa.me/48508209313) albo zadzwoń: [+48 508 209 313](tel:+48508209313).
-
 ## Przewodnik po Zamościu (https://www.orlicz32.pl/pl/zamosc.html)
 
 Odkryj
 
-Zamość
+## Zamość
 
 Perła Renesansu · Światowe Dziedzictwo UNESCO
+
+Rynek Wielki · [MarW](https://commons.wikimedia.org/wiki/File:Zamosc_Great_Market_panorama1.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · zmiana rozmiaru i kadru
 
 Od 1580 roku
 
@@ -1033,7 +1025,7 @@ Pieszo od naszych drzwi
 
 #### Rynek Wielki
 
-850 m · 11 min pieszo
+15 min pieszo
 
 Rynek Moranda to dokładnie 100 na 100 metrów, zamknięte z trzech stron podcieniowymi kamienicami kupieckimi w kolorze ochry, różu i zieleni. Pod kilkoma podcieniami stoją stoliki — to oczywiste miejsce na poranną kawę.
 
@@ -1119,7 +1111,7 @@ Supermarket jest kilka minut pieszo od apartamentów i czynny do późna. Targ m
 
 Kontakt
 
-Porozmawiajmy
+## Porozmawiajmy
 
 #### Dane kontaktowe
 
@@ -1212,7 +1204,7 @@ Bezpłatne anulowanie do 1 dnia przed zameldowaniem. Dokładne warunki dla Twoje
 
 **Jak daleko jest Stare Miasto?**
 
-Rynek Wielki to około 850 m od naszych drzwi — 10 do 15 minut pieszo. Synagoga jest 650 m dalej, ratusz 800 m, Bastion VII 1,2 km. Po zaparkowaniu samochód nie będzie Ci już potrzebny.
+Do Rynku Wielkiego dojdziesz w około 15 minut. Synagoga jest 650 m dalej, ratusz 800 m, Bastion VII 1,2 km. Po zaparkowaniu samochód nie będzie Ci już potrzebny.
 
 **Jak zarezerwować apartament w Orlicz 32?**
 

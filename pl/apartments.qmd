@@ -1,6 +1,7 @@
 ---
-pagetitle: "Nasze apartamenty | Apartamenty Orlicz 32"
-description: "2 butikowe apartamenty w Zamościu: Pokój 1 (55m², 5 gości) i Pokój 3 (50m², 3 gości). Kuchnia, parking, WiFi."
+lang: pl
+pagetitle: "Porównaj apartamenty | Orlicz 32 Zamość"
+description: "Za Fioletowymi Drzwiami nocuje do pięciu osób, a za Czerwonymi do trzech. W obu apartamentach czeka kuchnia, klimatyzacja i bezpłatny parking."
 format:
   html:
     include-in-header:
@@ -9,8 +10,8 @@ format:
           <link rel="alternate" hreflang="en" href="https://www.orlicz32.pl/apartments.html">
           <link rel="alternate" hreflang="pl" href="https://www.orlicz32.pl/pl/apartments.html">
           <link rel="alternate" hreflang="x-default" href="https://www.orlicz32.pl/apartments.html">
-          <meta property="og:title" content="Nasze apartamenty | Apartamenty Orlicz 32">
-          <meta property="og:description" content="2 butikowe apartamenty w Zamościu. Pokój 1: 55m², 5 gości. Pokój 3: 50m², 3 gości. Parking, WiFi.">
+          <meta property="og:title" content="Porównaj apartamenty | Orlicz 32">
+          <meta property="og:description" content="Za Fioletowymi Drzwiami nocuje do pięciu osób, a za Czerwonymi do trzech. W obu apartamentach czeka kuchnia, klimatyzacja i bezpłatny parking.">
           <meta property="og:image" content="https://www.orlicz32.pl/images/room1-main.jpg">
           <meta property="og:url" content="https://www.orlicz32.pl/pl/apartments.html">
           <meta property="og:type" content="website">
@@ -18,8 +19,8 @@ format:
           <meta property="og:locale:alternate" content="en_GB">
           <meta property="og:site_name" content="Apartamenty Orlicz 32">
           <meta name="twitter:card" content="summary_large_image">
-          <meta name="twitter:title" content="Apartamenty | Orlicz 32 Zamość">
-          <meta name="twitter:description" content="Butikowe apartamenty w Zamościu. Wyposażone, parking gratis.">
+          <meta name="twitter:title" content="Porównaj apartamenty | Orlicz 32">
+          <meta name="twitter:description" content="Za Fioletowymi Drzwiami nocuje do pięciu osób, a za Czerwonymi do trzech. W obu apartamentach czeka kuchnia, klimatyzacja i bezpłatny parking.">
           <meta name="twitter:image" content="https://www.orlicz32.pl/images/room1-main.jpg">
           <script type="application/ld+json">
           {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Strona główna","item":"https://www.orlicz32.pl/pl/index.html"},{"@type":"ListItem","position":2,"name":"Apartamenty","item":"https://www.orlicz32.pl/pl/apartments.html"}]}
@@ -33,15 +34,9 @@ format:
 ::: {.hero-section .hero--secondary .hero--apartments}
 ::: {.hero-content}
 
-[Apartamenty]{.hero-logo-text}
+[Orlicz 32]{.hero-logo-text}
 
-[Nasze apartamenty]{.hero-title}
-
-::: {.hero-divider}
-[]{.line}
-[]{.diamond}
-[]{.line}
-:::
+<h1 class="hero-title">Nasze apartamenty</h1>
 
 [Dwa apartamenty przy jednej cichej willowej ulicy]{.hero-tagline}
 
@@ -49,52 +44,35 @@ format:
 :::
 
 
-<!-- WSTĘP -->
-::: {.section .section-light}
-::: {.container}
-::: {.section-header .section-header--left}
-[Zwyczajna wygoda]{.section-subtitle}
-
-## Dwa apartamenty, jeden dom
-:::
-
-::: {.prose-left}
-Oba apartamenty są w naszym własnym domu przy Orlicz-Dreszera 32, na willowej ulicy, gdzie po dziesiątej wieczorem najgłośniejszy bywa wiatr. Na Rynek Wielki idzie się 10–15 minut. Samochód zostaje za bramą, w podwórku, pod monitoringiem, a ładowarka do auta elektrycznego jest jakieś 200 m dalej.
-
-Remont robiliśmy sami, pokój po pokoju, i wyposażyliśmy oba mieszkania z myślą o kimś, kto zostaje dłużej niż na jedną noc: kuchnia, w której da się naprawdę gotować, zmywarka, pralka, światłowód, który uciągnie wideorozmowę, i biurko, jeśli musisz popracować. Apartament Nr 1 przyjmuje pięć osób, Apartament Nr 3 — trzy.
-:::
-:::
-:::
-
-
-<!-- LISTA APARTAMENTÓW -->
 ::: {.section .section-white}
 ::: {.container}
 ::: {.section-header}
 [Wybierz swoje miejsce]{.section-subtitle}
 
-## Apartament Nr 1 i Apartament Nr 3
+## Które drzwi wybierzesz?
 
 ::: {.divider-arch}
 :::
 :::
 
-<!-- Apartament Nr 1 -->
-::: {.apartment-card .apartment-listing}
+<!-- Apartament nr 1 -->
+::: {#suite-1 .purple .apartment-card .apartment-listing}
 ::: {.row .align-items-center}
 ::: {.col-lg-6}
 ::: {.apartment-image}
-![](../images/opt/room1-main-960.jpg){fig-alt="Kącik jadalny z malowidłem z glicynią i parkietem w jodełkę — Apartament Nr 1" srcset="../images/opt/room1-main-480.webp 480w, ../images/opt/room1-main-960.webp 960w" sizes="(max-width: 992px) 100vw, 50vw" width="960" height="720" loading="lazy" decoding="async"}
+![](../images/opt/room1-main-960.jpg){fig-alt="Kącik jadalny z malowidłem z glicynią i parkietem w jodełkę — Apartament nr 1" srcset="../images/opt/room1-main-480.webp 480w, ../images/opt/room1-main-960.webp 960w" sizes="(max-width: 992px) 100vw, 50vw" width="960" height="720" loading="lazy" decoding="async"}
 :::
 :::
 ::: {.col-lg-6}
 ::: {.apartment-details}
-### Apartament Nr 1
+[Apartament nr 1]{.room-number}
+
+### Za Fioletowymi Drzwiami
 ::: {.apartment-features}
-[{{< icon bed >}} 5 osób]{} [{{< icon area >}} 55m²]{} [{{< icon shower >}} Prysznic walk-in]{} [{{< icon kitchen >}} Kuchnia ze zmywarką]{}
+[{{< icon bed >}} 5 osób]{} [{{< icon area >}} 55 m²]{} [{{< icon shower >}} Prysznic walk-in]{} [{{< icon kitchen >}} Kuchnia ze zmywarką]{}
 :::
 
-55 m² na jednym poziomie: łóżko queen w sypialni, rozkładana sofa podwójna i rozkładana sofa pojedyncza w salonie. Biorą go głównie rodziny — jest miejsce na łóżeczko i stół, przy którym siądą wszyscy. Na Rynek Wielki idzie się 10–15 minut.
+W sypialni jest łóżko queen size. W salonie czekają dwie rozkładane sofy, dwuosobowa i pojedyncza. Przy stole pod glicynią jest miejsce dla pięciu osób.
 
 - Łóżko queen, rozkładana sofa podwójna i pojedyncza
 - Pełna kuchnia — płyta, piekarnik, lodówka, zmywarka, czajnik, kawa
@@ -103,30 +81,32 @@ Remont robiliśmy sami, pokój po pokoju, i wyposażyliśmy oba mieszkania z my�
 - Klimatyzacja i Smart TV ze streamingiem
 - Biurko do pracy i światłowód
 
-[Zarezerwuj Apartament Nr 1](book-room1.qmd){.btn-gold}
+[Szczegóły i rezerwacja](book-room1.qmd){.btn-gold}
 
-[Zobacz wszystkie 13 zdjęć →](gallery.qmd#room-nr-1){.btn-details}
+[Zobacz wszystkie zdjęcia (15) →](gallery.qmd#room-nr-1){.btn-details}
 :::
 :::
 :::
 :::
 
-<!-- Apartament Nr 3 -->
-::: {.apartment-card .apartment-listing}
+<!-- Apartament nr 3 -->
+::: {#suite-3 .red .apartment-card .apartment-listing}
 ::: {.row .align-items-center .flex-lg-row-reverse}
 ::: {.col-lg-6}
 ::: {.apartment-image}
-![](../images/opt/room3-main-960.jpg){fig-alt="Jasny salon z granatową aksamitną sofą — Apartament Nr 3" srcset="../images/opt/room3-main-480.webp 480w, ../images/opt/room3-main-960.webp 960w" sizes="(max-width: 992px) 100vw, 50vw" width="960" height="1280" loading="lazy" decoding="async"}
+![](../images/opt/room3-main-960.jpg){fig-alt="Jasny salon z granatową aksamitną sofą — Apartament nr 3" srcset="../images/opt/room3-main-480.webp 480w, ../images/opt/room3-main-960.webp 960w" sizes="(max-width: 992px) 100vw, 50vw" width="960" height="1280" loading="lazy" decoding="async"}
 :::
 :::
 ::: {.col-lg-6}
 ::: {.apartment-details}
-### Apartament Nr 3
+[Apartament nr 3]{.room-number}
+
+### Za Czerwonymi Drzwiami
 ::: {.apartment-features}
-[{{< icon bed >}} 3 osoby]{} [{{< icon area >}} 50m²]{} [{{< icon bath >}} Wanna z prysznicem]{} [{{< icon kitchen >}} Kuchnia ze zmywarką]{}
+[{{< icon bed >}} 3 osoby]{} [{{< icon area >}} 50 m²]{} [{{< icon bath >}} Wanna z prysznicem]{} [{{< icon kitchen >}} Kuchnia ze zmywarką]{}
 :::
 
-50 m² z łóżkiem king i rozkładaną sofą, okna na tyle duże, że światło zapala się dopiero wieczorem. Wybierają go zwykle pary i osoby podróżujące same, często właśnie dla wanny. Na Stare Miasto ten sam spacer: 10–15 minut.
+W sypialni jest łóżko king size, a w salonie rozkładana sofa. Kuchnia łączy się z salonem. W łazience jest wanna z prysznicem.
 
 - Łóżko king i rozkładana sofa
 - Pełna kuchnia — płyta, piekarnik, lodówka, zmywarka, czajnik, kawa
@@ -135,9 +115,9 @@ Remont robiliśmy sami, pokój po pokoju, i wyposażyliśmy oba mieszkania z my�
 - Klimatyzacja i Smart TV ze streamingiem
 - Biurko do pracy i światłowód
 
-[Zarezerwuj Apartament Nr 3](book-room3.qmd){.btn-gold}
+[Szczegóły i rezerwacja](book-room3.qmd){.btn-gold}
 
-[Zobacz wszystkie 15 zdjęć →](gallery.qmd#room-nr-3){.btn-details}
+[Zobacz wszystkie zdjęcia (17) →](gallery.qmd#room-nr-3){.btn-details}
 :::
 :::
 :::
@@ -153,7 +133,7 @@ Remont robiliśmy sami, pokój po pokoju, i wyposażyliśmy oba mieszkania z my�
 ::: {.section-header}
 [W cenie]{.section-subtitle}
 
-## Co jest w obu apartamentach
+## Udogodnienia i usługi
 :::
 
 ::: {.amenity-list}
@@ -168,9 +148,9 @@ Remont robiliśmy sami, pokój po pokoju, i wyposażyliśmy oba mieszkania z my�
 
 {{< icon tv >}} Smart TV ze streamingiem
 
-{{< icon shower >}} Prysznic walk-in (Apartament Nr 1)
+{{< icon shower >}} Prysznic walk-in (Apartament nr 1)
 
-{{< icon bath >}} Wanna z prysznicem (Apartament Nr 3)
+{{< icon bath >}} Wanna z prysznicem (Apartament nr 3)
 
 {{< icon parking >}} Bezpłatny parking z monitoringiem
 

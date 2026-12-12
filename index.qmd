@@ -1,6 +1,6 @@
 ---
 pagetitle: "Apartamenty Orlicz 32 | Boutique Apartments in Zamość"
-description: "Boutique self-catering apartments in UNESCO's Zamość. 2 apartments, 10 min to Old Town, free parking, fibre WiFi. Book direct."
+description: "Boutique self-catering apartments in UNESCO's Zamość. 2 apartments, 15 min to the main square, free parking, fibre WiFi. Book direct."
 format:
   html:
     include-in-header:
@@ -10,7 +10,7 @@ format:
           <link rel="alternate" hreflang="pl" href="https://www.orlicz32.pl/pl/index.html">
           <link rel="alternate" hreflang="x-default" href="https://www.orlicz32.pl/index.html">
           <meta property="og:title" content="Apartamenty Orlicz 32 | Boutique Apartments in Zamość">
-          <meta property="og:description" content="2 boutique self-catering apartments in UNESCO Zamość. 10-min walk to Great Market Square. Free parking, fibre WiFi, air conditioning.">
+          <meta property="og:description" content="2 boutique self-catering apartments in UNESCO Zamość. 15-min walk to Great Market Square. Free parking, fibre WiFi, air conditioning.">
           <meta property="og:image" content="https://www.orlicz32.pl/images/room1-main.jpg">
           <meta property="og:url" content="https://www.orlicz32.pl/index.html">
           <meta property="og:type" content="website">
@@ -23,225 +23,181 @@ format:
           <meta name="twitter:image" content="https://www.orlicz32.pl/images/room1-main.jpg">
 ---
 
-<!-- HERO -->
-::: {.hero-section .hero--home}
-::: {.hero-content}
+:::: {.hero-section .hero--home}
+```{=html}
+<div class="stay-photos">
+  <img class="stay-photo is-current" src="images/opt/wisteria.webp" srcset="images/opt/wisteria-small.webp 550w, images/opt/wisteria.webp 1200w" sizes="100vw" width="1200" height="900" fetchpriority="high" alt="Dining table beneath a wisteria mural" data-caption="Purple Door · Dining area">
+  <img class="stay-photo" aria-hidden="true" src="images/opt/velvet.webp" srcset="images/opt/velvet-small.webp 550w, images/opt/velvet.webp 1200w" sizes="100vw" width="1200" height="900" fetchpriority="low" alt="Navy sofa and open kitchen" data-caption="Red Door · Living area">
+  <img class="stay-photo" aria-hidden="true" src="images/opt/hero-zamosc-1200.webp" width="1200" height="900" fetchpriority="low" alt="King bed beside floor-length curtains" data-caption="Red Door · Bedroom">
+  <img class="stay-photo" aria-hidden="true" src="images/opt/room1/07-960.webp" width="960" height="720" fetchpriority="low" alt="Dining table facing the kitchen" data-caption="Purple Door · Kitchen">
+</div>
+<div class="welcome">
+  <div class="place"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg>Zamość, Poland</div>
+  <h1>One address. <em>Two doors.</em></h1>
+  <p>Two boutique apartments on a quiet street, just 15 minutes on foot from the main square.</p>
+  <div class="portals">
+    <a class="portal purple" href="book-room1.html">
+      <span class="threshold" aria-hidden="true"><span class="leaf"></span></span>
+      <span><small>Apartment 1</small>Purple Door</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+    </a>
+    <a class="portal red" href="book-room3.html">
+      <span class="threshold" aria-hidden="true"><span class="leaf"></span></span>
+      <span><small>Apartment 3</small>Red Door</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+    </a>
+  </div>
+</div>
+<div class="photo-controls" role="group" aria-label="Apartment photos">
+  <div class="photo-steps">
+    <span class="photo-number">01</span>
+      <button class="photo-step" aria-pressed="true" aria-label="Purple Door · Dining area"></button>
+      <button class="photo-step" aria-pressed="false" aria-label="Red Door · Living area"></button>
+      <button class="photo-step" aria-pressed="false" aria-label="Red Door · Bedroom"></button>
+      <button class="photo-step" aria-pressed="false" aria-label="Purple Door · Kitchen"></button>
+    <span>04</span>
+  </div>
+  <span class="photo-caption" aria-live="polite">Purple Door · Dining area</span>
+  <button class="prev" aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
+  <button class="next" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
+</div>
+```
+::::
 
-
-[APARTAMENTY]{.hero-logo-text}
-
-[ORLICZ 32]{.hero-title}
-
-::: {.hero-divider}
-[]{.line}
-[]{.diamond}
-[]{.line}
+::: {.date-strip}
+```{=html}
+<form class="stay-finder" action="https://orlicz32.guestybookings.com/en/properties" method="get" aria-label="Check availability">
+  <label class="date-field">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18M7 14h2m2 0h2m2 0h2M7 17h2m2 0h2"/></svg>
+    <span>Check-in</span><input aria-label="Check-in" type="date" name="checkIn" required>
+    <span class="field-value" aria-hidden="true">Select date</span>
+  </label>
+  <label class="date-field">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18M7 14h2m2 0h2m2 0h2M7 17h2m2 0h2"/></svg>
+    <span>Check-out</span><input aria-label="Check-out" type="date" name="checkOut" required>
+    <span class="field-value" aria-hidden="true">Select date</span>
+  </label>
+  <label class="party-field">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21v-2a7 6 0 0 1 14 0v2m0-17a4 4 0 0 1 0 8m2 2q4 1 4 5v2"/></svg>
+    <span>Guests</span>
+    <select name="minOccupancy" aria-label="Guests">
+      <option value="1">1 guest</option>
+      <option value="2" selected>2 guests</option>
+      <option value="3">3 guests</option>
+      <option value="4">4 guests</option>
+      <option value="5">5 guests</option>
+    </select>
+  </label>
+  <button type="submit">Check availability<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
+</form>
+```
 :::
 
-["Feel like home while you are away"]{.hero-tagline}
+::: {.reputation}
+[{{< icon star >}} 190 reviews · Nov 2026](#reviews)
 
-[UNESCO World Heritage City • Zamość, Poland]{.hero-subtitle}
+[Booking.com **9.6**/10](https://www.booking.com/hotel/pl/orlicz-32-apartments.html)
 
-::: {.hero-cta}
-[Book Your Stay](book.qmd){.btn-book}
+Airbnb [**4.98**](https://www.airbnb.com/rooms/824331245761018759) · [**4.97**](https://www.airbnb.com/rooms/908338363400216391)/5
+
+[Google **5.0**/5](#reviews)
 :::
 
-:::
-
-::: {.scroll-indicator}
-::: {.mouse}
-:::
-:::
-
-:::
-
-
-<!-- ABOUT + HOST -->
-::: {.section .section-light}
+::: {#apartments .section .section-light .home-rooms}
 ::: {.container}
 ::: {.section-header}
-[Our Place]{.section-subtitle}
+[Two stories]{.section-subtitle}
 
-## Welcome to Orlicz 32
-
-::: {.divider-arch}
-:::
-:::
-
-::: {.about-content}
-Orlicz-Dreszera is a quiet villa street on the edge of the old fortifications. Our house stands at number 32, and two of its apartments are let to guests — 55 m² and 50 m². We renovated both ourselves and we still live close enough to hand over the keys in person.
-
-The walk to Rynek Wielki takes about fifteen minutes, most of it along residential streets. What UNESCO listed in 1992 is not a single building but the plan itself: a whole town set out in 1580 to one Renaissance design by Bernardo Morando, and still standing largely as he drew it.
-
-Inside, we let the rooms keep the character they came with — herringbone parquet, a floral mural above the dining table, a navy velvet sofa, a distressed old door we refused to throw out. The rest is the ordinary equipment that makes a week away work: proper beds, a full kitchen with a dishwasher, a washing machine, fibre WiFi, and free parking in the yard.
-:::
-
-::: {.host-block}
-::: {.host-monogram}
-K·R
-:::
-::: {.host-text}
-### Your hosts — Katarzyna & Robert
-
-We look after both apartments ourselves and live a few minutes away, so if a plan changes or a train runs late, send us a message on WhatsApp — one of us normally replies within a couple of hours.
-
-We are glad to fix a check-in time that suits your journey, and to point you at the restaurants we actually eat in rather than the ones on the square with the biggest sign. English and Polish are both fine.
-:::
-:::
-:::
-:::
-
-
-<!-- WHAT YOU GET -->
-::: {.section .section-white}
-::: {.container}
-::: {.section-header}
-[What You Get]{.section-subtitle}
-
-## What you can count on
-:::
-
-::: {.features-grid}
-
-::: {.feature-card}
-::: {.feature-icon}
-{{< icon key >}}
-:::
-### A real home base
-A full kitchen with a dishwasher, a washing machine, a dryer and room for five people to spread out. Stay a week without eating in a restaurant every night.
-:::
-
-::: {.feature-card}
-::: {.feature-icon}
-{{< icon arch >}}
-:::
-### The Renaissance at a walk
-Zamość was laid out in 1580 as one planned town and UNESCO listed it in 1992. Rynek Wielki is fifteen minutes on foot from our gate.
-:::
-
-::: {.feature-card}
-::: {.feature-icon}
-{{< icon message >}}
-:::
-### Hosts who answer
-You have a direct WhatsApp line to us, not a call centre queue. Arrivals move when your travel does — just tell us when.
-:::
-
-:::
-:::
-:::
-
-
-<!-- APARTMENTS PREVIEW -->
-::: {.section .section-light}
-::: {.container}
-::: {.section-header}
-[Accommodation]{.section-subtitle}
-
-## Two apartments
+## Which door will you open?
 :::
 
 ::: {.row}
 ::: {.col-md-6}
-::: {.apartment-card}
+::: {.apartment-card .purple}
 ::: {.apartment-image}
-![](images/opt/room1-main-960.jpg){fig-alt="Dining corner with wisteria mural and herringbone parquet — Room Nr 1" srcset="images/opt/room1-main-480.webp 480w, images/opt/room1-main-960.webp 960w" sizes="(max-width: 768px) 100vw, 50vw" width="960" height="720" loading="lazy" decoding="async"}
+![](images/opt/room1-main-960.jpg){fig-alt="Dining corner with wisteria mural and herringbone parquet — Apartment 1" srcset="images/opt/room1-main-480.webp 480w, images/opt/room1-main-960.webp 960w" sizes="(max-width: 992px) 100vw, 50vw" width="960" height="720" loading="lazy" decoding="async"}
+:::
+::: {.door-portrait}
+![](images/opt/purple-door.webp){fig-alt="Purple Door of apartment 1" srcset="images/opt/purple-door-small.webp 550w, images/opt/purple-door.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="1600" loading="lazy" decoding="async"}
 :::
 ::: {.apartment-details}
-### Room Nr 1
-::: {.apartment-features}
-[{{< icon bed >}} Sleeps 5]{} [{{< icon area >}} 55m²]{} [{{< icon shower >}} Walk-in shower]{}
-:::
-55 m² on one floor, with a queen bed in the bedroom and a double plus a single sofa bed in the living room. Families take this one — there is floor space for a cot and a table everyone fits around.
+[Apartment 1]{.room-number}
 
-[Details →](apartments.qmd){.btn-details}
-[Photos →](gallery.qmd#room-nr-1){.btn-details}
-[Book →](book-room1.qmd){.btn-details}
+### Behind the Purple Door
+
+[55 m² · Up to 5 guests · Walk-in shower]{.capacity}
+
+Gather around the table under the wisteria. The bedroom sleeps two, and the sofas in the living room make up three more beds.
+
+[Explore the apartment →](book-room1.qmd){.btn-details}
+[Photos](gallery.qmd#room-nr-1){.btn-details}
 :::
 :::
 :::
 
 ::: {.col-md-6}
-::: {.apartment-card}
+::: {.apartment-card .red}
 ::: {.apartment-image}
-![](images/opt/room3-main-960.jpg){fig-alt="Bright living room with navy velvet sofa — Room Nr 3" srcset="images/opt/room3-main-480.webp 480w, images/opt/room3-main-960.webp 960w" sizes="(max-width: 768px) 100vw, 50vw" width="960" height="1280" loading="lazy" decoding="async"}
+![](images/opt/velvet.webp){fig-alt="Blue velvet sofa and wooden coffee table in the Red Door apartment" srcset="images/opt/velvet-small.webp 550w, images/opt/velvet.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="900" loading="lazy" decoding="async"}
+:::
+::: {.door-portrait}
+![](images/opt/red-door.webp){fig-alt="Red Door of apartment 3" srcset="images/opt/red-door-small.webp 550w, images/opt/red-door.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="1600" loading="lazy" decoding="async"}
 :::
 ::: {.apartment-details}
-### Room Nr 3
-::: {.apartment-features}
-[{{< icon bed >}} Sleeps 3]{} [{{< icon area >}} 50m²]{} [{{< icon bath >}} Bathtub]{}
-:::
-50 m² with a king bed, a sofa bed and windows large enough that the lights stay off until evening. It has a bathtub as well as a shower, which is usually why couples pick it.
+[Apartment 3]{.room-number}
 
-[Details →](apartments.qmd){.btn-details}
-[Photos →](gallery.qmd#room-nr-3){.btn-details}
-[Book →](book-room3.qmd){.btn-details}
+### Behind the Red Door
+
+[50 m² · Up to 3 guests · Bathtub]{.capacity}
+
+Settle into the blue velvet sofa by the window. After a walk through the Old Town, there’s a deep bath and a king bed.
+
+[Explore the apartment →](book-room3.qmd){.btn-details}
+[Photos](gallery.qmd#room-nr-3){.btn-details}
 :::
 :::
 :::
+
 :::
 
 ::: {.section-cta}
-[See both apartments](apartments.qmd){.btn-gold}
+[Compare apartments](apartments.qmd){.btn-gold}
 :::
 
 :::
 :::
 
 
-<!-- BOOK DIRECT -->
-::: {#booking .section .booking-section}
+<!-- ABOUT + HOST -->
+::: {.section .section-white .home-story}
 ::: {.container}
-::: {.section-header}
-[Reservations]{.section-subtitle}
+::: {.story-images}
+![](images/opt/salon.webp){fig-alt="Light from the living room window in apartment 3" srcset="images/opt/salon-small.webp 550w, images/opt/salon.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="900" loading="lazy" decoding="async"}
 
-## Book Direct
+![](images/opt/coffee.webp){fig-alt="Coffee machine against the patterned kitchen tiles in apartment 1" srcset="images/opt/coffee-small.webp 550w, images/opt/coffee.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="1600" loading="lazy" decoding="async"}
 :::
 
-::: {.why-direct}
+::: {.letter}
+[Your hosts]{.section-subtitle}
 
-::: {.why-item}
-{{< icon tag >}}
+## Katarzyna & Robert
 
-### Best rate, always
-Our lowest rate is the one on this site. No platform commission is added on top of it.
+We renovated both apartments ourselves. We kept the herringbone parquet and the old wooden doors. The wisteria above the dining table gives the Purple Door its own corner of the garden.
+
+We live a few minutes away. Tell us when your train arrives or ask where we go for dinner. We speak English and Polish.
+
+[Message us on WhatsApp ↗](https://wa.me/48508209313){.quiet-link}
 :::
-
-::: {.why-item}
-{{< icon message >}}
-
-### One message away
-You write to us and Katarzyna or Robert writes back. WhatsApp +48 508 209 313, or info@orlicz32.pl.
-:::
-
-::: {.why-item}
-{{< icon key >}}
-
-### Flexible arrivals
-Check-in is from 15:00 with no fixed end time, and we move it by arrangement when your travel says otherwise.
-:::
-
-:::
-
-::: {.section-cta}
-[Check availability](book.qmd){.btn-book-large}
-:::
-
 :::
 :::
 
-
-<!-- REVIEWS -->
-::: {.section .section-light .testimonials-section}
+::: {#reviews .section .section-light .testimonials-section}
 ::: {.container}
 ::: {.section-header}
 [Guests]{.section-subtitle}
 
 ## What Guests Say
 
-::: {.rating-badge}
-{{< icon star >}} Booking.com **9.6**/10 · Airbnb **4.98** and **4.97**/5 · Google **5.0**/5 — 190 reviews, November 2026
-:::
 :::
 
 ::: {.review-excerpts}
@@ -272,9 +228,9 @@ Check-in is from 15:00 with no fixed end time, and we move it by arrangement whe
 
 :::
 
-::: {.reviews-live-rule}
-More reviews, live from Booking & Google
-:::
+<details class="reviews-more">
+<summary>More reviews from Booking.com and Google</summary>
+
 
 ::: {.testimonial-widget-container}
 
@@ -283,17 +239,40 @@ More reviews, live from Booking & Google
 <div class="elfsight-app-ba61a78d-0422-4329-9e8f-3158cb7c9d21" data-elfsight-app-lazy></div>
 
 :::
+
+</details>
+
 :::
 :::
 
 
 <!-- LOCATION -->
+::: {.section .section-dark .old-town}
+::: {.container}
+::: {.section-header}
+[From our doorstep]{.section-subtitle}
+
+## An evening in Zamość
+:::
+
+::: {.about-content}
+Walk to the square as the lights come on under the arcades. Take the long way back along Grodzka, past the cafés and shop windows.
+
+[Explore our two walks →](zamosc.qmd){.quiet-link}
+:::
+:::
+:::
+
+::: {.photo-credit}
+Great Market Square · [MarW](https://commons.wikimedia.org/wiki/File:Zamosc_Great_Market_panorama1.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · resized, cropped
+:::
+
 ::: {.section .section-white}
 ::: {.container}
 ::: {.section-header}
 [Location]{.section-subtitle}
 
-## A quiet street, ten minutes out
+## A fifteen-minute walk to the square
 :::
 
 ::: {.row}
@@ -358,23 +337,42 @@ Before 11:00
 :::
 
 
-<!-- ZAMOŚĆ TEASER -->
-::: {.section .section-dark}
+::: {#booking .section .booking-section}
 ::: {.container}
 ::: {.section-header}
-[The City]{.section-subtitle}
+[Reservations]{.section-subtitle}
 
-## Pearl of the Renaissance
+## Book Direct
 :::
 
-::: {.about-content}
-Jan Zamoyski founded Zamość in 1580 and gave Bernardo Morando, an architect from Padua, a single commission: draw the whole town at once. Streets, market squares, the town hall and the fortifications all belong to one plan, which is why UNESCO added Zamość to the World Heritage list in 1992.
+::: {.why-direct}
 
-Rynek Wielki still works as a square rather than a museum piece — a market in the morning, cafés under the arcades, and the merchant house façades lit after dark. From our door it is a fifteen-minute walk each way.
+::: {.why-item}
+{{< icon tag >}}
+
+### Best rate, always
+Our lowest rate is the one on this site. No platform commission is added on top of it.
+:::
+
+::: {.why-item}
+{{< icon message >}}
+
+### One message away
+You write to us and Katarzyna or Robert writes back. WhatsApp +48 508 209 313, or info@orlicz32.pl.
+:::
+
+::: {.why-item}
+{{< icon key >}}
+
+### Flexible arrivals
+Check-in is from 15:00 with no fixed end time, and we move it by arrangement when your travel says otherwise.
+:::
+
+:::
 
 ::: {.section-cta}
-[Explore Zamość](zamosc.qmd){.btn-outline-gold}
+[Check availability](book.qmd){.btn-book-large}
 :::
-:::
+
 :::
 :::

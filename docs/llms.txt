@@ -2,7 +2,7 @@
 
 > Boutique self-catering apartments in the heart of Zamość, Poland — a UNESCO World Heritage Renaissance city.
 
-Last updated: 2026-11-04
+Last updated: 2026-12-12
 
 ## Property Overview
 
@@ -19,8 +19,8 @@ Apartamenty Orlicz 32 offers 2 boutique apartments at Orlicz-Dreszera 32, 22-400
 
 The website shows no prices. The booking engine shows live availability and the total price for the dates and number of guests. Build a link with dates and guests filled in:
 
-- Room Nr 1 (up to 5 guests): https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8?checkIn=YYYY-MM-DD&checkOut=YYYY-MM-DD&minOccupancy=N
-- Room Nr 3 (up to 3 guests): https://orlicz32.guestybookings.com/en/properties/687a4d0c544795001080eb20?checkIn=YYYY-MM-DD&checkOut=YYYY-MM-DD&minOccupancy=N
+- Apartment 1 (up to 5 guests): https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8?checkIn=YYYY-MM-DD&checkOut=YYYY-MM-DD&minOccupancy=N
+- Apartment 3 (up to 3 guests): https://orlicz32.guestybookings.com/en/properties/687a4d0c544795001080eb20?checkIn=YYYY-MM-DD&checkOut=YYYY-MM-DD&minOccupancy=N
 - Polish interface: replace `/en/` with `/pl/`.
 - Example: https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8?checkIn=2027-02-10&checkOut=2027-02-12&minOccupancy=3
 - Both apartments are also listed on Google Vacation Rentals with live prices.
@@ -29,13 +29,13 @@ The website shows no prices. The booking engine shows live availability and the 
 ## Guest Ratings (checked 2026-11-04)
 
 - Booking.com (whole property): 9.6/10 ("Exceptional") from 95 reviews
-- Airbnb, Room Nr 1: 4.98/5 from 43 reviews — https://www.airbnb.com/rooms/824331245761018759
-- Airbnb, Room Nr 3: 4.97/5 from 33 reviews — https://www.airbnb.com/rooms/908338363400216391
+- Airbnb, Apartment 1: 4.98/5 from 43 reviews — https://www.airbnb.com/rooms/824331245761018759
+- Airbnb, Apartment 3: 4.97/5 from 33 reviews — https://www.airbnb.com/rooms/908338363400216391
 - Google: 5.0/5 from 19 reviews
 
 ## Apartments
 
-### Room Nr 1 – Spacious Family Apartment
+### Behind the Purple Door – Apartment 1 (Za Fioletowymi Drzwiami)
 - Size: 55 m²
 - Guests: up to 5
 - Beds: 1 queen bed, 1 double sofa bed, 1 single sofa bed
@@ -44,7 +44,7 @@ The website shows no prices. The booking engine shows live availability and the 
 - Ideal for: families visiting Zamość Old Town, groups exploring eastern Poland
 - Book: https://www.orlicz32.pl/book-room1.html
 
-### Room Nr 3 – Cozy Couples Retreat
+### Behind the Red Door – Apartment 3 (Za Czerwonymi Drzwiami)
 - Size: 50 m²
 - Guests: up to 3
 - Beds: 1 king bed, 1 sofa bed

@@ -1,6 +1,6 @@
 ---
-pagetitle: "Our Apartments | Apartamenty Orlicz 32"
-description: "2 boutique apartments in Zamość: Room 1 (55m², 5 guests) and Room 3 (50m², 3 guests). Fully equipped kitchen, free parking, fibre WiFi."
+pagetitle: "Compare our apartments | Orlicz 32 Zamość"
+description: "Behind the Purple Door sleeps five. Behind the Red Door sleeps three. Both have a full kitchen, air conditioning and free parking."
 format:
   html:
     include-in-header:
@@ -9,8 +9,8 @@ format:
           <link rel="alternate" hreflang="en" href="https://www.orlicz32.pl/apartments.html">
           <link rel="alternate" hreflang="pl" href="https://www.orlicz32.pl/pl/apartments.html">
           <link rel="alternate" hreflang="x-default" href="https://www.orlicz32.pl/apartments.html">
-          <meta property="og:title" content="Our Apartments | Apartamenty Orlicz 32 in Zamość">
-          <meta property="og:description" content="2 boutique self-catering apartments in UNESCO Zamość. Room 1: 55m², 5 guests. Room 3: 50m², 3 guests. Free parking, fibre WiFi.">
+          <meta property="og:title" content="Compare our apartments | Orlicz 32">
+          <meta property="og:description" content="Behind the Purple Door sleeps five. Behind the Red Door sleeps three. Both have a full kitchen, air conditioning and free parking.">
           <meta property="og:image" content="https://www.orlicz32.pl/images/room1-main.jpg">
           <meta property="og:url" content="https://www.orlicz32.pl/apartments.html">
           <meta property="og:type" content="website">
@@ -18,8 +18,8 @@ format:
           <meta property="og:locale:alternate" content="pl_PL">
           <meta property="og:site_name" content="Apartamenty Orlicz 32">
           <meta name="twitter:card" content="summary_large_image">
-          <meta name="twitter:title" content="Apartments | Orlicz 32 Zamość">
-          <meta name="twitter:description" content="2 boutique apartments in Zamość Old Town. Fully equipped, free parking.">
+          <meta name="twitter:title" content="Compare our apartments | Orlicz 32">
+          <meta name="twitter:description" content="Behind the Purple Door sleeps five. Behind the Red Door sleeps three. Both have a full kitchen, air conditioning and free parking.">
           <meta name="twitter:image" content="https://www.orlicz32.pl/images/room1-main.jpg">
           <script type="application/ld+json">
           {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.orlicz32.pl/index.html"},{"@type":"ListItem","position":2,"name":"Apartments","item":"https://www.orlicz32.pl/apartments.html"}]}
@@ -30,15 +30,9 @@ format:
 ::: {.hero-section .hero--secondary .hero--apartments}
 ::: {.hero-content}
 
-[Apartamenty]{.hero-logo-text}
+[Orlicz 32]{.hero-logo-text}
 
-[The Apartments]{.hero-title}
-
-::: {.hero-divider}
-[]{.line}
-[]{.diamond}
-[]{.line}
-:::
+<h1 class="hero-title">The Apartments</h1>
 
 [Two apartments on one quiet villa street]{.hero-tagline}
 
@@ -46,52 +40,35 @@ format:
 :::
 
 
-<!-- INTRO -->
-::: {.section .section-light}
-::: {.container}
-::: {.section-header .section-header--left}
-[Straightforward comfort]{.section-subtitle}
-
-## Two apartments, one house
-:::
-
-::: {.prose-left}
-Both apartments are in our own house at Orlicz-Dreszera 32, on a villa street where the loudest thing after ten at night is usually the wind. Rynek Wielki is a ten to fifteen minute walk. The car stays behind the gate, in the yard, under CCTV, and there is an EV charger about 200 m away.
-
-We did the renovation ourselves, room by room, and we equipped both places for people staying longer than one night: a kitchen you can genuinely cook in, a dishwasher, a washing machine, fibre WiFi that holds a video call, and a desk if you have to work. Room Nr 1 takes five people, Room Nr 3 takes three.
-:::
-:::
-:::
-
-
-<!-- APARTMENT LISTINGS -->
 ::: {.section .section-white}
 ::: {.container}
 ::: {.section-header}
 [Choose Your Space]{.section-subtitle}
 
-## Room Nr 1 and Room Nr 3
+## Which door is yours?
 
 ::: {.divider-arch}
 :::
 :::
 
-<!-- Room Nr 1 -->
-::: {.apartment-card .apartment-listing}
+<!-- Apartment 1 -->
+::: {#suite-1 .purple .apartment-card .apartment-listing}
 ::: {.row .align-items-center}
 ::: {.col-lg-6}
 ::: {.apartment-image}
-![](images/opt/room1-main-960.jpg){fig-alt="Dining corner with wisteria mural and herringbone parquet — Room Nr 1" srcset="images/opt/room1-main-480.webp 480w, images/opt/room1-main-960.webp 960w" sizes="(max-width: 992px) 100vw, 50vw" width="960" height="720" loading="lazy" decoding="async"}
+![](images/opt/room1-main-960.jpg){fig-alt="Dining corner with wisteria mural and herringbone parquet — Apartment 1" srcset="images/opt/room1-main-480.webp 480w, images/opt/room1-main-960.webp 960w" sizes="(max-width: 992px) 100vw, 50vw" width="960" height="720" loading="lazy" decoding="async"}
 :::
 :::
 ::: {.col-lg-6}
 ::: {.apartment-details}
-### Room Nr 1
+[Apartment 1]{.room-number}
+
+### Behind the Purple Door
 ::: {.apartment-features}
-[{{< icon bed >}} Sleeps 5]{} [{{< icon area >}} 55m²]{} [{{< icon shower >}} Walk-in shower]{} [{{< icon kitchen >}} Kitchen with dishwasher]{}
+[{{< icon bed >}} Sleeps 5]{} [{{< icon area >}} 55 m²]{} [{{< icon shower >}} Walk-in shower]{} [{{< icon kitchen >}} Kitchen with dishwasher]{}
 :::
 
-55 m² on one floor: a queen bed in the bedroom, a double sofa bed and a single sofa bed in the living room. Families take this one — there is floor space for a cot and a table everyone fits around. Rynek Wielki is ten to fifteen minutes on foot.
+A queen bed in the bedroom, a double sofa bed and a single sofa bed in the living room. A table for five under a wisteria mural.
 
 - Queen bed, double sofa bed and single sofa bed
 - Full kitchen — hob, oven, fridge, dishwasher, kettle, coffee
@@ -100,30 +77,32 @@ We did the renovation ourselves, room by room, and we equipped both places for p
 - Air conditioning and a Smart TV with streaming
 - Work desk and fibre WiFi
 
-[Book Room Nr 1](book-room1.qmd){.btn-gold}
+[Details and booking](book-room1.qmd){.btn-gold}
 
-[See all 13 photos →](gallery.qmd#room-nr-1){.btn-details}
+[See all 15 photos →](gallery.qmd#room-nr-1){.btn-details}
 :::
 :::
 :::
 :::
 
-<!-- Room Nr 3 -->
-::: {.apartment-card .apartment-listing}
+<!-- Apartment 3 -->
+::: {#suite-3 .red .apartment-card .apartment-listing}
 ::: {.row .align-items-center .flex-lg-row-reverse}
 ::: {.col-lg-6}
 ::: {.apartment-image}
-![](images/opt/room3-main-960.jpg){fig-alt="Bright living room with navy velvet sofa — Room Nr 3" srcset="images/opt/room3-main-480.webp 480w, images/opt/room3-main-960.webp 960w" sizes="(max-width: 992px) 100vw, 50vw" width="960" height="1280" loading="lazy" decoding="async"}
+![](images/opt/room3-main-960.jpg){fig-alt="Bright living room with navy velvet sofa — Apartment 3" srcset="images/opt/room3-main-480.webp 480w, images/opt/room3-main-960.webp 960w" sizes="(max-width: 992px) 100vw, 50vw" width="960" height="1280" loading="lazy" decoding="async"}
 :::
 :::
 ::: {.col-lg-6}
 ::: {.apartment-details}
-### Room Nr 3
+[Apartment 3]{.room-number}
+
+### Behind the Red Door
 ::: {.apartment-features}
-[{{< icon bed >}} Sleeps 3]{} [{{< icon area >}} 50m²]{} [{{< icon bath >}} Bathtub with shower]{} [{{< icon kitchen >}} Kitchen with dishwasher]{}
+[{{< icon bed >}} Sleeps 3]{} [{{< icon area >}} 50 m²]{} [{{< icon bath >}} Bathtub with shower]{} [{{< icon kitchen >}} Kitchen with dishwasher]{}
 :::
 
-50 m² with a king bed and a sofa bed, and windows large enough that the lights stay off until evening. Couples and solo travellers usually choose it, often for the bathtub. Same walk to the Old Town: ten to fifteen minutes.
+A king bed in the bedroom and a sofa bed in the living room. A bathtub with an overhead shower and a kitchen open to the lounge.
 
 - King bed plus a sofa bed
 - Full kitchen — hob, oven, fridge, dishwasher, kettle, coffee
@@ -132,9 +111,9 @@ We did the renovation ourselves, room by room, and we equipped both places for p
 - Air conditioning and a Smart TV with streaming
 - Work desk and fibre WiFi
 
-[Book Room Nr 3](book-room3.qmd){.btn-gold}
+[Details and booking](book-room3.qmd){.btn-gold}
 
-[See all 15 photos →](gallery.qmd#room-nr-3){.btn-details}
+[See all 17 photos →](gallery.qmd#room-nr-3){.btn-details}
 :::
 :::
 :::
@@ -150,7 +129,7 @@ We did the renovation ourselves, room by room, and we equipped both places for p
 ::: {.section-header}
 [Included]{.section-subtitle}
 
-## What's in both apartments
+## Amenities and services
 :::
 
 ::: {.amenity-list}
@@ -165,9 +144,9 @@ We did the renovation ourselves, room by room, and we equipped both places for p
 
 {{< icon tv >}} Smart TV with streaming
 
-{{< icon shower >}} Walk-in shower (Room Nr 1)
+{{< icon shower >}} Walk-in shower (Apartment 1)
 
-{{< icon bath >}} Bathtub with shower (Room Nr 3)
+{{< icon bath >}} Bathtub with shower (Apartment 3)
 
 {{< icon parking >}} Free CCTV-monitored parking
 

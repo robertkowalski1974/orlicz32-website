@@ -1,4 +1,5 @@
 ---
+lang: pl
 pagetitle: "Odkryj Zamość | Apartamenty Orlicz 32"
 description: "Zamość — Perła Renesansu, miasto UNESCO. Historia, atrakcje, spacery."
 format:
@@ -11,7 +12,7 @@ format:
           <link rel="alternate" hreflang="x-default" href="https://www.orlicz32.pl/zamosc.html">
           <meta property="og:title" content="Odkryj Zamość | Apartamenty Orlicz 32">
           <meta property="og:description" content="Zamość — Perła Renesansu, miasto UNESCO. Historia, atrakcje, spacery.">
-          <meta property="og:image" content="https://www.orlicz32.pl/images/zamosc-hero.svg">
+          <meta property="og:image" content="https://www.orlicz32.pl/images/opt/rynek.webp">
           <meta property="og:url" content="https://www.orlicz32.pl/pl/zamosc.html">
           <meta property="og:type" content="article">
           <meta property="og:locale" content="pl_PL">
@@ -20,7 +21,7 @@ format:
           <meta name="twitter:card" content="summary_large_image">
           <meta name="twitter:title" content="Odkryj Zamość | Orlicz 32">
           <meta name="twitter:description" content="Zamość — Perła Renesansu, miasto UNESCO. Historia, atrakcje, spacery.">
-          <meta name="twitter:image" content="https://www.orlicz32.pl/images/zamosc-hero.svg">
+          <meta name="twitter:image" content="https://www.orlicz32.pl/images/opt/rynek.webp">
           <script type="application/ld+json">
           {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Strona główna","item":"https://www.orlicz32.pl/pl/index.html"},{"@type":"ListItem","position":2,"name":"Zamość","item":"https://www.orlicz32.pl/pl/zamosc.html"}]}
           </script>
@@ -56,17 +57,15 @@ format:
 
 [Odkryj]{.hero-logo-text}
 
-[Zamość]{.hero-title}
-
-::: {.hero-divider}
-[]{.line}
-[]{.diamond}
-[]{.line}
-:::
+<h1 class="hero-title">Zamość</h1>
 
 [Perła Renesansu · Światowe Dziedzictwo UNESCO]{.hero-tagline}
 
 :::
+:::
+
+::: {.photo-credit}
+Rynek Wielki · [MarW](https://commons.wikimedia.org/wiki/File:Zamosc_Great_Market_panorama1.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · zmiana rozmiaru i kadru
 :::
 
 
@@ -112,7 +111,7 @@ Całe Stare Miasto jest kwadrans spacerem od naszych drzwi. Idź tam wieczorem, 
 ::: {.sight-body}
 ### Rynek Wielki
 
-[850 m · 11 min pieszo]{.sight-distance}
+[15 min pieszo]{.sight-distance}
 
 Rynek Moranda to dokładnie 100 na 100 metrów, zamknięte z trzech stron podcieniowymi kamienicami kupieckimi w kolorze ochry, różu i zieleni. Pod kilkoma podcieniami stoją stoliki — to oczywiste miejsce na poranną kawę.
 :::

@@ -34,17 +34,15 @@ format:
 
 [Discover]{.hero-logo-text}
 
-[Zamość]{.hero-title}
-
-::: {.hero-divider}
-[]{.line}
-[]{.diamond}
-[]{.line}
-:::
+<h1 class="hero-title">Zamość</h1>
 
 [Pearl of the Renaissance · UNESCO World Heritage]{.hero-tagline}
 
 :::
+:::
+
+::: {.photo-credit}
+Great Market Square · [MarW](https://commons.wikimedia.org/wiki/File:Zamosc_Great_Market_panorama1.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · resized, cropped
 :::
 
 
@@ -90,7 +88,7 @@ The whole Old Town is a 15-minute walk from your door. Go in the evening, when t
 ::: {.sight-body}
 ### Great Market Square (Rynek Wielki)
 
-[850 m · 11 min walk]{.sight-distance}
+[15 min on foot]{.sight-distance}
 
 Morando's square is a perfect 100 by 100 metres, closed on three sides by arcaded merchant houses in ochre, pink and green. Several of the arcades have tables outside — it is the obvious place for morning coffee.
 :::

@@ -1,0 +1,129 @@
+<script>
+(() => {
+  const nav = document.querySelector('.navbar-container');
+  if (!nav) return;
+  const pl = document.documentElement.lang === 'pl';
+  const file = location.pathname.split('/').pop() || 'index.html';
+  const menu = nav.querySelector('.me-auto');
+  const actions = nav.querySelector('.ms-auto');
+  const [book, other] = actions.querySelectorAll('a');
+  const toggle = nav.querySelector('.navbar-toggler');
+  const labels = {
+    'index.html': 'Główna', 'apartments.html': 'Apartamenty', 'gallery.html': 'Galeria',
+    'zamosc.html': 'Zamość', 'contact.html': 'Kontakt', 'book.html': 'Rezerwuj'
+  };
+
+  nav.querySelector('.navbar-brand').setAttribute('href', './index.html');
+  for (const link of [...menu.querySelectorAll('a'), book]) {
+    const target = link.pathname.split('/').pop();
+    if (pl) {
+      link.setAttribute('href', './' + target);
+      link.querySelector('.menu-text').textContent = labels[target];
+    }
+    const current = target === file;
+    link.classList.toggle('active', current);
+    if (current) link.setAttribute('aria-current','page');
+    else link.removeAttribute('aria-current');
+  }
+  book.classList.add('reserve');
+  other.hreflang = pl ? 'en' : 'pl';
+  other.setAttribute('href', (pl ? '../' : './pl/') + file);
+  other.textContent = pl ? 'PL' : 'EN';
+  other.setAttribute('aria-label', pl ? 'Switch to English' : 'Przełącz na język polski');
+  other.classList.add('language');
+  other.addEventListener('click', () => {
+    other.hash = /^#(room-nr-[13]|suite-[13]|apartments|booking|reviews|calendar)$/.test(location.hash) ? location.hash : '';
+  });
+  // Keep the reservation link outside the collapsible menu.
+  actions.className = 'stay-actions';
+  nav.insertBefore(actions, toggle);
+  const search = nav.querySelector('#quarto-search');
+  const small = matchMedia('(max-width: 991.98px)');
+  function placeSearch() {
+    if (small.matches) menu.after(search);
+    else actions.before(search);
+  }
+  placeSearch();
+  small.addEventListener('change', placeSearch);
+  document.documentElement.classList.add('pl-ready');
+  if (pl) toggle.setAttribute('aria-label','Menu');
+
+  const header = nav.closest('header');
+  const updateHeader = () => {
+    header.classList.toggle('solid', scrollY > 26);
+    document.body.classList.toggle('show-chat', scrollY > 320);
+  };
+  updateHeader();
+  addEventListener('scroll', updateHeader, { passive: true });
+  header.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+      toggle.click();
+      toggle.focus();
+    }
+  });
+
+  // Pass civil dates in Poland to the existing public Guesty calendar.
+  const finder = document.querySelector('.stay-finder');
+  if (finder) {
+    const {checkIn, checkOut} = finder.elements;
+    const polishDate = new Intl.DateTimeFormat('sv-SE', {timeZone:'Europe/Warsaw'});
+    const format = new Intl.DateTimeFormat(pl ? 'pl-PL' : 'en-GB', {
+      day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'
+    });
+    function updateDates() {
+      checkIn.min = polishDate.format(new Date());
+      const arrival = checkIn.value || checkIn.min;
+      const next = new Date(arrival + 'T00:00:00Z');
+      next.setUTCDate(next.getUTCDate() + 1);
+      checkOut.min = next.toISOString().slice(0, 10);
+      if (checkOut.value && checkOut.value < checkOut.min) checkOut.value = '';
+      for (const field of [checkIn, checkOut]) {
+        field.parentElement.classList.toggle('has-date', Boolean(field.value));
+        field.nextElementSibling.textContent = field.valueAsDate ?
+          format.format(field.valueAsDate) : (pl ? 'Wybierz datę' : 'Select date');
+      }
+    }
+    for (const field of [checkIn, checkOut]) {
+      field.parentElement.classList.add('ready');
+      field.addEventListener('change', updateDates);
+      field.addEventListener('click', () => {
+        if (field.showPicker && navigator.userActivation?.isActive) field.showPicker();
+      });
+    }
+    updateDates();
+    window.addEventListener('pageshow', updateDates);
+  }
+
+  const hero = document.querySelector('.hero--home');
+  if (!hero) return;
+  const photos = [...hero.querySelectorAll('.stay-photo')];
+  const steps = [...hero.querySelectorAll('.photo-step')];
+  const caption = hero.querySelector('.photo-caption');
+  let current = 0;
+  function show(index) {
+    current = (index + photos.length) % photos.length;
+    photos.forEach((photo, i) => {
+      photo.classList.toggle('is-current', i === current);
+      photo.setAttribute('aria-hidden', i !== current);
+      steps[i].setAttribute('aria-pressed', i === current);
+    });
+    hero.querySelector('.photo-number').textContent = String(current + 1).padStart(2, '0');
+    caption.textContent = photos[current].dataset.caption;
+  }
+  hero.querySelector('.prev').onclick = () => show(current - 1);
+  hero.querySelector('.next').onclick = () => show(current + 1);
+  steps.forEach((step, i) => step.onclick = () => show(i));
+  hero.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft') show(current - 1);
+    if (event.key === 'ArrowRight') show(current + 1);
+  });
+  let start;
+  hero.addEventListener('touchstart', event => { start = event.touches[0]; }, { passive: true });
+  hero.addEventListener('touchend', event => {
+    if (!start) return;
+    const dx = event.changedTouches[0].clientX - start.clientX;
+    const dy = event.changedTouches[0].clientY - start.clientY;
+    if (Math.abs(dx) > Math.max(50, Math.abs(dy) * 2)) show(current + (dx < 0 ? 1 : -1));
+  }, { passive: true });
+})();
+</script>

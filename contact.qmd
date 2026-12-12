@@ -11,7 +11,7 @@ format:
           <link rel="alternate" hreflang="x-default" href="https://www.orlicz32.pl/contact.html">
           <meta property="og:title" content="Contact | Apartamenty Orlicz 32">
           <meta property="og:description" content="Contact Apartamenty Orlicz 32 in Zamość. Phone: +48 508 209 313, Email: info@orlicz32.pl.">
-          <meta property="og:image" content="https://www.orlicz32.pl/images/logo.webp">
+          <meta property="og:image" content="https://www.orlicz32.pl/images/opt/wisteria.webp">
           <meta property="og:url" content="https://www.orlicz32.pl/contact.html">
           <meta property="og:type" content="website">
           <meta property="og:locale" content="en_GB">
@@ -20,7 +20,7 @@ format:
           <meta name="twitter:card" content="summary_large_image">
           <meta name="twitter:title" content="Contact | Orlicz 32 Zamość">
           <meta name="twitter:description" content="Get in touch with Apartamenty Orlicz 32. Phone, WhatsApp, email.">
-          <meta name="twitter:image" content="https://www.orlicz32.pl/images/logo.webp">
+          <meta name="twitter:image" content="https://www.orlicz32.pl/images/opt/wisteria.webp">
           <script type="application/ld+json">
           {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.orlicz32.pl/index.html"},{"@type":"ListItem","position":2,"name":"Contact","item":"https://www.orlicz32.pl/contact.html"}]}
           </script>
@@ -51,13 +51,7 @@ format:
 
 [Contact]{.hero-logo-text}
 
-[Talk to Us]{.hero-title}
-
-::: {.hero-divider}
-[]{.line}
-[]{.diamond}
-[]{.line}
-:::
+<h1 class="hero-title">Talk to Us</h1>
 
 :::
 :::
@@ -258,7 +252,7 @@ Free cancellation up to 1 day before check-in. The exact terms for your dates ar
 <details>
 <summary>How far is the Old Town?</summary>
 
-Rynek Wielki is about 850 m from our door — 10 to 15 minutes on foot. The synagogue is 650 m, the Town Hall 800 m, Bastion VII 1.2 km. Once you have parked the car you will not need it again.
+Rynek Wielki is about 15 minutes away on foot. The synagogue is 650 m, the Town Hall 800 m, Bastion VII 1.2 km. Once you have parked the car you will not need it again.
 
 </details>
 

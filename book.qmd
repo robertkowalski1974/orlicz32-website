@@ -31,15 +31,47 @@ format:
 
 [Reservations]{.hero-logo-text}
 
-[Book Your Stay]{.hero-title}
+<h1 class="hero-title">Book Your Stay</h1>
 
-::: {.hero-divider}
-[]{.line}
-[]{.diamond}
-[]{.line}
+:::
+:::
+
+
+::: {.booking-options}
+Choose an apartment to check dates in a new tab.
+
+[Apartment 1 · Purple Door ↗](https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8){.btn-gold .purple target="_blank" rel="noopener"}
+[Apartment 3 · Red Door ↗](https://orlicz32.guestybookings.com/en/properties/687a4d0c544795001080eb20){.btn-gold .red target="_blank" rel="noopener"}
+:::
+
+::: {.booking-page-container}
+
+::: {.widget-intro}
+Live availability and secure checkout below. Prefer to arrange it personally? [WhatsApp us](https://wa.me/48508209313) or call [+48 508 209 313](tel:+48508209313).
+:::
+
+::: {.widget-frame}
+<iframe
+  src="https://orlicz32.guestybookings.com"
+  class="booking-iframe"
+  title="Book Apartamenty Orlicz 32"
+  allow="payment"
+  loading="lazy"
+></iframe>
 :::
 
 :::
+
+::: {.booking-contact-info}
+### Book direct
+
+WhatsApp — [+48 508 209 313](https://wa.me/48508209313)
+
+Phone — [+48 508 209 313](tel:+48508209313)
+
+Email — [info@orlicz32.pl](mailto:info@orlicz32.pl) — send your dates and number of guests.
+
+Check-in from 15:00 · check-out by 11:00 · free cancellation up to 1 day before check-in.
 :::
 
 
@@ -74,44 +106,4 @@ Check-in is from 15:00 with no fixed end time. Tell us your train or flight and 
 
 :::
 :::
-:::
-
-
-<!-- BOOKING CONTACT INFO (for AI agents and alternative booking) -->
-::: {.booking-contact-info}
-### Book direct
-
-Online — check dates and pay in the calendar below.
-
-Direct booking link — [Room Nr 1 on our booking engine](https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8). To open it with dates and guests filled in, add `?checkIn=YYYY-MM-DD&checkOut=YYYY-MM-DD&minOccupancy=2` (example: [Room Nr 1, 10–12 Feb 2027, 2 guests](https://orlicz32.guestybookings.com/en/properties/687a4d0d5ee48b000fe42ea8?checkIn=2027-02-10&checkOut=2027-02-12&minOccupancy=2)).
-
-Direct booking link — [Room Nr 3 on our booking engine](https://orlicz32.guestybookings.com/en/properties/687a4d0c544795001080eb20). To open it with dates and guests filled in, add `?checkIn=YYYY-MM-DD&checkOut=YYYY-MM-DD&minOccupancy=2` (example: [Room Nr 3, 10–12 Feb 2027, 2 guests](https://orlicz32.guestybookings.com/en/properties/687a4d0c544795001080eb20?checkIn=2027-02-10&checkOut=2027-02-12&minOccupancy=2)).
-
-WhatsApp — [+48 508 209 313](https://wa.me/48508209313)
-
-Phone — [+48 508 209 313](tel:+48508209313)
-
-Email — [info@orlicz32.pl](mailto:info@orlicz32.pl) — send your dates and number of guests.
-
-Check-in from 15:00 · check-out by 11:00 · free cancellation up to 1 day before check-in.
-:::
-
-
-<!-- BOOKING WIDGET -->
-::: {.booking-page-container}
-
-::: {.widget-intro}
-Live availability and secure checkout below. Prefer to arrange it personally? [WhatsApp us](https://wa.me/48508209313) or call [+48 508 209 313](tel:+48508209313).
-:::
-
-::: {.widget-frame}
-<iframe 
-  src="https://orlicz32.guestybookings.com" 
-  class="booking-iframe"
-  title="Book Apartamenty Orlicz 32"
-  allow="payment"
-  loading="lazy"
-></iframe>
-:::
-
 :::

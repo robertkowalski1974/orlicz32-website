@@ -1,4 +1,5 @@
 ---
+lang: pl
 pagetitle: "Zarezerwuj | Apartamenty Orlicz 32"
 description: "Zarezerwuj butikowy apartament w Zamościu. Najlepsze ceny przy rezerwacji bezpośredniej."
 format:
@@ -34,15 +35,47 @@ format:
 
 [Rezerwacja]{.hero-logo-text}
 
-[Zarezerwuj pobyt]{.hero-title}
+<h1 class="hero-title">Zarezerwuj pobyt</h1>
 
-::: {.hero-divider}
-[]{.line}
-[]{.diamond}
-[]{.line}
+:::
+:::
+
+
+::: {.booking-options}
+Wybierz apartament, aby sprawdzić terminy w nowej karcie.
+
+[Apartament nr 1 · Fioletowe drzwi ↗](https://orlicz32.guestybookings.com/pl/properties/687a4d0d5ee48b000fe42ea8){.btn-gold .purple target="_blank" rel="noopener"}
+[Apartament nr 3 · Czerwone drzwi ↗](https://orlicz32.guestybookings.com/pl/properties/687a4d0c544795001080eb20){.btn-gold .red target="_blank" rel="noopener"}
+:::
+
+::: {.booking-page-container}
+
+::: {.widget-intro}
+Dostępność na żywo i bezpieczna płatność poniżej. Wolisz umówić się osobiście? [Napisz na WhatsApp](https://wa.me/48508209313) albo zadzwoń: [+48 508 209 313](tel:+48508209313).
+:::
+
+::: {.widget-frame}
+<iframe
+  src="https://orlicz32.guestybookings.com/pl"
+  class="booking-iframe"
+  title="Rezerwacja - Apartamenty Orlicz 32"
+  allow="payment"
+  loading="lazy"
+></iframe>
 :::
 
 :::
+
+::: {.booking-contact-info}
+### Zarezerwuj bezpośrednio
+
+WhatsApp — [+48 508 209 313](https://wa.me/48508209313)
+
+Telefon — [+48 508 209 313](tel:+48508209313)
+
+E-mail — [info@orlicz32.pl](mailto:info@orlicz32.pl) — podaj daty i liczbę gości.
+
+Zameldowanie od 15:00 · wymeldowanie do 11:00 · bezpłatne anulowanie do 1 dnia przed zameldowaniem.
 :::
 
 
@@ -77,44 +110,4 @@ Zameldowanie jest od 15:00, bez ustalonej godziny końcowej. Podaj godzinę poci
 
 :::
 :::
-:::
-
-
-<!-- DANE DO REZERWACJI (dla asystentów AI i rezerwacji alternatywnej) -->
-::: {.booking-contact-info}
-### Zarezerwuj bezpośrednio
-
-Online — sprawdź terminy i zapłać w kalendarzu poniżej.
-
-Bezpośredni link do rezerwacji — [Apartament Nr 1 w naszym systemie rezerwacji](https://orlicz32.guestybookings.com/pl/properties/687a4d0d5ee48b000fe42ea8). Aby otworzyć go z wybranymi datami i liczbą gości, dodaj `?checkIn=RRRR-MM-DD&checkOut=RRRR-MM-DD&minOccupancy=2` (przykład: [Apartament Nr 1, 10–12 lut 2027, 2 osoby](https://orlicz32.guestybookings.com/pl/properties/687a4d0d5ee48b000fe42ea8?checkIn=2027-02-10&checkOut=2027-02-12&minOccupancy=2)).
-
-Bezpośredni link do rezerwacji — [Apartament Nr 3 w naszym systemie rezerwacji](https://orlicz32.guestybookings.com/pl/properties/687a4d0c544795001080eb20). Aby otworzyć go z wybranymi datami i liczbą gości, dodaj `?checkIn=RRRR-MM-DD&checkOut=RRRR-MM-DD&minOccupancy=2` (przykład: [Apartament Nr 3, 10–12 lut 2027, 2 osoby](https://orlicz32.guestybookings.com/pl/properties/687a4d0c544795001080eb20?checkIn=2027-02-10&checkOut=2027-02-12&minOccupancy=2)).
-
-WhatsApp — [+48 508 209 313](https://wa.me/48508209313)
-
-Telefon — [+48 508 209 313](tel:+48508209313)
-
-E-mail — [info@orlicz32.pl](mailto:info@orlicz32.pl) — podaj daty i liczbę gości.
-
-Zameldowanie od 15:00 · wymeldowanie do 11:00 · bezpłatne anulowanie do 1 dnia przed zameldowaniem.
-:::
-
-
-<!-- WIDGET REZERWACJI -->
-::: {.booking-page-container}
-
-::: {.widget-intro}
-Dostępność na żywo i bezpieczna płatność poniżej. Wolisz umówić się osobiście? [Napisz na WhatsApp](https://wa.me/48508209313) albo zadzwoń: [+48 508 209 313](tel:+48508209313).
-:::
-
-::: {.widget-frame}
-<iframe
-  src="https://orlicz32.guestybookings.com/pl"
-  class="booking-iframe"
-  title="Rezerwacja - Apartamenty Orlicz 32"
-  allow="payment"
-  loading="lazy"
-></iframe>
-:::
-
 :::

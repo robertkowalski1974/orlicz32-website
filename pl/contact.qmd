@@ -1,4 +1,5 @@
 ---
+lang: pl
 pagetitle: "Kontakt | Apartamenty Orlicz 32"
 description: "Skontaktuj się z Apartamentami Orlicz 32 w Zamościu. Telefon: +48 508 209 313, Email: info@orlicz32.pl. Darmowy parking, self check-in."
 format:
@@ -11,7 +12,7 @@ format:
           <link rel="alternate" hreflang="x-default" href="https://www.orlicz32.pl/contact.html">
           <meta property="og:title" content="Kontakt | Apartamenty Orlicz 32">
           <meta property="og:description" content="Skontaktuj się z Apartamentami Orlicz 32 w Zamościu. Telefon: +48 508 209 313, Email: info@orlicz32.pl.">
-          <meta property="og:image" content="https://www.orlicz32.pl/images/logo.webp">
+          <meta property="og:image" content="https://www.orlicz32.pl/images/opt/wisteria.webp">
           <meta property="og:url" content="https://www.orlicz32.pl/pl/contact.html">
           <meta property="og:type" content="website">
           <meta property="og:locale" content="pl_PL">
@@ -20,7 +21,7 @@ format:
           <meta name="twitter:card" content="summary_large_image">
           <meta name="twitter:title" content="Kontakt | Orlicz 32 Zamość">
           <meta name="twitter:description" content="Skontaktuj się z Apartamentami Orlicz 32. Telefon, WhatsApp, email.">
-          <meta name="twitter:image" content="https://www.orlicz32.pl/images/logo.webp">
+          <meta name="twitter:image" content="https://www.orlicz32.pl/images/opt/wisteria.webp">
           <script type="application/ld+json">
           {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Strona główna","item":"https://www.orlicz32.pl/pl/index.html"},{"@type":"ListItem","position":2,"name":"Kontakt","item":"https://www.orlicz32.pl/pl/contact.html"}]}
           </script>
@@ -54,13 +55,7 @@ format:
 
 [Kontakt]{.hero-logo-text}
 
-[Porozmawiajmy]{.hero-title}
-
-::: {.hero-divider}
-[]{.line}
-[]{.diamond}
-[]{.line}
-:::
+<h1 class="hero-title">Porozmawiajmy</h1>
 
 :::
 :::
@@ -162,7 +157,7 @@ Do 11:00
 :::
 
 ::: {.map-frame}
-<iframe src="https://www.google.com/maps?q=50.717276,23.263793&hl=en&z=16&output=embed" title="Mapa — Apartamenty Orlicz 32, Orlicz-Dreszera 32, Zamość" width="100%" height="400" style="border:0;" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.google.com/maps?q=50.717276,23.263793&hl=pl&z=16&output=embed" title="Mapa — Apartamenty Orlicz 32, Orlicz-Dreszera 32, Zamość" width="100%" height="400" style="border:0;" allowfullscreen loading="lazy"></iframe>
 
 ::: {.map-caption}
 {{< icon pin >}} Orlicz-Dreszera 32, 22-400 Zamość · 15 min pieszo na Rynek Wielki
@@ -261,7 +256,7 @@ Bezpłatne anulowanie do 1 dnia przed zameldowaniem. Dokładne warunki dla Twoje
 <details>
 <summary>Jak daleko jest Stare Miasto?</summary>
 
-Rynek Wielki to około 850 m od naszych drzwi — 10 do 15 minut pieszo. Synagoga jest 650 m dalej, ratusz 800 m, Bastion VII 1,2 km. Po zaparkowaniu samochód nie będzie Ci już potrzebny.
+Do Rynku Wielkiego dojdziesz w około 15 minut. Synagoga jest 650 m dalej, ratusz 800 m, Bastion VII 1,2 km. Po zaparkowaniu samochód nie będzie Ci już potrzebny.
 
 </details>
 

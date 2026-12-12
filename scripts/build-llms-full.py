@@ -22,8 +22,8 @@ PAGES_EN = [
     ("Homepage", "index.qmd"),
     ("Apartments", "apartments.qmd"),
     ("Booking", "book.qmd"),
-    ("Book Room Nr 1", "book-room1.qmd"),
-    ("Book Room Nr 3", "book-room3.qmd"),
+    ("Behind the Purple Door", "book-room1.qmd"),
+    ("Behind the Red Door", "book-room3.qmd"),
     ("Zamość guide", "zamosc.qmd"),
     ("Contact & FAQ", "contact.qmd"),
 ]
@@ -31,8 +31,8 @@ PAGES_PL = [
     ("Strona główna", "pl/index.qmd"),
     ("Apartamenty", "pl/apartments.qmd"),
     ("Rezerwacja", "pl/book.qmd"),
-    ("Rezerwacja Apartament Nr 1", "pl/book-room1.qmd"),
-    ("Rezerwacja Apartament Nr 3", "pl/book-room3.qmd"),
+    ("Za Fioletowymi Drzwiami", "pl/book-room1.qmd"),
+    ("Za Czerwonymi Drzwiami", "pl/book-room3.qmd"),
     ("Przewodnik po Zamościu", "pl/zamosc.qmd"),
     ("Kontakt i FAQ", "pl/contact.qmd"),
 ]
@@ -44,6 +44,8 @@ def qmd_to_text(path: pathlib.Path) -> str:
     src = re.sub(r"\A---\n.*?\n---\n", "", src, flags=re.S)  # YAML header
     src = re.sub(r"<!--.*?-->", "", src, flags=re.S)  # HTML comments
     src = re.sub(r"\{\{<.*?>\}\}", "", src)  # shortcodes (icons)
+    src = re.sub(r'<h1 class="hero-title">(.*?)</h1>', r'# \1', src)
+    src = src.replace('<details class="reviews-more">','<details>')
     src = re.sub(r"```\{=html\}.*?```", "", src, flags=re.S)  # raw HTML blocks
     with tempfile.TemporaryDirectory() as tmp:
         out_file = pathlib.Path(tmp) / "page.md"
