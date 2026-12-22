@@ -55,7 +55,7 @@ The website shows no prices. The booking engine shows live availability and the 
 
 ## Policies
 - Check-in: from 15:00, no fixed end time (tell us your arrival time)
-- Check-out: before 11:00
+- Check-out: by 11:00
 - Cancellation: free up to 1 day before check-in
 - Pets: not allowed
 - Smoking: not allowed indoors

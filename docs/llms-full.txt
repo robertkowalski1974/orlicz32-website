@@ -55,7 +55,7 @@ The website shows no prices. The booking engine shows live availability and the 
 
 ## Policies
 - Check-in: from 15:00, no fixed end time (tell us your arrival time)
-- Check-out: before 11:00
+- Check-out: by 11:00
 - Cancellation: free up to 1 day before check-in
 - Pets: not allowed
 - Smoking: not allowed indoors
@@ -116,7 +116,7 @@ Apartment 1
 
 55 m² · Up to 5 guests · Walk-in shower
 
-Gather around the table under the wisteria. The bedroom sleeps two, and the sofas in the living room make up three more beds.
+Gather around the table under the wisteria. The bedroom sleeps two, and the sofas in the living room sleep three more.
 
 [Explore the apartment →](https://www.orlicz32.pl/book-room1.html) [Photos](https://www.orlicz32.pl/gallery.html#room-nr-1)
 
@@ -192,7 +192,7 @@ From 15:00, no fixed end time
 
 ##### Check-out
 
-Before 11:00
+By 11:00
 
 ##### Phone & WhatsApp
 
@@ -312,7 +312,7 @@ From 15:00
 
 ##### Check-out
 
-Before 11:00
+By 11:00
 
 ##### Cancellation
 

@@ -211,7 +211,7 @@ Pick your dates and see what is free. Booking here comes straight to us, at our 
 
 ::: {.check-time-card}
 #### Check-out
-[Before 11:00]{.time}
+[By 11:00]{.time}
 :::
 
 ::: {.check-time-card}

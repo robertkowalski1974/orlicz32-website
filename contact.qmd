@@ -29,7 +29,7 @@ format:
             "@context": "https://schema.org",
             "@type": "FAQPage",
             "mainEntity": [
-              {"@type": "Question", "name": "What time is check-in and check-out at Apartamenty Orlicz 32?", "acceptedAnswer": {"@type": "Answer", "text": "Check-in is from 15:00, with no fixed end time; please tell us your arrival time in advance. Check-out is before 11:00. If you need different times, contact us in advance at +48 508 209 313 or info@orlicz32.pl and we'll do our best to accommodate you."}},
+              {"@type": "Question", "name": "What time is check-in and check-out at Apartamenty Orlicz 32?", "acceptedAnswer": {"@type": "Answer", "text": "Check-in is from 15:00, with no fixed end time; please tell us your arrival time in advance. Check-out is by 11:00. If you need different times, contact us in advance at +48 508 209 313 or info@orlicz32.pl and we'll do our best to accommodate you."}},
               {"@type": "Question", "name": "Is parking available at Apartamenty Orlicz 32 in Zamość?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, we offer free on-premises parking behind the building, monitored by CCTV. No reservation needed."}},
               {"@type": "Question", "name": "Are pets allowed at Apartamenty Orlicz 32?", "acceptedAnswer": {"@type": "Answer", "text": "Unfortunately, pets are not allowed in our apartments."}},
               {"@type": "Question", "name": "Do you offer airport transfers to Zamość?", "acceptedAnswer": {"@type": "Answer", "text": "We can arrange private transfers from Lublin Airport (LUZ, approximately 80 km) or Rzeszów-Jasionka Airport (RZE, approximately 120 km). Contact us for pricing and availability."}},

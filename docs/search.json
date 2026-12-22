@@ -350,48 +350,6 @@
     "text": "Book Direct"
   },
   {
-    "objectID": "WIDGET-INTEGRATION.html#booking-widget-integration",
-    "href": "WIDGET-INTEGRATION.html#booking-widget-integration",
-    "title": "Guesty Lite Widget Integration Guide",
-    "section": "1. Booking Widget Integration",
-    "text": "1. Booking Widget Integration\n\nGetting Your Guesty Lite Embed Code\n\nSign in to your Guesty Lite account\nNavigate to Channels → Booking website\nClick the ⋮ menu next to your Booking Website\nSelect “Connect to external website”\nCopy the provided embed code snippet\n\n\n\nAdding to the Website\nThe booking widget placeholder is located in two files: - index.qmd (homepage) - apartments.qmd (apartments page)\nFind this section:\n&lt;!-- GUESTY LITE BOOKING WIDGET PLACEHOLDER --&gt;\n::: {.booking-placeholder}\n::: {.placeholder-content}\n...\n:::\n:::\n&lt;!-- END PLACEHOLDER --&gt;\nReplace it with your Guesty embed code:\n&lt;!-- GUESTY LITE BOOKING WIDGET --&gt;\n&lt;div id=\"guesty-booking-widget\"&gt;\n  &lt;!-- Paste your Guesty Lite embed code here --&gt;\n  &lt;script src=\"YOUR_GUESTY_SCRIPT_URL\"&gt;&lt;/script&gt;\n&lt;/div&gt;\n&lt;!-- END GUESTY WIDGET --&gt;\n\n\nStyling the Widget\nTo match the Orlicz32 brand, add custom CSS overrides in styles.css:\n/* Guesty Widget Brand Overrides */\n#guesty-booking-widget {\n  font-family: Georgia, serif;\n}\n\n/* Primary buttons */\n#guesty-booking-widget button,\n#guesty-booking-widget .btn-primary {\n  background-color: #C9A961 !important;\n  color: #2D2926 !important;\n  border: none !important;\n  border-radius: 0 !important;\n  font-family: Arial, sans-serif !important;\n  text-transform: uppercase !important;\n  letter-spacing: 0.1em !important;\n}\n\n#guesty-booking-widget button:hover,\n#guesty-booking-widget .btn-primary:hover {\n  background-color: #D4AF37 !important;\n}\n\n/* Form inputs */\n#guesty-booking-widget input,\n#guesty-booking-widget select {\n  border: 1px solid rgba(201, 169, 97, 0.3) !important;\n  border-radius: 0 !important;\n  font-family: Georgia, serif !important;\n}\n\n#guesty-booking-widget input:focus,\n#guesty-booking-widget select:focus {\n  border-color: #C9A961 !important;\n  box-shadow: none !important;\n}\n\n/* Calendar styling */\n#guesty-booking-widget .calendar-day.selected {\n  background-color: #C9A961 !important;\n}\n\n/* Links */\n#guesty-booking-widget a {\n  color: #C9A961 !important;\n}"
-  },
-  {
-    "objectID": "WIDGET-INTEGRATION.html#reviewstestimonials-widget-integration",
-    "href": "WIDGET-INTEGRATION.html#reviewstestimonials-widget-integration",
-    "title": "Guesty Lite Widget Integration Guide",
-    "section": "2. Reviews/Testimonials Widget Integration",
-    "text": "2. Reviews/Testimonials Widget Integration\n\nOptions for Review Aggregation\nYou can use various review aggregation widgets:\n\nElfsight - All-in-one reviews widget\nTrustIndex - Aggregates reviews from multiple platforms\nRepuso - Social proof widgets\nReviewsOnMyWebsite - Multi-platform aggregator\n\n\n\nAdding the Widget\nFind this section in index.qmd:\n&lt;!-- TESTIMONIAL WIDGET PLACEHOLDER --&gt;\n::: {.testimonial-placeholder}\n...\n:::\n&lt;!-- END PLACEHOLDER --&gt;\nReplace with your reviews widget code:\n&lt;!-- REVIEWS WIDGET --&gt;\n&lt;div class=\"review-widget-container\"&gt;\n  &lt;!-- Paste your review aggregation widget code here --&gt;\n  &lt;script src=\"YOUR_REVIEWS_WIDGET_URL\"&gt;&lt;/script&gt;\n&lt;/div&gt;\n&lt;!-- END REVIEWS WIDGET --&gt;\n\n\nStyling Reviews Widget\nAdd to styles.css:\n/* Reviews Widget Brand Overrides */\n.review-widget-container {\n  padding: 2rem;\n  background-color: #FFFFFF;\n}\n\n/* Star ratings */\n.review-widget-container .star,\n.review-widget-container .rating-star {\n  color: #C9A961 !important;\n}\n\n/* Review text */\n.review-widget-container .review-text,\n.review-widget-container .testimonial-text {\n  font-family: Georgia, serif !important;\n  font-style: italic;\n  color: #2D2926 !important;\n}\n\n/* Reviewer name */\n.review-widget-container .reviewer-name,\n.review-widget-container .author-name {\n  font-family: Arial, sans-serif !important;\n  color: #666666 !important;\n  text-transform: uppercase;\n  letter-spacing: 0.05em;\n  font-size: 0.85rem;\n}"
-  },
-  {
-    "objectID": "WIDGET-INTEGRATION.html#custom-code-in-guesty-booking-website",
-    "href": "WIDGET-INTEGRATION.html#custom-code-in-guesty-booking-website",
-    "title": "Guesty Lite Widget Integration Guide",
-    "section": "3. Custom Code in Guesty Booking Website",
-    "text": "3. Custom Code in Guesty Booking Website\nIf you want to add custom CSS to your Guesty Booking Website itself:\n\nGo to Channels → Booking website\nClick Edit Booking Website\nUnder “Custom code snippet”, toggle on custom code\nAdd your brand CSS:\n\n&lt;style&gt;\n  /* Orlicz32 Brand Colors */\n  :root {\n    --primary-color: #C9A961;\n    --secondary-color: #2D2926;\n    --background-color: #F5F2ED;\n  }\n  \n  body {\n    font-family: Georgia, serif;\n    background-color: var(--background-color);\n  }\n  \n  /* Add more overrides as needed */\n&lt;/style&gt;"
-  },
-  {
-    "objectID": "WIDGET-INTEGRATION.html#testing",
-    "href": "WIDGET-INTEGRATION.html#testing",
-    "title": "Guesty Lite Widget Integration Guide",
-    "section": "4. Testing",
-    "text": "4. Testing\nAfter integrating widgets:\n\nPreview locally: Run quarto preview in the website folder\nCheck responsiveness: Test on mobile, tablet, and desktop\nTest booking flow: Complete a test booking to ensure it works\nVerify reviews: Confirm reviews are loading from all connected platforms"
-  },
-  {
-    "objectID": "WIDGET-INTEGRATION.html#brand-reference",
-    "href": "WIDGET-INTEGRATION.html#brand-reference",
-    "title": "Guesty Lite Widget Integration Guide",
-    "section": "Brand Reference",
-    "text": "Brand Reference\nWhen styling widgets, use these brand colors:\n\n\n\nColor\nHex\nUsage\n\n\n\n\nRich Charcoal\n#2D2926\nBackgrounds, text\n\n\nHeritage Gold\n#C9A961\nButtons, accents, stars\n\n\nBright Gold\n#D4AF37\nHover states\n\n\nPure White\n#FFFFFF\nBackgrounds\n\n\nWarm Linen\n#F5F2ED\nPage backgrounds\n\n\nStone Gray\n#666666\nSecondary text\n\n\n\nTypography: - Headlines: Georgia, serif - UI/Buttons: Arial, sans-serif - Body: Georgia, serif (11-12pt)"
-  },
-  {
-    "objectID": "WIDGET-INTEGRATION.html#support",
-    "href": "WIDGET-INTEGRATION.html#support",
-    "title": "Guesty Lite Widget Integration Guide",
-    "section": "Support",
-    "text": "Support\nFor Guesty-specific issues, refer to: - Guesty Lite Help Center - Embedding Booking Website\nFor website issues, check the Quarto documentation: - Quarto Websites"
-  },
-  {
     "objectID": "book-room3.html#a-place-to-unwind",
     "href": "book-room3.html#a-place-to-unwind",
     "title": "\nBehind the Red Door\n",

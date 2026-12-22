@@ -127,7 +127,7 @@ Airbnb [**4.98**](https://www.airbnb.com/rooms/824331245761018759) · [**4.97**]
 
 [55 m² · Up to 5 guests · Walk-in shower]{.capacity}
 
-Gather around the table under the wisteria. The bedroom sleeps two, and the sofas in the living room make up three more beds.
+Gather around the table under the wisteria. The bedroom sleeps two, and the sofas in the living room sleep three more.
 
 [Explore the apartment →](book-room1.qmd){.btn-details}
 [Photos](gallery.qmd#room-nr-1){.btn-details}
@@ -316,7 +316,7 @@ From 15:00, no fixed end time
 :::
 ::: {.info-text}
 #### Check-out
-Before 11:00
+By 11:00
 :::
 :::
 
