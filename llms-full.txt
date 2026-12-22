@@ -2,11 +2,11 @@
 
 > Boutique self-catering apartments in the heart of Zamość, Poland — a UNESCO World Heritage Renaissance city.
 
-Last updated: 2026-12-12
+Last updated: 2026-12-22
 
 ## Property Overview
 
-Apartamenty Orlicz 32 offers 2 boutique apartments at Orlicz-Dreszera 32, 22-400 Zamość, Poland. The property is a 10-15 minute walk from the Great Market Square (Rynek Wielki) in Zamość's UNESCO-listed Old Town. The building dates from the early 20th century and has been fully renovated to a high standard.
+Apartamenty Orlicz 32 offers 2 boutique apartments at Orlicz-Dreszera 32, 22-400 Zamość, Poland. The property is about a 15-minute walk from the Great Market Square (Rynek Wielki) in Zamość's UNESCO-listed Old Town. The building dates from the early 20th century and has been fully renovated to a high standard.
 
 - Phone: +48 508 209 313
 - Email: info@orlicz32.pl
@@ -66,7 +66,7 @@ The website shows no prices. The booking engine shows live availability and the 
 ## Location
 - Address: Orlicz-Dreszera 32, 22-400 Zamość, Poland
 - Coordinates: 50.7173°N, 23.2638°E
-- Walking distance to Great Market Square: ~10-15 minutes
+- Walking distance to Great Market Square: ~15 minutes
 - 650m to Zamość Synagogue
 - 800m to Town Hall
 - 1.1km to Arsenal Museum
@@ -82,7 +82,7 @@ Zamość was founded in 1580 by Chancellor Jan Zamoyski and designed by Italian 
 ## Frequently Asked Questions
 - Q: Is parking available? A: Yes, free on-premises parking behind the building with CCTV monitoring.
 - Q: Are pets allowed? A: No.
-- Q: Is the Old Town walkable from Orlicz 32? A: Yes, 10-15 minutes walk to all major attractions.
+- Q: Is the Old Town walkable from Orlicz 32? A: Yes, the Great Market Square is about 15 minutes' walk away.
 - Q: What is included? A: Linens, towels, toiletries, fully equipped kitchen, high-speed fibre WiFi, Smart TV, air conditioning, welcome guide.
 - Q: Cancellation policy? A: Free cancellation up to 1 day before check-in.
 - Q: Airport transfers? A: Available on request from Lublin or Rzeszów airports.
@@ -500,7 +500,7 @@ Two Easy Routes
 
 Straight down our street and into the Old Town, then round the plan the way Morando drew it. Take it slowly; nothing here is more than a few hundred metres from the next thing.
 
-- **Leave from Orlicz-Dreszera 32** — 10 to 15 minutes on foot to the square
+- **Leave from Orlicz-Dreszera 32** — about 15 minutes on foot to the square
 - **Great Market Square** — the arcades and the painted façades of the merchant houses
 - **Town Hall** — climb the tower first, while your legs are fresh
 - **Arsenal Museum** — Zamoyski’s armoury, at the foot of the palace
@@ -591,7 +591,7 @@ By Road
 
 **From Warsaw — 300 km.** S17 south-east towards Lublin, then route 17 to Zamość. Three and a half to four hours, most of it dual carriageway.
 
-**From Lublin — 90 km.** Route 17 to Piaski, then route 74 south-east. One to one and a half hours.
+**From Lublin — 90 km.** Route 17 all the way, through Piaski and Krasnystaw. One to one and a half hours.
 
 **From Kraków — 300 km.** A4 east to Rzeszów, then route 19 north and route 74 across to Zamość. Four to four and a half hours.
 
@@ -1067,7 +1067,7 @@ Dwie proste trasy
 
 Prosto naszą ulicą na Stare Miasto, a potem wokół planu tak, jak narysował go Morando. Bez pośpiechu — nic nie jest tu dalej niż kilkaset metrów od kolejnego punktu.
 
-- **Wyjście z Orlicz-Dreszera 32** — 10–15 minut pieszo na rynek
+- **Wyjście z Orlicz-Dreszera 32** — około 15 minut pieszo na rynek
 - **Rynek Wielki** — podcienia i malowane fasady kamienic kupieckich
 - **Ratusz** — na wieżę wejdź na początku, póki masz siłę w nogach
 - **Muzeum Arsenał** — zbrojownia Zamoyskiego, u stóp pałacu
@@ -1158,7 +1158,7 @@ Samochodem
 
 **Z Warszawy — 300 km.** S17 na południowy wschód w stronę Lublina, potem droga 17 do Zamościa. Trzy i pół do czterech godzin, w większości drogą dwujezdniową.
 
-**Z Lublina — 90 km.** Droga 17 do Piask, dalej droga 74 na południowy wschód. Godzina do półtorej.
+**Z Lublina — 90 km.** Drogą nr 17 przez Piaski i Krasnystaw. Godzina do półtorej.
 
 **Z Krakowa — 300 km.** A4 na wschód do Rzeszowa, potem droga 19 na północ i droga 74 na Zamość. Cztery do czterech i pół godziny.
 

@@ -33,9 +33,9 @@ format:
               {"@type": "Question", "name": "Is parking available at Apartamenty Orlicz 32 in Zamość?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, we offer free on-premises parking behind the building, monitored by CCTV. No reservation needed."}},
               {"@type": "Question", "name": "Are pets allowed at Apartamenty Orlicz 32?", "acceptedAnswer": {"@type": "Answer", "text": "Unfortunately, pets are not allowed in our apartments."}},
               {"@type": "Question", "name": "Do you offer airport transfers to Zamość?", "acceptedAnswer": {"@type": "Answer", "text": "We can arrange private transfers from Lublin Airport (LUZ, approximately 80 km) or Rzeszów-Jasionka Airport (RZE, approximately 120 km). Contact us for pricing and availability."}},
-              {"@type": "Question", "name": "What is included in the apartment?", "acceptedAnswer": {"@type": "Answer", "text": "All apartments include bed linens, towels, toiletries, a fully equipped kitchen with dishwasher, high-speed fibre WiFi, Smart TV with streaming, air conditioning, washing machine, and a welcome guide with local recommendations."}},
+              {"@type": "Question", "name": "What is included in the apartment?", "acceptedAnswer": {"@type": "Answer", "text": "All apartments include bed linens, towels, toiletries, a fully equipped kitchen with dishwasher, high-speed fibre WiFi, Smart TV with streaming, air conditioning, washing machine, dryer, and a welcome guide with local recommendations."}},
               {"@type": "Question", "name": "What is the cancellation policy?", "acceptedAnswer": {"@type": "Answer", "text": "Our standard policy allows free cancellation up to 1 day before check-in. Please check the specific terms when booking."}},
-              {"@type": "Question", "name": "How far is the Old Town from Apartamenty Orlicz 32?", "acceptedAnswer": {"@type": "Answer", "text": "We are located a 10-15 minute walk from the Great Market Square (Rynek Wielki) and all major attractions. The Zamość Synagogue is 650m away, the Town Hall 800m. You won't need a car to explore the city."}},
+              {"@type": "Question", "name": "How far is the Old Town from Apartamenty Orlicz 32?", "acceptedAnswer": {"@type": "Answer", "text": "We are located about a 15-minute walk from the Great Market Square (Rynek Wielki). The Zamość Synagogue is 650m away, the Town Hall 800m. You won't need a car to explore the city."}},
               {"@type": "Question", "name": "How do I book an apartment at Orlicz 32?", "acceptedAnswer": {"@type": "Answer", "text": "You can book directly on our website at orlicz32.pl/book.html, call +48 508 209 313, message us on WhatsApp at wa.me/48508209313, or email info@orlicz32.pl."}},
               {"@type": "Question", "name": "Is Zamość worth visiting?", "acceptedAnswer": {"@type": "Answer", "text": "Absolutely. Zamość is a UNESCO World Heritage city founded in 1580 as an 'ideal Renaissance city.' It features a perfectly preserved town square, colourful merchant houses, Renaissance fortifications, and a rich multicultural history. It is often called the 'Pearl of the Renaissance.'"}},
               {"@type": "Question", "name": "Do the apartments have a washing machine?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, both apartments have a washing machine and a dryer available for guests."}},
@@ -169,7 +169,7 @@ By 11:00
 ::: {.prose-left}
 **From Warsaw — 300 km.** S17 south-east towards Lublin, then route 17 to Zamość. Three and a half to four hours, most of it dual carriageway.
 
-**From Lublin — 90 km.** Route 17 to Piaski, then route 74 south-east. One to one and a half hours.
+**From Lublin — 90 km.** Route 17 all the way, through Piaski and Krasnystaw. One to one and a half hours.
 
 **From Kraków — 300 km.** A4 east to Rzeszów, then route 19 north and route 74 across to Zamość. Four to four and a half hours.
 
