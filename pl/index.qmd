@@ -12,7 +12,7 @@ format:
           <link rel="alternate" hreflang="x-default" href="https://www.orlicz32.pl/index.html">
           <meta property="og:title" content="Apartamenty Orlicz 32 | Apartamenty butikowe w Zamościu">
           <meta property="og:description" content="2 butikowe apartamenty w sercu Zamościa, miasta UNESCO. 15 min do Rynku Wielkiego. Darmowy parking, WiFi, klimatyzacja.">
-          <meta property="og:image" content="https://www.orlicz32.pl/images/room1-main.jpg">
+          <meta property="og:image" content="https://www.orlicz32.pl/images/stay/purple-01.webp">
           <meta property="og:url" content="https://www.orlicz32.pl/pl/index.html">
           <meta property="og:type" content="website">
           <meta property="og:locale" content="pl_PL">
@@ -21,7 +21,7 @@ format:
           <meta name="twitter:card" content="summary_large_image">
           <meta name="twitter:title" content="Apartamenty Orlicz 32 | Zamość">
           <meta name="twitter:description" content="Butikowe apartamenty w Zamościu. Zarezerwuj bezpośrednio.">
-          <meta name="twitter:image" content="https://www.orlicz32.pl/images/room1-main.jpg">
+          <meta name="twitter:image" content="https://www.orlicz32.pl/images/stay/purple-01.webp">
           <style>html:not(.pl-ready) .navbar .menu-text { visibility: hidden; }</style>
     include-after-body:
       - file: navbar-pl.html
@@ -30,10 +30,10 @@ format:
 :::: {.hero-section .hero--home}
 ```{=html}
 <div class="stay-photos">
-  <img class="stay-photo is-current" src="../images/opt/wisteria.webp" srcset="../images/opt/wisteria-small.webp 550w, ../images/opt/wisteria.webp 1200w" sizes="100vw" width="1200" height="900" fetchpriority="high" alt="Stół pod malowidłem z glicynią" data-caption="Fioletowe drzwi · Jadalnia">
-  <img class="stay-photo" aria-hidden="true" src="../images/opt/velvet.webp" srcset="../images/opt/velvet-small.webp 550w, ../images/opt/velvet.webp 1200w" sizes="100vw" width="1200" height="900" fetchpriority="low" alt="Granatowa sofa i otwarta kuchnia" data-caption="Czerwone drzwi · Salon">
-  <img class="stay-photo" aria-hidden="true" src="../images/opt/hero-zamosc-1200.webp" width="1200" height="900" fetchpriority="low" alt="Duże łóżko przy długich zasłonach" data-caption="Czerwone drzwi · Sypialnia">
-  <img class="stay-photo" aria-hidden="true" src="../images/opt/room1/07-960.webp" width="960" height="720" fetchpriority="low" alt="Stół z widokiem na kuchnię" data-caption="Fioletowe drzwi · Kuchnia">
+  <img class="stay-photo is-current" src="../images/stay/wisteria.webp" srcset="../images/stay/wisteria-small.webp 552w, ../images/stay/wisteria.webp 1200w" sizes="100vw" width="1200" height="900" fetchpriority="high" alt="Stół pod malowidłem z glicynią" data-caption="Fioletowe drzwi · Jadalnia">
+  <img class="stay-photo" aria-hidden="true" src="../images/stay/velvet.webp" srcset="../images/stay/velvet-small.webp 552w, ../images/stay/velvet.webp 1200w" sizes="100vw" width="1200" height="900" fetchpriority="low" alt="Granatowa sofa i otwarta kuchnia" data-caption="Czerwone drzwi · Salon">
+  <img class="stay-photo" aria-hidden="true" src="../images/stay/red-04.webp" srcset="../images/stay/red-04-small.webp 552w, ../images/stay/red-04.webp 1200w" sizes="100vw" width="1200" height="900" fetchpriority="low" alt="Duże łóżko przy długich zasłonach" data-caption="Czerwone drzwi · Sypialnia">
+  <img class="stay-photo" aria-hidden="true" src="../images/stay/purple-07.webp" srcset="../images/stay/purple-07-small.webp 552w, ../images/stay/purple-07.webp 1200w" sizes="100vw" width="1200" height="900" fetchpriority="low" alt="Stół z widokiem na kuchnię" data-caption="Fioletowe drzwi · Kuchnia">
 </div>
 <div class="welcome">
   <div class="place"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg>Zamość, Polska</div>
@@ -119,10 +119,10 @@ Airbnb [**4,98**](https://www.airbnb.com/rooms/824331245761018759) · [**4,97**]
 ::: {.col-md-6}
 ::: {.apartment-card .purple}
 ::: {.apartment-image}
-![](../images/opt/room1-main-960.jpg){fig-alt="Kącik jadalny z malowidłem z glicynią i parkietem w jodełkę — Apartament nr 1" srcset="../images/opt/room1-main-480.webp 480w, ../images/opt/room1-main-960.webp 960w" sizes="(max-width: 992px) 100vw, 50vw" width="960" height="720" loading="lazy" decoding="async"}
+![](../images/stay/purple-01.webp){fig-alt="Kącik jadalny z malowidłem z glicynią i parkietem w jodełkę — Apartament nr 1" srcset="../images/stay/purple-01-small.webp 552w, ../images/stay/purple-01.webp 1200w" sizes="(max-width: 992px) 100vw, 50vw" width="1200" height="900" loading="lazy" decoding="async"}
 :::
 ::: {.door-portrait}
-![](../images/opt/purple-door.webp){fig-alt="Fioletowe drzwi do apartamentu nr 1" srcset="../images/opt/purple-door-small.webp 550w, ../images/opt/purple-door.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="1600" loading="lazy" decoding="async"}
+![](../images/stay/purple-door.webp){fig-alt="Fioletowe drzwi do apartamentu nr 1" srcset="../images/stay/purple-door-small.webp 552w, ../images/stay/purple-door.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="1600" loading="lazy" decoding="async"}
 :::
 ::: {.apartment-details}
 [Apartament nr 1]{.room-number}
@@ -142,10 +142,10 @@ Przy stole pod glicynią zmieścicie się wszyscy. W sypialni są miejsca dla dw
 ::: {.col-md-6}
 ::: {.apartment-card .red}
 ::: {.apartment-image}
-![](../images/opt/velvet.webp){fig-alt="Granatowa sofa i drewniany stolik w apartamencie nr 3" srcset="../images/opt/velvet-small.webp 550w, ../images/opt/velvet.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="900" loading="lazy" decoding="async"}
+![](../images/stay/velvet.webp){fig-alt="Granatowa sofa i drewniany stolik w apartamencie nr 3" srcset="../images/stay/velvet-small.webp 552w, ../images/stay/velvet.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="900" loading="lazy" decoding="async"}
 :::
 ::: {.door-portrait}
-![](../images/opt/red-door.webp){fig-alt="Czerwone drzwi do apartamentu nr 3" srcset="../images/opt/red-door-small.webp 550w, ../images/opt/red-door.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="1600" loading="lazy" decoding="async"}
+![](../images/stay/red-door.webp){fig-alt="Czerwone drzwi do apartamentu nr 3" srcset="../images/stay/red-door-small.webp 552w, ../images/stay/red-door.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="1600" loading="lazy" decoding="async"}
 :::
 ::: {.apartment-details}
 [Apartament nr 3]{.room-number}
@@ -176,9 +176,9 @@ Przy oknie czeka granatowa sofa z aksamitu. Po spacerze po Starym Mieście może
 ::: {.section .section-white .home-story}
 ::: {.container}
 ::: {.story-images}
-![](../images/opt/salon.webp){fig-alt="Salon przy oknie w apartamencie nr 3" srcset="../images/opt/salon-small.webp 550w, ../images/opt/salon.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="900" loading="lazy" decoding="async"}
+![](../images/stay/salon.webp){fig-alt="Salon przy oknie w apartamencie nr 3" srcset="../images/stay/salon-small.webp 552w, ../images/stay/salon.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="900" loading="lazy" decoding="async"}
 
-![](../images/opt/coffee.webp){fig-alt="Ekspres do kawy na tle wzorzystych płytek w apartamencie nr 1" srcset="../images/opt/coffee-small.webp 550w, ../images/opt/coffee.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="1600" loading="lazy" decoding="async"}
+![](../images/stay/coffee.webp){fig-alt="Ekspres do kawy na tle wzorzystych płytek w apartamencie nr 1" srcset="../images/stay/coffee-small.webp 552w, ../images/stay/coffee.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="1600" loading="lazy" decoding="async"}
 :::
 
 ::: {.letter}

@@ -12,7 +12,7 @@ format:
           <link rel="alternate" hreflang="x-default" href="https://www.orlicz32.pl/book-room1.html">
           <meta property="og:title" content="Za Fioletowymi Drzwiami · Apartament nr 1 | Orlicz 32">
           <meta property="og:description" content="55 m² · Do 5 osób · Prysznic walk-in · Bezpłatny parking, pełna kuchnia i klimatyzacja. Sprawdź dostępność i zarezerwuj pobyt.">
-          <meta property="og:image" content="https://www.orlicz32.pl/images/opt/wisteria.webp">
+          <meta property="og:image" content="https://www.orlicz32.pl/images/stay/wisteria.webp">
           <meta property="og:url" content="https://www.orlicz32.pl/pl/book-room1.html">
           <meta property="og:type" content="website">
           <meta property="og:locale" content="pl_PL">
@@ -21,7 +21,7 @@ format:
           <meta name="twitter:card" content="summary_large_image">
           <meta name="twitter:title" content="Za Fioletowymi Drzwiami · Apartament nr 1 | Orlicz 32">
           <meta name="twitter:description" content="55 m² · Do 5 osób · Prysznic walk-in · Bezpłatny parking, pełna kuchnia i klimatyzacja. Sprawdź dostępność i zarezerwuj pobyt.">
-          <meta name="twitter:image" content="https://www.orlicz32.pl/images/opt/wisteria.webp">
+          <meta name="twitter:image" content="https://www.orlicz32.pl/images/stay/wisteria.webp">
           <script type="application/ld+json">
           {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Strona główna","item":"https://www.orlicz32.pl/pl/index.html"},{"@type":"ListItem","position":2,"name":"Rezerwacja","item":"https://www.orlicz32.pl/pl/book.html"},{"@type":"ListItem","position":3,"name":"Za Fioletowymi Drzwiami","item":"https://www.orlicz32.pl/pl/book-room1.html"}]}
           </script>
@@ -56,9 +56,9 @@ W kuchni są zmywarka, płyta i piekarnik. Do dyspozycji masz pralkę, suszarkę
 [Zobacz wszystkie zdjęcia →](gallery.qmd#room-nr-1){.quiet-link}
 :::
 ::: {.suite-pictures}
-![](../images/opt/purple-door.webp){fig-alt="Fioletowe drzwi do apartamentu nr 1" srcset="../images/opt/purple-door-small.webp 550w, ../images/opt/purple-door.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="1600" loading="lazy" decoding="async"}
+![](../images/stay/purple-door.webp){fig-alt="Fioletowe drzwi do apartamentu nr 1" srcset="../images/stay/purple-door-small.webp 552w, ../images/stay/purple-door.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="1600" loading="lazy" decoding="async"}
 
-![](../images/opt/oak.webp){fig-alt="Salon z drewnianymi drzwiami przesuwnymi" srcset="../images/opt/oak-small.webp 550w, ../images/opt/oak.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="900" loading="lazy" decoding="async"}
+![](../images/stay/oak.webp){fig-alt="Salon z drewnianymi drzwiami przesuwnymi" srcset="../images/stay/oak-small.webp 552w, ../images/stay/oak.webp 1200w" sizes="(max-width: 760px) 90vw, 45vw" width="1200" height="900" loading="lazy" decoding="async"}
 :::
 :::
 :::

@@ -267,8 +267,11 @@ html { scroll-padding-top: var(--header) !important; }
   }
   .hero-tagline { font-size: 1.1rem; }
 }
-@each $view in apartments, book, gallery, contact, zamosc {
-  .hero--#{$view} { background-image: url("/images/opt/hero-#{$view}-1200.webp"); }
+@each $view, $photo in (apartments: red-03, book: purple-01, gallery: purple-02, contact: red-05) {
+  .hero--#{$view} {
+    background-image: url("/images/stay/#{$photo}.webp");
+    @media (max-width: 552px) { background-image: url("/images/stay/#{$photo}-small.webp"); }
+  }
 }
 .place, .hero-logo-text {
   display: flex;
@@ -356,12 +359,12 @@ html { scroll-padding-top: var(--header) !important; }
   width: 33px;
   aspect-ratio: 1/2;
   flex: none;
-  background: #522d44 url("/images/opt/wisteria-small.webp") 70% center / cover;
+  background: #522d44 url("/images/stay/wisteria-small.webp") 70% center / cover;
   perspective: 180px;
   outline: 1.4px solid #eed39b;
   box-shadow: 0 0 0 3px #31241d, 0 6px 12px #160c1066;
 }
-.red .threshold { background-image: url("/images/opt/velvet-small.webp"); }
+.red .threshold { background-image: url("/images/stay/velvet-small.webp"); }
 .leaf {
   position: absolute;
   inset: -1px;
@@ -2029,8 +2032,12 @@ footer.footer { background: $rich-charcoal; }
 }
 .suite-hero {
   min-height: max(540px,65svh);
-  &.purple { background-image: url("/images/opt/wisteria.webp"); }
-  &.red { background-image: url("/images/opt/velvet.webp"); }
+  &.purple { background-image: url("/images/stay/wisteria.webp"); }
+  &.red { background-image: url("/images/stay/velvet.webp"); }
+  @media (max-width: 552px) {
+    &.purple { background-image: url("/images/stay/wisteria-small.webp"); }
+    &.red { background-image: url("/images/stay/velvet-small.webp"); }
+  }
   .hero-title { max-width: 13ch; line-height: .96; margin: .25em 0; text-wrap: balance; }
   .btn-book-large { margin-top: 1.6rem; }
   &::before {
