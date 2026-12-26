@@ -971,13 +971,16 @@ Orlicz-Dreszera 32, 22-400 Zamość, Poland
     const format = new Intl.DateTimeFormat(pl ? 'pl-PL' : 'en-GB', {
       day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'
     });
-    function updateDates() {
-      checkIn.min = polishDate.format(new Date());
-      const arrival = checkIn.value || checkIn.min;
+    checkIn.max = checkOut.max = '2099-12-31';
+    // Setting a limit, or a value, clears a half-typed date in Chrome: change them only when needed.
+    const setMin = (field, value) => { if (field.min !== value) field.min = value; };
+    function updateDates(event) {
+      setMin(checkIn, polishDate.format(new Date()));
+      const arrival = checkIn.value > checkIn.min ? checkIn.value : checkIn.min;
       const next = new Date(arrival + 'T00:00:00Z');
       next.setUTCDate(next.getUTCDate() + 1);
-      checkOut.min = next.toISOString().slice(0, 10);
-      if (checkOut.value && checkOut.value < checkOut.min) checkOut.value = '';
+      setMin(checkOut, next.toISOString().slice(0, 10));
+      if (event?.target !== checkOut && checkOut.value && checkOut.value < checkOut.min) checkOut.value = '';
       for (const field of [checkIn, checkOut]) {
         field.parentElement.classList.toggle('has-date', Boolean(field.value));
         field.nextElementSibling.textContent = field.valueAsDate ?
