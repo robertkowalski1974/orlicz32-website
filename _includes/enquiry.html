@@ -1,0 +1,61 @@
+<style>
+.enquiry { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem 1.25rem; margin-bottom: 1.75rem; }
+.enquiry .wide { grid-column: 1 / -1; }
+.enquiry > * { min-width: 0; }
+.enquiry label { display: block; margin-bottom: .35rem; font-size: .9rem; color: #282620; }
+.enquiry input, .enquiry select, .enquiry textarea {
+  display: block; width: 100%; min-width: 0; min-height: 48px; padding: .6rem .8rem;
+  font: 400 1rem/1.5 Arial, "Helvetica Neue", sans-serif; color: #282620;
+  background: #fcfaf6; border: 1px solid #a08d74; border-radius: 3px;
+}
+.enquiry input[type="date"] { -webkit-appearance: none; appearance: none; }
+.enquiry :is(input, select, textarea, button):focus-visible { outline: 2px solid var(--bronze); outline-offset: 2px; }
+.enquiry button { border: 0; min-height: 48px; }
+.enquiry p { margin: 0; font-size: .95rem; }
+.enquiry-status:empty { display: none; }
+@media (max-width: 576px) { .enquiry { grid-template-columns: 1fr; } }
+</style>
+<script>
+// Booking enquiry: opens the visitor's email program. Nothing is sent to a server.
+document.addEventListener('DOMContentLoaded', () => {
+  const form = document.querySelector('.enquiry');
+  const {arrival, departure} = form.elements;
+  const locale = document.documentElement.lang === 'pl' ? 'pl-PL' : 'en-GB';
+  const longDate = new Intl.DateTimeFormat(locale, {day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'});
+  const today = new Intl.DateTimeFormat('sv-SE', {timeZone: 'Europe/Warsaw'});
+
+  // Never change the limits of the field being typed in: Chrome then clears the half-typed date.
+  function checkDates() {
+    const wrong = arrival.value && departure.value && departure.value <= arrival.value;
+    departure.setCustomValidity(wrong ? form.dataset.dateError : '');
+  }
+  function setDepartureLimit() {
+    const next = new Date((arrival.value > arrival.min ? arrival.value : arrival.min) + 'T00:00:00Z');
+    next.setUTCDate(next.getUTCDate() + 1);
+    departure.min = next.toISOString().slice(0, 10);
+    checkDates();
+  }
+  arrival.addEventListener('change', setDepartureLimit);
+  departure.addEventListener('change', checkDates);
+  window.addEventListener('pageshow', () => {
+    arrival.min = today.format(new Date());
+    setDepartureLimit();
+  });
+
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const lines = [];
+    for (const field of form.querySelectorAll('input, select, textarea')) {
+      const value = field.type === 'date' ? longDate.format(field.valueAsDate) :
+        field.tagName === 'SELECT' ? field.selectedOptions[0].text : field.value.trim();
+      if (value) lines.push(field.labels[0].textContent.replace(/\s*\(.*\)/, '') + ': ' + value);
+    }
+    const body = lines.join('\n').replace(/\r?\n/g, '\r\n');
+    const link = document.createElement('a');
+    link.href = form.getAttribute('action') + '?subject=' + encodeURIComponent(form.dataset.subject) +
+      '&body=' + encodeURIComponent(body);
+    link.click();
+    form.querySelector('.enquiry-status').textContent = form.dataset.status;
+  });
+});
+</script>

@@ -221,6 +221,67 @@ ul.task-list li input[type="checkbox"] {
   }
 }
 </script>
+<style>
+.enquiry { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem 1.25rem; margin-bottom: 1.75rem; }
+.enquiry .wide { grid-column: 1 / -1; }
+.enquiry > * { min-width: 0; }
+.enquiry label { display: block; margin-bottom: .35rem; font-size: .9rem; color: #282620; }
+.enquiry input, .enquiry select, .enquiry textarea {
+  display: block; width: 100%; min-width: 0; min-height: 48px; padding: .6rem .8rem;
+  font: 400 1rem/1.5 Arial, "Helvetica Neue", sans-serif; color: #282620;
+  background: #fcfaf6; border: 1px solid #a08d74; border-radius: 3px;
+}
+.enquiry input[type="date"] { -webkit-appearance: none; appearance: none; }
+.enquiry :is(input, select, textarea, button):focus-visible { outline: 2px solid var(--bronze); outline-offset: 2px; }
+.enquiry button { border: 0; min-height: 48px; }
+.enquiry p { margin: 0; font-size: .95rem; }
+.enquiry-status:empty { display: none; }
+@media (max-width: 576px) { .enquiry { grid-template-columns: 1fr; } }
+</style>
+<script>
+// Booking enquiry: opens the visitor's email program. Nothing is sent to a server.
+document.addEventListener('DOMContentLoaded', () => {
+  const form = document.querySelector('.enquiry');
+  const {arrival, departure} = form.elements;
+  const locale = document.documentElement.lang === 'pl' ? 'pl-PL' : 'en-GB';
+  const longDate = new Intl.DateTimeFormat(locale, {day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'});
+  const today = new Intl.DateTimeFormat('sv-SE', {timeZone: 'Europe/Warsaw'});
+
+  // Never change the limits of the field being typed in: Chrome then clears the half-typed date.
+  function checkDates() {
+    const wrong = arrival.value && departure.value && departure.value <= arrival.value;
+    departure.setCustomValidity(wrong ? form.dataset.dateError : '');
+  }
+  function setDepartureLimit() {
+    const next = new Date((arrival.value > arrival.min ? arrival.value : arrival.min) + 'T00:00:00Z');
+    next.setUTCDate(next.getUTCDate() + 1);
+    departure.min = next.toISOString().slice(0, 10);
+    checkDates();
+  }
+  arrival.addEventListener('change', setDepartureLimit);
+  departure.addEventListener('change', checkDates);
+  window.addEventListener('pageshow', () => {
+    arrival.min = today.format(new Date());
+    setDepartureLimit();
+  });
+
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const lines = [];
+    for (const field of form.querySelectorAll('input, select, textarea')) {
+      const value = field.type === 'date' ? longDate.format(field.valueAsDate) :
+        field.tagName === 'SELECT' ? field.selectedOptions[0].text : field.value.trim();
+      if (value) lines.push(field.labels[0].textContent.replace(/\s*\(.*\)/, '') + ': ' + value);
+    }
+    const body = lines.join('\n').replace(/\r?\n/g, '\r\n');
+    const link = document.createElement('a');
+    link.href = form.getAttribute('action') + '?subject=' + encodeURIComponent(form.dataset.subject) +
+      '&body=' + encodeURIComponent(body);
+    link.click();
+    form.querySelector('.enquiry-status').textContent = form.dataset.status;
+  });
+});
+</script>
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -411,9 +472,46 @@ By 11:00</p>
 </div>
 <p><span class="form-note">We usually reply within a few hours — same day at the latest.</span></p>
 <div class="contact-form">
-<div class="pipedriveWebForms" data-pd-webforms="https://webforms.pipedrive.com/f/bXxqqpeuUFyj8lxviq6BvqmZ8Hs3gSGXAj7kYL3Z4b0OKzsyiiCggdeVpz7cH1Rb7d">
-<script src="https://webforms.pipedrive.com/f/loader"></script>
-</div>
+<form class="enquiry" action="mailto:info@orlicz32.pl" method="post" enctype="text/plain" aria-label="Booking enquiry" data-subject="Booking enquiry – Apartamenty Orlicz 32" data-date-error="The departure date must be after the arrival date." data-status="Your email program should now open with the enquiry ready to send. If it does not open, use the email address or phone number below.">
+  <div>
+    <label for="enquiry-arrival">Arrival date</label>
+    <input id="enquiry-arrival" name="arrival" type="date" max="2099-12-31" required="">
+  </div>
+  <div>
+    <label for="enquiry-departure">Departure date</label>
+    <input id="enquiry-departure" name="departure" type="date" max="2099-12-31" required="">
+  </div>
+  <div>
+    <label for="enquiry-guests">Number of guests</label>
+    <select id="enquiry-guests" name="guests" required="">
+      <option>1 guest</option>
+      <option selected="">2 guests</option>
+      <option>3 guests</option>
+      <option>4 guests</option>
+      <option>5 guests</option>
+    </select>
+  </div>
+  <div>
+    <label for="enquiry-apartment">Apartment</label>
+    <select id="enquiry-apartment" name="apartment">
+      <option>No preference</option>
+      <option>Apartment 1 · Purple Door (up to 5 guests)</option>
+      <option>Apartment 3 · Red Door (up to 3 guests)</option>
+    </select>
+  </div>
+  <div class="wide">
+    <label for="enquiry-name">Name</label>
+    <input id="enquiry-name" name="name" type="text" autocomplete="name" maxlength="100" pattern=".*\S.*" required="">
+  </div>
+  <div class="wide">
+    <label for="enquiry-message">Message (optional)</label>
+    <textarea id="enquiry-message" name="message" rows="4" maxlength="800"></textarea>
+  </div>
+  <p class="wide">Your email program will open with the enquiry ready to send.</p>
+  <div class="wide"><button type="submit" class="btn-gold">Open the enquiry in email</button></div>
+  <p class="wide enquiry-status" role="status"></p>
+</form>
+<p>Prefer to contact us directly? Email <a href="mailto:info@orlicz32.pl">info@orlicz32.pl</a> or call <a href="tel:+48508209313">+48 508 209 313</a>.</p>
 </div>
 </div>
 </div>

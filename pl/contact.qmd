@@ -5,6 +5,7 @@ description: "Skontaktuj się z Apartamentami Orlicz 32 w Zamościu. Telefon: +4
 format:
   html:
     include-in-header:
+      - file: ../_includes/enquiry.html
       - text: |
           <link rel="canonical" href="https://www.orlicz32.pl/pl/contact.html">
           <link rel="alternate" hreflang="en" href="https://www.orlicz32.pl/contact.html">
@@ -140,7 +141,52 @@ Do 11:00
 [Zwykle odpisujemy w ciągu kilku godzin, najpóźniej tego samego dnia.]{.form-note}
 
 ::: {.contact-form}
-<div class="pipedriveWebForms" data-pd-webforms="https://webforms.pipedrive.com/f/63fowEnFq980csrwguNwOftppRzH07jMi8v4cECUGtynd5EO6QhQEcFi5fsR12aCsz"><script src="https://webforms.pipedrive.com/f/loader"></script></div>
+```{=html}
+<form class="enquiry" action="mailto:info@orlicz32.pl" method="post" enctype="text/plain" aria-label="Zapytanie o rezerwację"
+  data-subject="Zapytanie o rezerwację – Apartamenty Orlicz 32"
+  data-date-error="Data wyjazdu musi być późniejsza niż data przyjazdu."
+  data-status="Twój program pocztowy powinien się teraz otworzyć z wiadomością gotową do wysłania. Jeśli się nie otworzy, skorzystaj z adresu e-mail lub numeru telefonu poniżej.">
+  <div>
+    <label for="enquiry-arrival">Data przyjazdu</label>
+    <input id="enquiry-arrival" name="arrival" type="date" max="2099-12-31" required>
+  </div>
+  <div>
+    <label for="enquiry-departure">Data wyjazdu</label>
+    <input id="enquiry-departure" name="departure" type="date" max="2099-12-31" required>
+  </div>
+  <div>
+    <label for="enquiry-guests">Liczba gości</label>
+    <select id="enquiry-guests" name="guests" required>
+      <option>1 osoba</option>
+      <option selected>2 osoby</option>
+      <option>3 osoby</option>
+      <option>4 osoby</option>
+      <option>5 osób</option>
+    </select>
+  </div>
+  <div>
+    <label for="enquiry-apartment">Apartament</label>
+    <select id="enquiry-apartment" name="apartment">
+      <option>Bez preferencji</option>
+      <option>Apartament nr 1 · Fioletowe drzwi (do 5 osób)</option>
+      <option>Apartament nr 3 · Czerwone drzwi (do 3 osób)</option>
+    </select>
+  </div>
+  <div class="wide">
+    <label for="enquiry-name">Imię i nazwisko</label>
+    <input id="enquiry-name" name="name" type="text" autocomplete="name" maxlength="100" pattern=".*\S.*" required>
+  </div>
+  <div class="wide">
+    <label for="enquiry-message">Wiadomość (opcjonalnie)</label>
+    <textarea id="enquiry-message" name="message" rows="4" maxlength="800"></textarea>
+  </div>
+  <p class="wide">Twój program pocztowy otworzy się z wiadomością gotową do wysłania.</p>
+  <div class="wide"><button type="submit" class="btn-gold">Otwórz zapytanie w poczcie</button></div>
+  <p class="wide enquiry-status" role="status"></p>
+</form>
+```
+
+Wolisz skontaktować się bezpośrednio? Napisz na [info@orlicz32.pl](mailto:info@orlicz32.pl) lub zadzwoń: [+48 508 209 313](tel:+48508209313).
 :::
 :::
 
