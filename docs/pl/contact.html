@@ -235,7 +235,6 @@ ul.task-list li input[type="checkbox"] {
 .enquiry :is(input, select, textarea, button):focus-visible { outline: 2px solid var(--bronze); outline-offset: 2px; }
 .enquiry button { border: 0; min-height: 48px; }
 .enquiry p { margin: 0; font-size: .95rem; }
-.enquiry-status:empty { display: none; }
 @media (max-width: 576px) { .enquiry { grid-template-columns: 1fr; } }
 </style>
 <script>
@@ -255,15 +254,20 @@ document.addEventListener('DOMContentLoaded', () => {
   function setDepartureLimit() {
     const next = new Date((arrival.value > arrival.min ? arrival.value : arrival.min) + 'T00:00:00Z');
     next.setUTCDate(next.getUTCDate() + 1);
-    departure.min = next.toISOString().slice(0, 10);
+    const limit = next.toISOString().slice(0, 10);
+    if (departure.min !== limit) departure.min = limit;
     checkDates();
   }
   arrival.addEventListener('change', setDepartureLimit);
   departure.addEventListener('change', checkDates);
-  window.addEventListener('pageshow', () => {
-    arrival.min = today.format(new Date());
+  function refreshDates() {
+    const now = today.format(new Date());
+    if (arrival.min !== now) arrival.min = now;
     setDepartureLimit();
-  });
+  }
+  window.addEventListener('pageshow', refreshDates);
+  // The click comes before the browser validates, so restored dates or a page left open overnight are rechecked.
+  form.querySelector('button').addEventListener('click', refreshDates);
 
   form.addEventListener('submit', event => {
     event.preventDefault();
@@ -506,7 +510,7 @@ Do 11:00</p>
   </div>
   <div class="wide">
     <label for="enquiry-message">Wiadomość (opcjonalnie)</label>
-    <textarea id="enquiry-message" name="message" rows="4" maxlength="800"></textarea>
+    <textarea id="enquiry-message" name="message" rows="4" maxlength="400"></textarea>
   </div>
   <p class="wide">Twój program pocztowy otworzy się z wiadomością gotową do wysłania.</p>
   <div class="wide"><button type="submit" class="btn-gold">Otwórz zapytanie w poczcie</button></div>

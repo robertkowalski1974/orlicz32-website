@@ -174,7 +174,7 @@ By 11:00
   </div>
   <div class="wide">
     <label for="enquiry-message">Message (optional)</label>
-    <textarea id="enquiry-message" name="message" rows="4" maxlength="800"></textarea>
+    <textarea id="enquiry-message" name="message" rows="4" maxlength="400"></textarea>
   </div>
   <p class="wide">Your email program will open with the enquiry ready to send.</p>
   <div class="wide"><button type="submit" class="btn-gold">Open the enquiry in email</button></div>
